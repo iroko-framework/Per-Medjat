@@ -20,7 +20,9 @@
   <meta name="twitter:image"       content="https://medjat.irokosociety.org/assets/og-pm-main.png">
   <meta name="description" content="Per Medjat is the governed public interface for collections of the Iroko Historical Society. Structured knowledge with explicit stewardship boundaries.">
   <link rel="canonical" href="https://medjat.irokosociety.org/">
-  <link rel="icon" type="image/svg+xml" href="assets/IHS-Logo.svg">  <link rel="stylesheet" href="https://ontology.irokosociety.org/assets/iroko-style.css">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/per-medjat-favicon.png">
+  <link rel="icon" href="assets/per-medjat-favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="assets/per-medjat-apple-touch-icon.png">  <link rel="stylesheet" href="https://ontology.irokosociety.org/assets/iroko-style.css">
   <link rel="stylesheet" href="assets/styles.css">
   <style>
     .medjat-hero { padding: 3.5rem 0 0; }
@@ -85,6 +87,11 @@
       .portals-block { grid-template-columns: 1fr; gap: .75rem; }
       .discovery-row { grid-template-columns: 1fr; }
     }
+    /* Masthead: Per Medjat mark with the title centered beneath it */
+    .medjat-hero--mark { text-align: center; }
+    .medjat-hero--mark .medjat-mark { display: block; width: 180px; max-width: 70vw; height: auto; margin: .4rem auto .4rem; }
+    .medjat-hero--mark .medjat-sub { max-width: 62ch; margin-left: auto; margin-right: auto; }
+    .medjat-hero--mark .medjat-definition { text-align: left; }
   </style>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S7WFXNP22P"></script>
@@ -149,8 +156,9 @@
 
 <div class="page-wrap">
 
-  <div class="medjat-hero">
+  <div class="medjat-hero medjat-hero--mark">
     <div class="medjat-eyebrow">Governed knowledge interface · Iroko Historical Society</div>
+    <img class="medjat-mark" src="assets/per-medjat-mark.png" alt="A papyrus roll bound with cord and closed by a clay seal bearing the feather of Ma'at">
     <h1 class="medjat-title">Per Medjat<br><em>House of Written Knowledge</em></h1>
     <p class="medjat-sub">The public interface for ontology-aligned collections of the Iroko Historical Society. Records are presented with explicit stewardship boundaries; governed material is signaled, not silently erased.</p>
     <p class="medjat-stat-line">1 collection live · 50 pilot records · 750+ plant corpus in development · 3 collections planned</p>

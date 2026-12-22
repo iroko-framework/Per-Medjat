@@ -7,3 +7,20 @@ medjat-tools/
 # Lexicon bulk previews belong in the local tools checkout.
 /lexicon/data/lexicon.json
 /lexicon/data/lexicon.ttl
+
+# Working files kept local only (not published). Backups: medjat-tools/site-backups
+/CLAUDE.md
+/.github/CLAUDE.md
+/.github/research-portals-BUILD-SPEC.md
+/generate-og.py
+/generate-og (old).py
+/ewe/access.py
+/ewe/build_ewe.py
+/ewe/model.py
+/ewe/README.md
+/ewe/requirements.txt
+/ewe/.gitignore
+/ewe/.github/
+/ewe/LS-563/
+/LS-563/
+/README(1).md

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "L77XUF83",
-    "version": 911,
+    "version": 6511,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/L77XUF83",
     "dateAdded": "2026-05-18T23:51:39Z",
-    "dateModified": "2026-05-19T00:03:35Z"
+    "dateModified": "2026-12-28T15:53:40Z"
   },
   "display": {
     "title": "Afro-Brazilian religions in Portugal: bruxos, priests and pais de santo",
@@ -44,23 +44,15 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Candomble"
-    ],
-    "themes": [
-      "Ritual"
-    ],
+    "traditions": [],
+    "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": [
-      "Religion and Society in Latin America",
-      "Religious Tourism and Spaces",
-      "Urban and sociocultural dynamics"
-    ]
+    "subjects": []
   },
   "ifwk": {
     "classes": [],
@@ -93,31 +85,6 @@
       "value": "10.4000/etnografica.292"
     },
     {
-      "field": "650",
-      "label": "Subject",
-      "value": "Ritual"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religious Tourism and Spaces"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Urban and sociocultural dynamics"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Candomble"
-    },
-    {
       "field": "655",
       "label": "Genre/Form",
       "value": "Journal Article"
@@ -129,13 +96,7 @@
     "sameAs": [
       "https://doi.org/10.4000/etnografica.292"
     ],
-    "about": [
-      {
-        "label": "Candomble",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Candomble-general"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

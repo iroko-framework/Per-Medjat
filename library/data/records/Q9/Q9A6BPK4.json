@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "Q9A6BPK4",
-    "version": 5362,
+    "version": 6990,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/Q9A6BPK4",
     "dateAdded": "2026-07-19T18:59:08Z",
-    "dateModified": "2026-07-19T18:59:08Z"
+    "dateModified": "2026-12-28T15:54:35Z"
   },
   "display": {
     "title": "The Yoruba Are on a Rock: Recaptured Africans and the Orisas of Grenada",
@@ -43,27 +43,17 @@
     "language": ""
   },
   "publicTags": {
-    "recordType": "Monograph",
-    "traditions": [
-      "Yoruba-Derived"
-    ],
+    "recordType": "Book",
+    "traditions": [],
     "themes": [],
-    "domains": [
-      "afro-atlantic-history",
-      "slave-trade"
-    ],
+    "domains": [],
     "connects": [],
     "region": [],
     "language": [],
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
-      "Access: Community",
-      "Afro-Atlantic",
-      "Grenada",
-      "Orisa",
-      "Slavery & Abolition Studies",
-      "recaptured Africans"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -92,74 +82,16 @@
       "value": "Access: Community"
     },
     {
-      "field": "650",
-      "label": "Subject",
-      "value": "Afro-Atlantic"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Grenada"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Orisa"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Slavery & Abolition Studies"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "recaptured Africans"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Yoruba-Derived"
-    },
-    {
-      "field": "650",
-      "label": "Subject (Research Domain)",
-      "value": "Afro Atlantic History",
-      "uri": "http://id.loc.gov/authorities/subjects/sh85001657"
-    },
-    {
-      "field": "650",
-      "label": "Subject (Research Domain)",
-      "value": "Slave Trade",
-      "uri": "http://id.loc.gov/authorities/subjects/sh85123323"
-    },
-    {
       "field": "655",
       "label": "Genre/Form",
-      "value": "Monograph"
+      "value": "Book"
     }
   ],
   "linkedData": {
     "ttl": "/library/data/rdf/Q9/Q9A6BPK4.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Yoruba-Derived",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-yoruba-derived"
-      },
-      {
-        "label": "Afro Atlantic History",
-        "type": "Research Domain",
-        "uri": "http://id.loc.gov/authorities/subjects/sh85001657"
-      },
-      {
-        "label": "Slave Trade",
-        "type": "Research Domain",
-        "uri": "http://id.loc.gov/authorities/subjects/sh85123323"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

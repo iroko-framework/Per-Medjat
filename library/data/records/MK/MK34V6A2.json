@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MK34V6A2",
-    "version": 25,
+    "version": 6443,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MK34V6A2",
     "dateAdded": "2026-05-05T00:42:47Z",
-    "dateModified": "2026-05-05T00:42:47Z"
+    "dateModified": "2026-12-28T15:53:35Z"
   },
   "display": {
     "title": "Dahomey, an Ancient West African Kingdom",
@@ -64,8 +64,7 @@
       "Ethnology -- Benin",
       "Fon (African people)",
       "governance",
-      "religion",
-      "sovereignty-without-state-paper"
+      "religion"
     ]
   },
   "ifwk": {
@@ -117,11 +116,6 @@
       "field": "650",
       "label": "Subject",
       "value": "religion"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "sovereignty-without-state-paper"
     },
     {
       "field": "650",

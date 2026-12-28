@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "Z2BK39AA",
-    "version": 4916,
+    "version": 7058,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/Z2BK39AA",
     "dateAdded": "2026-07-11T13:59:11Z",
-    "dateModified": "2026-07-16T20:18:36Z"
+    "dateModified": "2026-12-28T16:42:17Z"
   },
   "display": {
     "title": "Adeshina's Cuba: The Yorùbá Lukumí, 1820-1959",
@@ -62,7 +62,6 @@
     "custody": "metadata-only",
     "subjects": [
       "Afro-Atlantic",
-      "Medjat custody: IHS Holds",
       "Yoruba"
     ],
     "languageCodes": [
@@ -103,11 +102,6 @@
       "field": "650",
       "label": "Subject",
       "value": "Afro-Atlantic"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Medjat custody: IHS Holds"
     },
     {
       "field": "650",

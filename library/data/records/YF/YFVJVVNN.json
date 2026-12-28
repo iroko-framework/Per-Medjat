@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YFVJVVNN",
-    "version": 5474,
+    "version": 6633,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YFVJVVNN",
     "dateAdded": "2026-05-19T13:28:44Z",
-    "dateModified": "2026-07-19T20:09:50Z"
+    "dateModified": "2026-12-28T15:53:54Z"
   },
   "display": {
     "title": "Don't Mess with the Saints: Popular Music and Afro-Cuban Religion",
@@ -44,23 +44,15 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Abakua",
-      "Lucumí",
-      "Palo"
-    ],
-    "themes": [
-      "Music"
-    ],
+    "traditions": [],
+    "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": [
-      "Cuban History and Society"
-    ]
+    "subjects": []
   },
   "ifwk": {
     "classes": [],
@@ -83,31 +75,6 @@
       "value": "Florida International University Digital Commons (Florida International University), 2018."
     },
     {
-      "field": "650",
-      "label": "Subject",
-      "value": "Music"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Abakua"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Lucumí"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Palo"
-    },
-    {
       "field": "655",
       "label": "Genre/Form",
       "value": "Journal Article"
@@ -117,23 +84,7 @@
     "ttl": "/library/data/rdf/YF/YFVJVVNN.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Abakua",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua"
-      },
-      {
-        "label": "Lucumí",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-lucumi"
-      },
-      {
-        "label": "Palo",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Palo"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

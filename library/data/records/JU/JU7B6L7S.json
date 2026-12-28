@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JU7B6L7S",
-    "version": 5609,
+    "version": 7071,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JU7B6L7S",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T16:42:18Z"
   },
   "display": {
     "title": "Diccionario de la lengua conga residual en Cuba",
@@ -63,7 +63,6 @@
     "subjects": [
       "Cuba",
       "Kongo language",
-      "Medjat Lexicon",
       "dictionaries"
     ],
     "languageCodes": [
@@ -104,11 +103,6 @@
       "field": "650",
       "label": "Subject",
       "value": "Kongo language"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Medjat Lexicon"
     },
     {
       "field": "650",

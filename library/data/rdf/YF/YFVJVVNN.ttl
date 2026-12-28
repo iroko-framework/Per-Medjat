@@ -15,6 +15,4 @@
   schema:description "Dr. Alan West-Durán examined the influence of Ocha, Palo, and Abakuá in the island's music and their intimate relationship with Cuban daily life." ;
   schema:author "Alan West-Durán" ;
   schema:datePublished "2018" ;
-  schema:publisher "Florida International University Digital Commons (Florida International University)" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-lucumi>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Palo> ;
-  dcterms:subject "Music", "Cuban History and Society", "Abakua", "Lucumí", "Palo" .
+  schema:publisher "Florida International University Digital Commons (Florida International University)" .

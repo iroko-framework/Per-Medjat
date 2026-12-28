@@ -15,6 +15,4 @@
   schema:description "\"Soziale Beziehungen bei den Yoruba wurden von jeher durch Sprichwörter, Redewendungen und Lieder (re-)strukturiert. In ihnen spiegelt sich das Denken der Gruppe wider. Dies zeigt sich insbesondere beim Blick auf die Beziehungen zwischen Patron und Klient und den Erwartungen, wie diese Beziehungen aussehen sollten. Durch die Analyse von Sprichwörtern, Redewendungen und Liedern der Yoruba wird gezeigt, wie indigenes gesellschaftliches Denken Werte, Normen und Erwartungen in klientelistischen Beziehungen festlegt.\" (Autorenreferat)" ;
   schema:author "Ayokunle Olumuyiwa Omobowale" ;
   schema:datePublished "2008" ;
-  schema:publisher "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-yoruba-derived> ;
-  dcterms:subject "Secret Society", "African history and culture studies", "Oro", "Postcolonial and Cultural Literary Studies", "Yoruba-Derived" .
+  schema:publisher "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)" .

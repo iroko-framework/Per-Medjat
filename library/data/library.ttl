@@ -212,9 +212,7 @@
   schema:description "Dr. Alan West-Durán examined the influence of Ocha, Palo, and Abakuá in the island's music and their intimate relationship with Cuban daily life." ;
   schema:author "Alan West-Durán" ;
   schema:datePublished "2018" ;
-  schema:publisher "Florida International University Digital Commons (Florida International University)" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-lucumi>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Palo> ;
-  dcterms:subject "Music", "Cuban History and Society", "Abakua", "Lucumí", "Palo" .
+  schema:publisher "Florida International University Digital Commons (Florida International University)" .
 
 <https://medjat.irokosociety.org/id/library/R4PJDIL3>
   a schema:ScholarlyArticle ;
@@ -636,9 +634,7 @@
   schema:description "\"Soziale Beziehungen bei den Yoruba wurden von jeher durch Sprichwörter, Redewendungen und Lieder (re-)strukturiert. In ihnen spiegelt sich das Denken der Gruppe wider. Dies zeigt sich insbesondere beim Blick auf die Beziehungen zwischen Patron und Klient und den Erwartungen, wie diese Beziehungen aussehen sollten. Durch die Analyse von Sprichwörtern, Redewendungen und Liedern der Yoruba wird gezeigt, wie indigenes gesellschaftliches Denken Werte, Normen und Erwartungen in klientelistischen Beziehungen festlegt.\" (Autorenreferat)" ;
   schema:author "Ayokunle Olumuyiwa Omobowale" ;
   schema:datePublished "2008" ;
-  schema:publisher "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-yoruba-derived> ;
-  dcterms:subject "Secret Society", "African history and culture studies", "Oro", "Postcolonial and Cultural Literary Studies", "Yoruba-Derived" .
+  schema:publisher "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)" .
 
 <https://medjat.irokosociety.org/id/library/PNWXGMZG>
   a schema:ScholarlyArticle ;
@@ -985,7 +981,7 @@
   dcterms:language "English" ;
   schema:inLanguage "en" ;
   schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-lucumi> ;
-  dcterms:subject "Afro-Atlantic", "Medjat custody: IHS Holds", "Yoruba", "Lucumí" .
+  dcterms:subject "Afro-Atlantic", "Yoruba", "Lucumí" .
 
 <https://medjat.irokosociety.org/id/library/5PLRK6GT>
   a schema:Book ;
@@ -1000,7 +996,7 @@
   dcterms:language "English" ;
   schema:inLanguage "en" ;
   schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-lucumi> ;
-  dcterms:subject "Afro-Atlantic", "Medjat custody: IHS Holds", "Yoruba", "Lucumí" .
+  dcterms:subject "Afro-Atlantic", "Yoruba", "Lucumí" .
 
 <https://medjat.irokosociety.org/id/library/7HTNR8JQ>
   a schema:Book ;
@@ -1618,9 +1614,7 @@
   schema:datePublished "2010" ;
   schema:publisher "Etnografica" ;
   schema:sameAs <https://doi.org/10.4000/etnografica.292> ;
-  dcterms:identifier "doi:10.4000/etnografica.292" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Candomble-general> ;
-  dcterms:subject "Ritual", "Religion and Society in Latin America", "Religious Tourism and Spaces", "Urban and sociocultural dynamics", "Candomble" .
+  dcterms:identifier "doi:10.4000/etnografica.292" .
 
 <https://medjat.irokosociety.org/id/library/2Q7HYIWJ>
   a schema:Book ;
@@ -2093,7 +2087,7 @@
   dcterms:language "Spanish", "Kongo" ;
   schema:inLanguage "es" ;
   schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-palo-monte> ;
-  dcterms:subject "Cuba", "Kongo language", "Medjat Lexicon", "dictionaries", "Palo Monte" .
+  dcterms:subject "Cuba", "Kongo language", "dictionaries", "Palo Monte" .
 
 <https://medjat.irokosociety.org/id/library/3A5VN2IK>
   a schema:Thesis ;
@@ -2320,9 +2314,7 @@
   dcterms:identifier "zotero:6479329:I5U4EDX6" ;
   schema:description "This paper seeks to study the religious background of Ekpu-Oro, the ancestral figurines of Oron people of Nigeria from the framework of the people's cosmology and cultural history. The greatest problem that confronted Oron people in prehistory was that of record keeping and preservation of cultural values for posterity. The transmission of the people's history, cosmology and social values to the new generation was of paramount importance to the ancients. In traditional Oron society, historical memories were preserved and transmitted through Ekpu wooden figurines. Art as a product of human impulse and a reflection of society in whose framework it is created was inspired and affected by religion. Art in Oron was applied to the service of religion. There was a symbiosis between art and religious beliefs." ;
   schema:author "Etim E. Okon" ;
-  schema:datePublished "2006" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-calabari> ;
-  dcterms:subject "Lineage", "Secret Society", "African cultural and philosophical studies", "African history and culture analysis", "African studies and sociopolitical issues", "Calabari/Cross River" .
+  schema:datePublished "2006" .
 
 <https://medjat.irokosociety.org/id/library/USKCYGM2>
   a schema:ScholarlyArticle ;
@@ -2419,7 +2411,7 @@
   dcterms:language "Spanish" ;
   schema:inLanguage "es" ;
   schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-palo-mayombe>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-palo-monte> ;
-  dcterms:subject "Afro-Cuban religion", "Cuba", "archival-latency-paper", "colonial ethnography", "Abakua", "Palo Mayombe", "Palo Monte" .
+  dcterms:subject "Afro-Cuban religion", "Cuba", "colonial ethnography", "Abakua", "Palo Mayombe", "Palo Monte" .
 
 <https://medjat.irokosociety.org/id/library/DN5JJZPS>
   a schema:Book ;
@@ -2709,8 +2701,7 @@
   schema:author "George, Shantel A." ;
   schema:datePublished "2025" ;
   schema:publisher "Cambridge University Press" ;
-  dcterms:subject <http://id.loc.gov/authorities/subjects/sh85001657>, <http://id.loc.gov/authorities/subjects/sh85123323> ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-yoruba-derived> .
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/IVJFW4B7>
   a schema:Book ;
@@ -2722,8 +2713,7 @@
   schema:author "Gerbner, Katharine" ;
   schema:datePublished "2025" ;
   schema:publisher "Duke University Press" ;
-  dcterms:subject <http://id.loc.gov/authorities/subjects/sh85006514>, <http://id.loc.gov/authorities/subjects/sh85028479> ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-obeah> .
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/RPRDVHI5>
   a schema:Thesis ;
@@ -3136,7 +3126,7 @@
   schema:datePublished "1938" ;
   schema:publisher "J.J. Augustin" ;
   schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-fon-ewe-derived> ;
-  dcterms:subject "Afro-Atlantic", "Dahomey", "Ethnology -- Benin", "Fon (African people)", "governance", "religion", "sovereignty-without-state-paper", "Fon/Ewe-Derived" .
+  dcterms:subject "Afro-Atlantic", "Dahomey", "Ethnology -- Benin", "Fon (African people)", "governance", "religion", "Fon/Ewe-Derived" .
 
 <https://medjat.irokosociety.org/id/library/S6I4M4G6>
   a schema:ScholarlyArticle ;
@@ -5755,9 +5745,7 @@
   schema:author "Matory, J. Lorand" ;
   schema:datePublished "2005" ;
   schema:publisher "Princeton University Press" ;
-  dcterms:identifier "isbn:978-0-691-05927-3" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Candomble-general> ;
-  dcterms:subject "Afro-Brazilian", "religion", "sovereignty-without-state-paper", "transnationalism", "Candomble" .
+  dcterms:identifier "isbn:978-0-691-05927-3" .
 
 <https://medjat.irokosociety.org/id/library/G7VEUEB2>
   a schema:Thesis ;
@@ -6551,20 +6539,20 @@
   schema:inLanguage "es" ;
   dcterms:subject "Afroamerikanische Musik", "Black people", "Blacks", "Dans", "Folk dance music", "Folk dancing", "Folk music", "Historia", "Historia y crítica", "History", "History and criticism", "Music", "Música", "Música foklórica", "Música para dansas folklóricas", "Negers", "Negros", "Teatro", "Theater", "Toneel" .
 
-<https://medjat.irokosociety.org/id/library/G4WJEULW>
+<https://medjat.irokosociety.org/id/library/LV3EFRY8>
   a schema:Book ;
   schema:name "Los Instrumentos De La Música Afrocubana" ;
-  schema:url <https://medjat.irokosociety.org/library/?item=G4WJEULW> ;
+  schema:url <https://medjat.irokosociety.org/library/?item=LV3EFRY8> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
-  dcterms:identifier "zotero:6479329:G4WJEULW" ;
+  dcterms:identifier "zotero:6479329:LV3EFRY8" ;
   schema:description "Complete five-volume set held by the Iroko Historical Society." ;
   schema:author "Ortiz, Fernando" ;
-  schema:datePublished "1952" ;
-  schema:publisher "Dirección de Cultura, Ministerio de Educación" ;
+  schema:datePublished "1954" ;
+  schema:publisher "Cárdenas y Cía" ;
   dcterms:language "Spanish" ;
   schema:inLanguage "es" ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/library/6A6MIAGB> ;
-  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Medjat custody: IHS Holds", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
+  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
 
 <https://medjat.irokosociety.org/id/library/IEFUGH4M>
   a schema:Book ;
@@ -6578,7 +6566,22 @@
   dcterms:language "Spanish" ;
   schema:inLanguage "es" ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/library/6A6MIAGB> ;
-  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Medjat custody: IHS Holds", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
+  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
+
+<https://medjat.irokosociety.org/id/library/G4WJEULW>
+  a schema:Book ;
+  schema:name "Los Instrumentos De La Música Afrocubana" ;
+  schema:url <https://medjat.irokosociety.org/library/?item=G4WJEULW> ;
+  dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
+  dcterms:identifier "zotero:6479329:G4WJEULW" ;
+  schema:description "Complete five-volume set held by the Iroko Historical Society." ;
+  schema:author "Ortiz, Fernando" ;
+  schema:datePublished "1952" ;
+  schema:publisher "Dirección de Cultura, Ministerio de Educación" ;
+  dcterms:language "Spanish" ;
+  schema:inLanguage "es" ;
+  dcterms:isPartOf <https://medjat.irokosociety.org/id/library/6A6MIAGB> ;
+  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
 
 <https://medjat.irokosociety.org/id/library/8JSCYW6P>
   a schema:Book ;
@@ -6593,22 +6596,7 @@
   dcterms:language "Spanish" ;
   schema:inLanguage "es" ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/library/6A6MIAGB> ;
-  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Medjat custody: IHS Holds", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
-
-<https://medjat.irokosociety.org/id/library/LV3EFRY8>
-  a schema:Book ;
-  schema:name "Los Instrumentos De La Música Afrocubana" ;
-  schema:url <https://medjat.irokosociety.org/library/?item=LV3EFRY8> ;
-  dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
-  dcterms:identifier "zotero:6479329:LV3EFRY8" ;
-  schema:description "Complete five-volume set held by the Iroko Historical Society." ;
-  schema:author "Ortiz, Fernando" ;
-  schema:datePublished "1954" ;
-  schema:publisher "Cárdenas y Cía" ;
-  dcterms:language "Spanish" ;
-  schema:inLanguage "es" ;
-  dcterms:isPartOf <https://medjat.irokosociety.org/id/library/6A6MIAGB> ;
-  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Medjat custody: IHS Holds", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
+  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
 
 <https://medjat.irokosociety.org/id/library/8H3R7FJX>
   a schema:Book ;
@@ -6623,7 +6611,7 @@
   dcterms:language "Spanish" ;
   schema:inLanguage "es" ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/library/6A6MIAGB> ;
-  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Medjat custody: IHS Holds", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
+  dcterms:subject "African influences", "Black people", "Blacks", "Drum", "History and criticism", "Music", "Musical instruments", "Percussion instruments", "Percussion music" .
 
 <https://medjat.irokosociety.org/id/library/6A6MIAGB>
   a schema:Book ;

@@ -32,25 +32,23 @@
   "traditions": {
     "__untagged__": {
       "label": "Untagged",
-      "count": 593
+      "count": 600
     },
     "Umbanda": 19,
-    "Lucumí": 10,
+    "Lucumí": 9,
     "Santeria": 8,
-    "Abakua": 7,
-    "Palo": 7,
-    "Candomble": 3,
+    "Abakua": 6,
+    "Palo": 6,
     "Ekpe": 3,
     "Haitian Vodou": 3,
-    "Obeah": 3,
     "Palo Monte": 3,
-    "Yoruba-Derived": 3,
     "Espiritismo": 2,
     "Fon/Ewe-Derived": 2,
+    "Obeah": 2,
     "Palo Mayombe": 2,
     "Trinidad Orisha": 2,
     "Bantu-Derived": 1,
-    "Calabari/Cross River": 1,
+    "Candomble": 1,
     "Hoodoo": 1,
     "Kumina": 1,
     "New Orleans Voodoo": 1,
@@ -58,33 +56,34 @@
     "Rastafari": 1,
     "Shango Baptist": 1,
     "Syncretic/Creole": 1,
-    "Voodoo": 1
+    "Voodoo": 1,
+    "Yoruba-Derived": 1
   },
   "themes": {
     "__untagged__": {
       "label": "Untagged",
-      "count": 641
+      "count": 645
     },
-    "Ritual": 4,
     "Material Culture": 3,
-    "Secret Society": 3,
+    "Ritual": 3,
     "Botanical": 2,
-    "Lineage": 2,
-    "Music": 2
+    "Lineage": 1,
+    "Music": 1,
+    "Secret Society": 1
   },
   "domains": {
     "__untagged__": {
       "label": "Untagged",
-      "count": 615
+      "count": 617
     },
-    "afro-atlantic-history": 10,
     "resistance": 10,
-    "colonial-law": 6,
+    "afro-atlantic-history": 9,
     "afro-caribbean": 5,
-    "archival-studies": 5,
+    "colonial-law": 5,
+    "archival-studies": 4,
     "post-abolition": 4,
-    "slave-trade": 4,
     "colonial-administration": 3,
+    "slave-trade": 3,
     "abolitionism": 2,
     "material-culture": 2,
     "piracy": 2,

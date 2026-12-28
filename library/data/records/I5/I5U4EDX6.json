@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "I5U4EDX6",
-    "version": 5563,
+    "version": 6480,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/I5U4EDX6",
     "dateAdded": "2026-05-18T18:57:31Z",
-    "dateModified": "2026-07-19T21:05:44Z"
+    "dateModified": "2026-12-28T15:53:36Z"
   },
   "display": {
     "title": "Ekpu-Oro: Studies in Oron Cosmology and Cultural History",
@@ -44,24 +44,15 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Calabari/Cross River"
-    ],
-    "themes": [
-      "Lineage",
-      "Secret Society"
-    ],
+    "traditions": [],
+    "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": [
-      "African cultural and philosophical studies",
-      "African history and culture analysis",
-      "African studies and sociopolitical issues"
-    ]
+    "subjects": []
   },
   "ifwk": {
     "classes": [],
@@ -84,36 +75,6 @@
       "value": "2006."
     },
     {
-      "field": "650",
-      "label": "Subject",
-      "value": "Lineage"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Secret Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "African cultural and philosophical studies"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "African history and culture analysis"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "African studies and sociopolitical issues"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Calabari/Cross River"
-    },
-    {
       "field": "655",
       "label": "Genre/Form",
       "value": "Journal Article"
@@ -123,13 +84,7 @@
     "ttl": "/library/data/rdf/I5/I5U4EDX6.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Calabari/Cross River",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-calabari"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

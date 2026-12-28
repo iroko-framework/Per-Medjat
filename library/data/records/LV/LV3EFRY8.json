@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LV3EFRY8",
-    "version": 4710,
+    "version": 7066,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LV3EFRY8",
     "dateAdded": "2026-06-19T22:03:36Z",
-    "dateModified": "2026-06-20T14:44:31Z"
+    "dateModified": "2026-12-28T16:42:18Z"
   },
   "display": {
     "title": "Los Instrumentos De La Música Afrocubana",
@@ -64,7 +64,6 @@
       "Blacks",
       "Drum",
       "History and criticism",
-      "Medjat custody: IHS Holds",
       "Music",
       "Musical instruments",
       "Percussion instruments",
@@ -123,11 +122,6 @@
       "field": "650",
       "label": "Subject",
       "value": "History and criticism"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Medjat custody: IHS Holds"
     },
     {
       "field": "650",

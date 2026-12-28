@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MP9FK9XE",
-    "version": 5024,
+    "version": 6442,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MP9FK9XE",
     "dateAdded": "2026-05-04T01:04:16Z",
-    "dateModified": "2026-07-16T23:03:05Z"
+    "dateModified": "2026-12-28T15:53:34Z"
   },
   "display": {
     "title": "Los negros brujos",
@@ -64,7 +64,6 @@
     "subjects": [
       "Afro-Cuban religion",
       "Cuba",
-      "archival-latency-paper",
       "colonial ethnography"
     ],
     "languageCodes": [
@@ -105,11 +104,6 @@
       "field": "650",
       "label": "Subject",
       "value": "Cuba"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "archival-latency-paper"
     },
     {
       "field": "650",

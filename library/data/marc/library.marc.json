@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:26:12Z",
+  "generatedAt": "2026-12-28T19:12:35Z",
   "count": 656,
   "records": [
     {
@@ -691,31 +691,6 @@
           "field": "264",
           "label": "Published",
           "value": "Florida International University Digital Commons (Florida International University), 2018."
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Music"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Cuban History and Society"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Abakua"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Lucumí"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Palo"
         },
         {
           "field": "655",
@@ -2193,31 +2168,6 @@
           "value": "203-224 p."
         },
         {
-          "field": "650",
-          "label": "Subject",
-          "value": "Secret Society"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "African history and culture studies"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Oro"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Postcolonial and Cultural Literary Studies"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Yoruba-Derived"
-        },
-        {
           "field": "655",
           "label": "Genre/Form",
           "value": "Journal Article"
@@ -3464,11 +3414,6 @@
         {
           "field": "650",
           "label": "Subject",
-          "value": "Medjat custody: IHS Holds"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
           "value": "Yoruba"
         },
         {
@@ -3515,11 +3460,6 @@
           "field": "650",
           "label": "Subject",
           "value": "Afro-Atlantic"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Medjat custody: IHS Holds"
         },
         {
           "field": "650",
@@ -5895,31 +5835,6 @@
           "value": "10.4000/etnografica.292"
         },
         {
-          "field": "650",
-          "label": "Subject",
-          "value": "Ritual"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Religion and Society in Latin America"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Religious Tourism and Spaces"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Urban and sociocultural dynamics"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Candomble"
-        },
-        {
           "field": "655",
           "label": "Genre/Form",
           "value": "Journal Article"
@@ -7667,11 +7582,6 @@
         {
           "field": "650",
           "label": "Subject",
-          "value": "Medjat Lexicon"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
           "value": "dictionaries"
         },
         {
@@ -8380,36 +8290,6 @@
           "value": "2006."
         },
         {
-          "field": "650",
-          "label": "Subject",
-          "value": "Lineage"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Secret Society"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "African cultural and philosophical studies"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "African history and culture analysis"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "African studies and sociopolitical issues"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Calabari/Cross River"
-        },
-        {
           "field": "655",
           "label": "Genre/Form",
           "value": "Journal Article"
@@ -8728,11 +8608,6 @@
           "field": "650",
           "label": "Subject",
           "value": "Cuba"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "archival-latency-paper"
         },
         {
           "field": "650",
@@ -9805,51 +9680,9 @@
           "value": "Access: Community"
         },
         {
-          "field": "650",
-          "label": "Subject",
-          "value": "Afro-Atlantic"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Grenada"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Orisa"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Slavery & Abolition Studies"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "recaptured Africans"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Yoruba-Derived"
-        },
-        {
-          "field": "650",
-          "label": "Subject (Research Domain)",
-          "value": "Afro Atlantic History",
-          "uri": "http://id.loc.gov/authorities/subjects/sh85001657"
-        },
-        {
-          "field": "650",
-          "label": "Subject (Research Domain)",
-          "value": "Slave Trade",
-          "uri": "http://id.loc.gov/authorities/subjects/sh85123323"
-        },
-        {
           "field": "655",
           "label": "Genre/Form",
-          "value": "Monograph"
+          "value": "Book"
         }
       ]
     },
@@ -9877,51 +9710,9 @@
           "value": "Access: Community"
         },
         {
-          "field": "650",
-          "label": "Subject",
-          "value": "Afro-Atlantic"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Jamaica"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Slavery & Abolition Studies"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "archival methodology"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "religion and law"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Obeah"
-        },
-        {
-          "field": "650",
-          "label": "Subject (Research Domain)",
-          "value": "Archival Studies",
-          "uri": "http://id.loc.gov/authorities/subjects/sh85006514"
-        },
-        {
-          "field": "650",
-          "label": "Subject (Research Domain)",
-          "value": "Colonial Law",
-          "uri": "http://id.loc.gov/authorities/subjects/sh85028479"
-        },
-        {
           "field": "655",
           "label": "Genre/Form",
-          "value": "Monograph"
+          "value": "Book"
         }
       ]
     },
@@ -11442,11 +11233,6 @@
           "field": "650",
           "label": "Subject",
           "value": "religion"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "sovereignty-without-state-paper"
         },
         {
           "field": "650",
@@ -20366,31 +20152,6 @@
           "value": "978-0-691-05927-3"
         },
         {
-          "field": "650",
-          "label": "Subject",
-          "value": "Afro-Brazilian"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "religion"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "sovereignty-without-state-paper"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "transnationalism"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Candomble"
-        },
-        {
           "field": "655",
           "label": "Genre/Form",
           "value": "Book"
@@ -23377,7 +23138,7 @@
       ]
     },
     {
-      "key": "G4WJEULW",
+      "key": "LV3EFRY8",
       "marc": [
         {
           "field": "100",
@@ -23392,7 +23153,7 @@
         {
           "field": "264",
           "label": "Published",
-          "value": "La Habana: Dirección de Cultura, Ministerio de Educación, 1952."
+          "value": "La Habana: Cárdenas y Cía, 1954."
         },
         {
           "field": "041",
@@ -23423,11 +23184,6 @@
           "field": "650",
           "label": "Subject",
           "value": "History and criticism"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Medjat custody: IHS Holds"
         },
         {
           "field": "650",
@@ -23507,7 +23263,77 @@
         {
           "field": "650",
           "label": "Subject",
-          "value": "Medjat custody: IHS Holds"
+          "value": "Music"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Musical instruments"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Percussion instruments"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Percussion music"
+        },
+        {
+          "field": "655",
+          "label": "Genre/Form",
+          "value": "Book"
+        }
+      ]
+    },
+    {
+      "key": "G4WJEULW",
+      "marc": [
+        {
+          "field": "100",
+          "label": "Author",
+          "value": "Ortiz, Fernando"
+        },
+        {
+          "field": "245",
+          "label": "Title",
+          "value": "Los Instrumentos De La Música Afrocubana"
+        },
+        {
+          "field": "264",
+          "label": "Published",
+          "value": "La Habana: Dirección de Cultura, Ministerio de Educación, 1952."
+        },
+        {
+          "field": "041",
+          "label": "Language",
+          "value": "Spanish [es]"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "African influences"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Black people"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Blacks"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Drum"
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "History and criticism"
         },
         {
           "field": "650",
@@ -23592,91 +23418,6 @@
         {
           "field": "650",
           "label": "Subject",
-          "value": "Medjat custody: IHS Holds"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Music"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Musical instruments"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Percussion instruments"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Percussion music"
-        },
-        {
-          "field": "655",
-          "label": "Genre/Form",
-          "value": "Book"
-        }
-      ]
-    },
-    {
-      "key": "LV3EFRY8",
-      "marc": [
-        {
-          "field": "100",
-          "label": "Author",
-          "value": "Ortiz, Fernando"
-        },
-        {
-          "field": "245",
-          "label": "Title",
-          "value": "Los Instrumentos De La Música Afrocubana"
-        },
-        {
-          "field": "264",
-          "label": "Published",
-          "value": "La Habana: Cárdenas y Cía, 1954."
-        },
-        {
-          "field": "041",
-          "label": "Language",
-          "value": "Spanish [es]"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "African influences"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Black people"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Blacks"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Drum"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "History and criticism"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Medjat custody: IHS Holds"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
           "value": "Music"
         },
         {
@@ -23753,11 +23494,6 @@
           "field": "650",
           "label": "Subject",
           "value": "History and criticism"
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Medjat custody: IHS Holds"
         },
         {
           "field": "650",

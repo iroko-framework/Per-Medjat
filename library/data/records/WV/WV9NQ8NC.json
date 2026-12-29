@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WV9NQ8NC",
-    "version": 6936,
+    "version": 7584,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WV9NQ8NC",
     "dateAdded": "2026-05-19T14:20:14Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The Career of Henry Watkins Allen.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American History and Culture",
       "Archaeology and Natural History",
       "Cuban History and Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_disstheses.7825"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "M5N8D9A7",
-    "version": 6871,
+    "version": 7289,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/M5N8D9A7",
     "dateAdded": "2026-05-19T14:19:34Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Artificial Intelligence as a Roman Slave",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Artificial Intelligence in Law",
       "Interdisciplinary Studies: Technology, Society, and Humanities",
       "Law, AI, and Intellectual Property"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository (National Repository of Grey Literature), 2025."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

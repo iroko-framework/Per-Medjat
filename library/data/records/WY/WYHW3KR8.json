@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WYHW3KR8",
-    "version": 6611,
+    "version": 7100,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WYHW3KR8",
     "dateAdded": "2026-05-19T13:28:32Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "Appendix E: Chart of Comparative Pantheons (Ocha-Palo-Abakuá-Catholic-Greek)",
@@ -26,17 +26,17 @@
     "publisher": "",
     "publicationTitle": "",
     "bookTitle": "Lexington Books",
-    "journalAbbreviation": "Lexington Books",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
     "issue": "",
-    "pages": "251-252",
+    "pages": "",
     "abstract": "",
-    "doi": "10.5771/9781793639837-251",
-    "url": "https://doi.org/10.5771/9781793639837-251",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,11 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Ancient Mediterranean Archaeology and History",
-      "Classical Antiquity Studies"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -78,24 +77,9 @@
       "value": "2024."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "251-252 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.5771/9781793639837-251"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Ancient Mediterranean Archaeology and History"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Classical Antiquity Studies"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -106,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/WY/WYHW3KR8.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.5771/9781793639837-251"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

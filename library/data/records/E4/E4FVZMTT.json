@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "E4FVZMTT",
-    "version": 6890,
+    "version": 7253,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/E4FVZMTT",
     "dateAdded": "2026-05-19T14:19:43Z",
-    "dateModified": "2026-12-28T15:54:22Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A PORTRAIT OF SLAVERY IN JOHN RIDLEY’S “12 YEARS A SLAVE”",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Coastal Management and Development",
       "Legal Studies and Policies",
       "Marriage and Family Dynamics"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

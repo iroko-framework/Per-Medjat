@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RSRUUFX4",
-    "version": 6550,
+    "version": 7216,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RSRUUFX4",
     "dateAdded": "2026-05-19T13:27:31Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:14:35Z"
   },
   "display": {
     "title": "The tragedy of the ñáñigos: Genesis of an unpublished book",
@@ -26,17 +26,17 @@
     "publisher": "New West Indian Guide / Nieuwe West-Indische Gids",
     "publicationTitle": "New West Indian Guide / Nieuwe West-Indische Gids",
     "bookTitle": "",
-    "journalAbbreviation": "New West Indian Guide / Nieuwe West-Indische Gids",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "79",
-    "issue": "3-4",
-    "pages": "229-237",
-    "abstract": "Reconstructs Fernando Ortiz' s anthropological study on Afro-Cuban culture since the early 20th c., in particular on the Abakuá male secret societies, also called \"ñañigos\", with origins in African societies in the Calabar region. Author describes how Ortiz developed from earlier positivist, criminological approaches to broader, appreciative studies of Afro-Cuban culture, with a lasting interest in the Abakuá societies. Ortiz studied several aspects of Abakuá and collected much data and information, and referred to Abakuá aspects in works from the 1930s and 1940s, and wrote articles on specific Abakuá aspects in the 1950s. Author shows how Ortiz from 1917 onward in his correspondence stated repeatedly to fellow-scholars his goal of writing a comprehensive, extensive monograph on Abakuá, for which he collected much information during his life. In the 1950s he cooperated for this purpose with Vera Rubin from Columbia University. Author points out, however, how this monograph on Abakuá, while probably written by Ortiz at the end of his life, and seen by some, cannot be found in the present.",
-    "doi": "10.1163/22134360-90002507",
-    "url": "https://doi.org/10.1163/22134360-90002507",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,19 +77,9 @@
       "value": "New West Indian Guide / Nieuwe West-Indische Gids, 2005."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "229-237 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1163/22134360-90002507"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -100,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/RS/RSRUUFX4.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1163/22134360-90002507"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YJEWTS4Z",
-    "version": 6685,
+    "version": 7252,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YJEWTS4Z",
     "dateAdded": "2026-05-19T13:29:14Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A lo cubano: taniec i reprezentacje kubańskości w kontekście turystyki kulturowej",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Sport and Mega-Event Impacts",
       "Sports and Physical Education Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.12775/lud102.2018.16"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

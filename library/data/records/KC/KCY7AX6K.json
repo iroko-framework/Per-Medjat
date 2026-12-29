@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KCY7AX6K",
-    "version": 6701,
+    "version": 7406,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KCY7AX6K",
     "dateAdded": "2026-05-19T14:17:03Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Identifying captivity and capturing identity: Narratives of American Indian slavery. Colorado and New Mexico, 1776--1934.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2002."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

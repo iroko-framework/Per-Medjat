@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RNNBM65H",
-    "version": 6508,
+    "version": 7218,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RNNBM65H",
     "dateAdded": "2026-05-18T18:57:37Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:14:35Z"
   },
   "display": {
     "title": "Traditional Communication in Ọrọ",
@@ -26,7 +26,7 @@
     "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
     "publicationTitle": "Zenodo (CERN European Organization for Nuclear Research)",
     "bookTitle": "",
-    "journalAbbreviation": "Zenodo (CERN European Organization for Nuclear Research)",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -34,9 +34,9 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "This study explores the traditional communication systems of the Ọrọ people of Southern Nigeria, speakers of the Ọrọ language and cultural relatives of the Ibibio and Efik. Based on ethnographic research in Okobo, Ẹwẹmẹ, and Uruẹ Ofong, it documents indigenous forms such as palm fronds (ogbín), plantain stems (egbad agam), water rituals (uwakpọ ku mmọñ), town criers (Amaiagama Uduñ), masquerades (Ekpo), gunshots, fire, folklore, proverbs, and personal names. These channels serve multiple functions: mobilizing communities, regulating disputes, enforcing moral codes, entertaining, and sustaining spiritual ties with ancestors. The findings reveal that communication in Ọrọ society is both symbolic and performative, operating as a cultural archive and a mechanism for social cohesion. In an era of globalization and digital dominance, documenting these practices is urgent to safeguard cultural identity and highlight the resilience of indigenous African communication systems.",
-    "doi": "10.5281/zenodo.19060700",
-    "url": "https://doi.org/10.5281/zenodo.19060700",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Indigenous Knowledge Systems and Agriculture",
-      "Media, Communication, and Education",
-      "Multilingual Education and Policy"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,24 +77,9 @@
       "value": "Zenodo (CERN European Organization for Nuclear Research), 2026."
     },
     {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.5281/zenodo.19060700"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Indigenous Knowledge Systems and Agriculture"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Media, Communication, and Education"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Multilingual Education and Policy"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -107,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/RN/RNNBM65H.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.5281/zenodo.19060700"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

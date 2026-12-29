@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KRWX9CCH",
-    "version": 6715,
+    "version": 7471,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KRWX9CCH",
     "dateAdded": "2026-05-19T14:17:09Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:15:14Z"
   },
   "display": {
     "title": "Manumisión y abolición de la esclavitud en el Caribe colombiano, 1812-1852",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Comparative constitutional jurisprudence studies",
       "Historical Studies in Latin America",
       "History and Politics in Latin America"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

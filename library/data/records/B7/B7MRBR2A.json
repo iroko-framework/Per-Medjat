@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "B7MRBR2A",
-    "version": 6904,
+    "version": 7074,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/B7MRBR2A",
     "dateAdded": "2026-05-19T14:19:53Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:13:51Z"
   },
   "display": {
     "title": "\"And There See Justice Done\": The Problem of Law in the African American Literary Tradition",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository at the University of Maryland (University of Maryland College Park), 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

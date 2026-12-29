@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RJ7N62AI",
-    "version": 6635,
+    "version": 7636,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RJ7N62AI",
     "dateAdded": "2026-05-19T13:28:45Z",
-    "dateModified": "2026-12-28T15:53:54Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Tú, la oscuridad: negritud y no occidentalidad",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Latin American Literature Studies",
       "Literary and Philosophical Studies",
       "Literature, Magical Realism, García Márquez"
@@ -82,6 +83,11 @@
       "field": "300",
       "label": "Extent",
       "value": "179-184 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

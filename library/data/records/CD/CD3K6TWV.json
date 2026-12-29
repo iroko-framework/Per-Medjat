@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CD3K6TWV",
-    "version": 6532,
+    "version": 7127,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CD3K6TWV",
     "dateAdded": "2026-05-19T13:27:20Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:14:25Z"
   },
   "display": {
     "title": "Enjeux de pouvoir, pouvoir en jeu et institutionnalisation de la société secrète abakuá à la Havane",
@@ -26,17 +26,17 @@
     "publisher": "EchoGéo",
     "publicationTitle": "EchoGéo",
     "bookTitle": "",
-    "journalAbbreviation": "EchoGéo",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "12",
+    "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "La société secrète masculine abakuá est une modalité de culte localisée à l'ouest de l'île de Cuba. Maçonnerie noire ou confrérie à but charitable, cette organisation a de tout temps entretenu des relations ambiguës et conflictuelles avec le pouvoir en place. Qu'en est-il dès lors de ses relations avec le gouvernement socialiste actuel et de la lutte menée par ses dirigeants pour une reconnaissance officielle? Ce changement de statut, survenu en 2005 est loin d'être anodin et pose des questions pertinentes sur le pouvoir en général dans l'espace urbain et sur l'insertion des pratiques religieuses au sein du processus révolutionnaire.",
-    "doi": "10.4000/echogeo.11706",
-    "url": "https://doi.org/10.4000/echogeo.11706",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,14 +77,9 @@
       "value": "EchoGéo, 2010."
     },
     {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.4000/echogeo.11706"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -95,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/CD/CD3K6TWV.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.4000/echogeo.11706"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

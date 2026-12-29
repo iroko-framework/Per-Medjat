@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "9IMVDFBH",
-    "version": 6789,
+    "version": 7423,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/9IMVDFBH",
     "dateAdded": "2026-05-19T14:18:13Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Jefferson Davis and the Mississippi gubernatorial contest of 1851, with selected letters and speeches concerning the campaign",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Race, History, and American Society"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Rice Digital Scholarship Archive (Rice University), 1971."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

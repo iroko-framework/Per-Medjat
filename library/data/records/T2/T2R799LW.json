@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "T2R799LW",
-    "version": 6718,
+    "version": 7266,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/T2R799LW",
     "dateAdded": "2026-05-19T14:17:10Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "African philosophical values and constitutionalism: a feminist perspective on Ubuntu as a constitutional value",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African cultural and philosophical studies",
       "Human Rights and Development",
       "Legal Issues in South Africa"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "2008."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

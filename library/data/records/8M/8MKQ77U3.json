@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8MKQ77U3",
-    "version": 6699,
+    "version": 7280,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8MKQ77U3",
     "dateAdded": "2026-05-19T14:17:02Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:14:47Z"
   },
   "display": {
     "title": "And Be It So Enacted: Natural Law and Southern Federalism in the Fugitive Slave Controversy",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Colonialism, slavery, and trade",
       "Music Education and Analysis"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "SNHU Academic Archive (Southern New Hampshire University), 2017."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

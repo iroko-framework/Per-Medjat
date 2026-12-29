@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "S68GSD95",
-    "version": 6498,
+    "version": 7284,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/S68GSD95",
     "dateAdded": "2026-05-18T18:57:35Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:14:47Z"
   },
   "display": {
     "title": "Análisis arqueobotánico de una preparación culinaria recuperada en el poblado prehispánico tardío El Molino (Depto. de Belén, Catamarca)",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archaeology and ancient environmental studies",
       "Environmental and Cultural Studies in Latin America and Beyond",
       "Pacific and Southeast Asian Studies"
@@ -91,6 +92,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31048/1852.4826.v17.n2.44258"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

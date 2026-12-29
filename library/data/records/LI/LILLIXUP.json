@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LILLIXUP",
-    "version": 6916,
+    "version": 7536,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LILLIXUP",
     "dateAdded": "2026-05-19T14:20:00Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Rethinking the concept of race's conundrums in African philosophy.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African cultural and philosophical studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "ResearchSpace (University of KwaZulu-Natal), 2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

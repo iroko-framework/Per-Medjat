@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "A7FUGLUF",
-    "version": 6813,
+    "version": 7561,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/A7FUGLUF",
     "dateAdded": "2026-05-19T14:18:36Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slaves in the Viking Age: Functions, Social Roles and Regional Diversity",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical and Archaeological Studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Duo Research Archive (University of Oslo), 2019."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

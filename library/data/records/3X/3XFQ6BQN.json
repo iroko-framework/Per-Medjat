@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3XFQ6BQN",
-    "version": 6507,
+    "version": 7373,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3XFQ6BQN",
     "dateAdded": "2026-05-18T18:57:37Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "Ethnicities of Enslaved Africans in the Diaspora: On the Meanings of “Mina” (Again)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Colonialism, slavery, and trade",
       "Global Maritime and Colonial Histories"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1353/hia.2005.0014"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

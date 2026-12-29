@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KLWIG7XQ",
-    "version": 6901,
+    "version": 7240,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KLWIG7XQ",
     "dateAdded": "2026-05-19T14:19:50Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:14:40Z"
   },
   "display": {
     "title": "\"We are Going to Destruction as Fast as We Can\": Slavery, the Rule of Law, and the Constitutional Union Party, 1849-1861",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Military History and Strategy",
       "Politics and Conflicts in Afghanistan, Pakistan, and Middle East"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.18130/v3hr5f"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

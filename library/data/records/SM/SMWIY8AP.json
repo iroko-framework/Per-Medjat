@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "SMWIY8AP",
-    "version": 6859,
+    "version": 7488,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/SMWIY8AP",
     "dateAdded": "2026-05-19T14:19:27Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "Negotiating a slave regime: free people of color in Cuba, 1844-1868",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Cuban History and Society"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Texas ScholarWorks (Texas Digital Library), 2004."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

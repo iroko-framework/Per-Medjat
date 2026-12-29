@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "82EA4AW6",
-    "version": 6977,
+    "version": 7107,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/82EA4AW6",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:19Z"
   },
   "display": {
     "title": "Candomblé e Umbanda : caminhos da devoção brasileira",
@@ -23,10 +23,10 @@
     ],
     "year": "1994",
     "date": "1994",
-    "publisher": "Editora Atica eBooks",
-    "publicationTitle": "Editora Atica eBooks",
+    "publisher": "",
+    "publicationTitle": "",
     "bookTitle": "",
-    "journalAbbreviation": "Editora Atica eBooks",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -40,32 +40,20 @@
     "isbn": "",
     "issn": "",
     "university": "",
-    "language": "pt",
-    "languageCodes": [
-      "pt"
-    ]
+    "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "Portuguese"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Religion and Society in Latin America",
-      "Religion, Society, and Development",
-      "Urban and sociocultural dynamics"
-    ],
-    "languageCodes": [
-      "pt"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -86,32 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Editora Atica eBooks, 1994."
-    },
-    {
-      "field": "041",
-      "label": "Language",
-      "value": "Portuguese [pt]"
+      "value": "1994."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion, Society, and Development"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Urban and sociocultural dynamics"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -123,13 +91,7 @@
     "ttl": "/library/data/rdf/82/82EA4AW6.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WLP9TBFE",
-    "version": 9,
+    "version": 7581,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WLP9TBFE",
     "dateAdded": "2026-05-04T01:09:11Z",
-    "dateModified": "2026-05-04T12:27:47Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The Allure of the Archives",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archival Studies"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-300-17673-5"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

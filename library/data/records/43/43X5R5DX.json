@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "43X5R5DX",
-    "version": 6470,
+    "version": 7575,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/43X5R5DX",
     "dateAdded": "2026-05-18T18:57:24Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "The Aba Women’s War of 1929 in Eastern Nigeria as anti-colonial protest",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies"
     ]
   },
@@ -89,6 +90,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4324/9780429243578-29"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

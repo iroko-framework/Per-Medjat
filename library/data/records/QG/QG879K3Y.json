@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "QG879K3Y",
-    "version": 6771,
+    "version": 7389,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/QG879K3Y",
     "dateAdded": "2026-05-19T14:17:56Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "Fulcrum of the Union: The Border South and the Secession Crisis, 1859-1861",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "American History and Culture",
       "Race, History, and American Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_dissertations.894"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

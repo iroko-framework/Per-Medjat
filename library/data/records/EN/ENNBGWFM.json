@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ENNBGWFM",
-    "version": 6982,
+    "version": 7228,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ENNBGWFM",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:39Z"
   },
   "display": {
     "title": "Umbanda: entre a cruz e a encruzilhada",
@@ -26,17 +26,17 @@
     "publisher": "Tempo Social",
     "publicationTitle": "Tempo Social",
     "bookTitle": "",
-    "journalAbbreviation": "Tempo Social",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "5",
-    "issue": "1-2",
-    "pages": "113-122",
-    "abstract": "O artigo considera a umbanda, religião afro-brasileira de constituição recente, como estando dividida entre os apelos de suas raízes negras e os atrativos legitimadores da adoção dos princípios éticos cristãos. Embora pouco racionalizada e postulando uma visão de mundo predominantemente encantada, vem crescentemente moralizando-se a partir, sobretudo, das influências do ideal kardecista da caridade. Tal incorporação não é, contudo, linear, mas reinterpretada a partir da vivência concreta de seus agentes e moderada pela necessidade da cobrança por serviços religiosos prestados e pela \"demanda\", concepção mágica de conflito inter-individual.",
-    "doi": "10.1590/ts.v5i1/2.84951",
-    "url": "https://doi.org/10.1590/ts.v5i1/2.84951",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -44,19 +44,16 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Religion and Society in Latin America",
-      "Religion, Society, and Development"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -80,29 +77,9 @@
       "value": "Tempo Social, 1993."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "113-122 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1590/ts.v5i1/2.84951"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion, Society, and Development"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -113,16 +90,8 @@
   "linkedData": {
     "ttl": "/library/data/rdf/EN/ENNBGWFM.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1590/ts.v5i1/2.84951"
-    ],
-    "about": [
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "sameAs": [],
+    "about": [],
     "authorityMappings": []
   }
 }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5MGY4HKR",
-    "version": 6861,
+    "version": 7528,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5MGY4HKR",
     "dateAdded": "2026-05-19T14:19:28Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Reclaiming my body : black women and the fight for reproductive justice.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Historical Studies on Reproduction, Gender, Health, and Societal Changes",
       "Race, History, and American Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.18297/etd/1164"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

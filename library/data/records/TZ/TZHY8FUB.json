@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TZHY8FUB",
-    "version": 6934,
+    "version": 7572,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TZHY8FUB",
     "dateAdded": "2026-05-19T14:20:12Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "Testemunha Ocular Da Inserção Do Negro Na Brigada Militar Do Rio Grande Do Sul No Começo Da República Através Das Fotografias",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History of Education Research in Brazil",
       "Rural and Ethnic Education",
       "Urban and sociocultural dynamics"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Americanae (AECID Library), 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

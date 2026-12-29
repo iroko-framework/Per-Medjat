@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "K35QC4NP",
-    "version": 6657,
+    "version": 7597,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/K35QC4NP",
     "dateAdded": "2026-05-19T13:28:58Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The Giant Lamellophones",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Cuban History and Society",
       "Music History and Culture"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4324/9781003003526-22"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5Y45WTHV",
-    "version": 6915,
+    "version": 7412,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5Y45WTHV",
     "dateAdded": "2026-05-19T14:19:59Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "In nomine dominae : notarial documents and women's lives in Genoese Chios (1348-1522)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Byzantine Studies and History"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Nottingham ePrints (University of Nottingham), 2019."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

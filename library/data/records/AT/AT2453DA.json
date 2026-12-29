@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "AT2453DA",
-    "version": 146,
+    "version": 7381,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/AT2453DA",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:03Z"
   },
   "display": {
     "title": "Freebooters and smugglers: the foreign slave trade in the United States after 1808",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Pirates -- United States -- History -- 19th centur",
       "Slave trade -- Africa -- History -- 19th century",
       "Slave trade -- United States -- History -- 19th ce",
@@ -86,6 +87,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-1-55728-858-5"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

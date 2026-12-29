@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "B2XD6R6A",
-    "version": 5607,
+    "version": 7353,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/B2XD6R6A",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Dictionnaire kikongo-français, français-kikongo",
@@ -59,6 +59,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Kongo language",
       "Medjat Lexicon",
       "dictionaries"
@@ -91,6 +92,11 @@
       "field": "041",
       "label": "Language",
       "value": "French [fr]; Kongo"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

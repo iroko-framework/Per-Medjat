@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "W6FS77CK",
-    "version": 6658,
+    "version": 7346,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/W6FS77CK",
     "dateAdded": "2026-05-19T13:28:59Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Dancing with the Revolution: Power, Politics, and Privilege in Cuba , by Elizabeth B. Schwall",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1163/22134360-09603032"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

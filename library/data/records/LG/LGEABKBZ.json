@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LGEABKBZ",
-    "version": 6938,
+    "version": 7387,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LGEABKBZ",
     "dateAdded": "2026-05-19T14:20:16Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "From Protest to Praxis: A History of Islamic Schools in North America",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Education and Islamic Studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "TSpace, 2010."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

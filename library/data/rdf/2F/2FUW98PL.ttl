@@ -13,9 +13,5 @@
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:2FUW98PL" ;
   schema:author "Hector Salva" ;
-  schema:creator "Hoodoo Sen Moise" ;
   schema:datePublished "2020" ;
-  dcterms:identifier "isbn:1-63341-154-0" ;
-  dcterms:language "English" ;
-  schema:inLanguage "en" ;
-  dcterms:subject "Magic", "Occultism", "Witchcraft" .
+  dcterms:subject "Access: Community" .

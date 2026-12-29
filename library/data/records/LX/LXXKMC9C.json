@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LXXKMC9C",
-    "version": 6661,
+    "version": 7279,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LXXKMC9C",
     "dateAdded": "2026-05-19T13:29:01Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:14:47Z"
   },
   "display": {
     "title": "Analisis Pola Ritme Tradisional Afro-Kuba Pada Komposisi Solo Gitar Fase “Avant-Garde” Karya Leo Brouwer",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cultural and Artistic Studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "2017."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

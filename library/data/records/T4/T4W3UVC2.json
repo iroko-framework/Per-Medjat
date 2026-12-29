@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "T4W3UVC2",
-    "version": 6930,
+    "version": 7610,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/T4W3UVC2",
     "dateAdded": "2026-05-19T14:20:06Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The Northern Cape frontier zone, 1700 - c.1815",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical Influence and Diplomacy",
       "Migration, Policy, and Dickens Studies",
       "Scottish History and National Identity"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Open University of Cape Town (University of Cape Town), 1995."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "2V75IC8C",
-    "version": 6776,
+    "version": 7484,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/2V75IC8C",
     "dateAdded": "2026-05-19T14:18:02Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "Modelling Roman agricultural production in the Middle Tiber Valley, Central Italy",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Ancient Mediterranean Archaeology and History"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "University of Birmingham Institutional Research Archive (University of Birmingham), 2007."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

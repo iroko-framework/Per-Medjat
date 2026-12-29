@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "QEYI8IGB",
-    "version": 6509,
+    "version": 7601,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/QEYI8IGB",
     "dateAdded": "2026-05-18T18:57:37Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The Impact of Urbanization on Housing Development: The Lagos Experience, Nigeria.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Urban and Rural Development Challenges"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4314/ejesm.v3i3.63967"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

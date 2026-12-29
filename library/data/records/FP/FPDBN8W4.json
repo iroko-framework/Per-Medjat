@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FPDBN8W4",
-    "version": 6490,
+    "version": 7274,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FPDBN8W4",
     "dateAdded": "2026-05-18T18:57:33Z",
-    "dateModified": "2026-12-28T15:53:37Z"
+    "dateModified": "2026-12-28T21:14:43Z"
   },
   "display": {
     "title": "Agbékà ọrọ Yoruba appropriate words and expressions in Yoruba",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical Studies in Central America",
       "Lexicography and Language Studies",
       "Multilingual Education and Policy"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "1960."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TGPQQ3EZ",
-    "version": 159,
+    "version": 7292,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TGPQQ3EZ",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Atlantic africa and the spanish caribbean, 1570–1640",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Atlantic Coast (Africa) -- History -- 16th century",
       "Atlantic Coast (Africa) -- History -- 17th century",
       "Black people -- Caribbean Area -- 16th century",
@@ -89,6 +90,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "979-8-89084-903-8"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

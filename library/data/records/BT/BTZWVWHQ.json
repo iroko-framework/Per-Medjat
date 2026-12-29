@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BTZWVWHQ",
-    "version": 6854,
+    "version": 7487,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BTZWVWHQ",
     "dateAdded": "2026-05-19T14:19:22Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "Natural Law, Literary Accommodation and the Successful Social Justice Movement : Thomas Reid's Natural Law Philosophy and the Abolitionist Writings of Olaudah Equiano and Ottobah Cugoano",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Law in Society and Culture",
       "Legal principles and applications",
       "Multicultural Socio-Legal Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.32597/honors/238/"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

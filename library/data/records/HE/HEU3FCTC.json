@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HEU3FCTC",
-    "version": 74,
+    "version": 7140,
     "itemType": "webpage",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HEU3FCTC",
     "dateAdded": "2026-05-05T22:41:49Z",
-    "dateModified": "2026-05-05T22:42:13Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "How Europe underdeveloped Africa - Tulane University",
@@ -45,9 +45,11 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -58,6 +60,11 @@
       "field": "245",
       "label": "Title",
       "value": "How Europe underdeveloped Africa - Tulane University"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Community"
     },
     {
       "field": "655",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "R3494E7G",
-    "version": 126,
+    "version": 7383,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/R3494E7G",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:03Z"
   },
   "display": {
     "title": "Freedom's mirror: Cuba and Haiti in the age of revolution",
@@ -54,6 +54,7 @@
     "custody": "metadata-only",
     "subjects": [
       "1791-1804 -- Influ",
+      "Access: Public",
       "Antislavery movements -- History -- 19th century",
       "Colonial administrators -- Cuba -- History -- 19th",
       "Counterrevolutionaries -- Cuba -- History -- 19th",
@@ -95,6 +96,11 @@
       "field": "650",
       "label": "Subject",
       "value": "1791-1804 -- Influ"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

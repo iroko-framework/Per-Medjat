@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JHHZ8U5X",
-    "version": 5619,
+    "version": 7254,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JHHZ8U5X",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A raça africana e os seus costumes",
@@ -60,6 +60,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Bahia",
       "Brazil",
       "Medjat Lexicon"
@@ -97,6 +98,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4ZI3JWCN",
-    "version": 6665,
+    "version": 7467,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4ZI3JWCN",
     "dateAdded": "2026-05-19T13:29:03Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "L’œuvre de Belkis Ayón : (re)construction d’une postérité",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Cuban History and Society",
       "Migration, Identity, and Health"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4000/158qe"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LEQW3RZ6",
-    "version": 6891,
+    "version": 7258,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LEQW3RZ6",
     "dateAdded": "2026-05-19T14:19:45Z",
-    "dateModified": "2026-12-28T15:54:22Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "A Study of Japanese Loanwords in Chinese",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Linguistics, Language Diversity, and Identity"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Duo Research Archive (University of Oslo), 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

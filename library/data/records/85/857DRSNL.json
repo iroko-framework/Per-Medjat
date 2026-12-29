@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "857DRSNL",
-    "version": 6929,
+    "version": 7587,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/857DRSNL",
     "dateAdded": "2026-05-19T14:20:06Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The cotton trade and Brazilian foreign commerce during the industrial revolution",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Economic Growth and Productivity",
       "Economic Theory and Policy",
       "Global trade and economics"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.11606/t.12.2017.tde-17082017-091648"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

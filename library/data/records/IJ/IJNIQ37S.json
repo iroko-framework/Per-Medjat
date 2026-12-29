@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IJNIQ37S",
-    "version": 6827,
+    "version": 7627,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IJNIQ37S",
     "dateAdded": "2026-05-19T14:18:49Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:38Z"
   },
   "display": {
     "title": "The Sound of Silence: Ideology of National Identity and Racial Inequality in Contemporary Curaçao",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Cultural Identity and Representation",
       "Globalization and Cultural Identity"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25148/etd.fidc000734"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

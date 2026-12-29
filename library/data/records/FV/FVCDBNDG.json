@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FVCDBNDG",
-    "version": 6844,
+    "version": 7355,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FVCDBNDG",
     "dateAdded": "2026-05-19T14:19:11Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Direitos humanos e empresas: a responsabilidade por exploração de trabalhadores em condições análogas à de escravo nas cadeias produtivas da indústria têxtil",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Brazilian Legal Issues"
     ],
     "languageCodes": [
@@ -88,6 +89,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

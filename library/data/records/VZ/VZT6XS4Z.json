@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VZT6XS4Z",
-    "version": 6795,
+    "version": 7641,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VZT6XS4Z",
     "dateAdded": "2026-05-19T14:18:20Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Urban slavery in the Southwest",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Cuban History and Society",
       "Latin American and Latino Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "ThinkTech (Texas Tech University), 1973."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

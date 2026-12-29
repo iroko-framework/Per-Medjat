@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "52T6YFWR",
-    "version": 6467,
+    "version": 7514,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/52T6YFWR",
     "dateAdded": "2026-05-18T18:57:22Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Portrayal of Women Characters in Selected Contemporary Yoruba Novels in Nigeria",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Sexualities and LGBTQ+ Issues",
       "Gender Roles and Identity Studies",
       "Marriage and Sexual Relationships"
@@ -86,6 +87,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4314/afrrev.v3i3.47518"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "7WLM6YXW",
-    "version": 6653,
+    "version": 7477,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/7WLM6YXW",
     "dateAdded": "2026-05-19T13:28:56Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:15:18Z"
   },
   "display": {
     "title": "Meeting in the Upper Room",
@@ -48,6 +48,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Latin American and Latino Studies",
       "Spanish Culture and Identity"
@@ -77,6 +78,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1215/9781478061069-003"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

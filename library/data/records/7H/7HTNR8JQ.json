@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "7HTNR8JQ",
-    "version": 4917,
+    "version": 7094,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/7HTNR8JQ",
     "dateAdded": "2026-07-11T13:54:41Z",
-    "dateModified": "2026-07-16T20:18:38Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "Adeshina's Cuba: The Yorùbá Lukumí, 1820-1959: Two-Vol.",
@@ -31,41 +31,29 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "2",
+    "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "Adeshina's Cuba offers a comprehensive history of the Lukumí (Yorùbá) religion in Cuba from 1820 to 1959, drawing on more than three decades of oral and archival research (1991-2025). Volume I traces the world of Adeshina, a babalawo brought into slavery through Matanzas in the late 1820s, and reconstructs his alliances and accomplishments across Regla, Havana, and Matanzas through hundreds of ritual and family genealogies of Babalawos and Olorishas. Volume II extends this record into more than 250 biographical essays on Ifá and Osha priests and priestesses, organized lineage by lineage from Havana and Matanzas to Palmira and Santiago de Cuba. Together the two volumes document the founding and growth of the Lukumí religion under conditions of slavery, colonial rule, and later Communist suppression, and have been received by reviewers as a major contribution to Afro-Cuban and African Diaspora studies.",
+    "abstract": "",
     "doi": "",
     "url": "",
-    "isbn": "978-1-962929-59-2",
+    "isbn": "",
     "issn": "",
     "university": "",
-    "language": "en",
-    "languageCodes": [
-      "en"
-    ]
+    "language": ""
   },
   "publicTags": {
-    "recordType": "Monograph",
-    "traditions": [
-      "Lucumí"
-    ],
+    "recordType": "Book",
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "English"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Afro-Atlantic",
-      "Medjat custody: IHS Holds",
-      "Yoruba"
-    ],
-    "languageCodes": [
-      "en"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -89,52 +77,21 @@
       "value": "Digital Publishing of FL, 2026."
     },
     {
-      "field": "020",
-      "label": "ISBN",
-      "value": "978-1-962929-59-2"
-    },
-    {
-      "field": "041",
-      "label": "Language",
-      "value": "English [en]"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Afro-Atlantic"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Medjat custody: IHS Holds"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Yoruba"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Lucumí"
+      "value": "Access: Community"
     },
     {
       "field": "655",
       "label": "Genre/Form",
-      "value": "Monograph"
+      "value": "Book"
     }
   ],
   "linkedData": {
     "ttl": "/library/data/rdf/7H/7HTNR8JQ.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Lucumí",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-lucumi"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

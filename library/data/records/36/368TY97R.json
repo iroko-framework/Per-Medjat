@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "368TY97R",
-    "version": 6849,
+    "version": 7574,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/368TY97R",
     "dateAdded": "2026-05-19T14:19:16Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "The 'slave of all': a tradition-historical study of a synoptic saying",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archaeology and Historical Studies",
       "Biblical Studies and Interpretation"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Durham e-Theses (Durham University), 1987."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

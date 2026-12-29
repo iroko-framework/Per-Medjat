@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RB84QFB3",
-    "version": 6549,
+    "version": 7208,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RB84QFB3",
     "dateAdded": "2026-05-19T13:27:31Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:14:34Z"
   },
   "display": {
     "title": "The Light Inside",
@@ -34,9 +34,9 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "Originally published in 2003, The Light Inside is a ground-breaking study of an Afro-Cuban secret society, its sacred arts, and their role in modern Cuban cultural history. Enslaved Africans and creoles developed the Abakuá Society, a system of men’s fraternal lodges, in urban Cuba beginnings in 1836. Drawing on years of fieldwork in the country, the book’s novel approach builds on close readings of dazzling Abakuá altars, chalk-drawn signs, and hooded masquerades. It looks at the art history of Abakuá altars, not only tracing changing styles but also how they evolve through cycles of tradition and renovation. The Light Inside reflects the essence of the artists’ creativity and experience: through adornment, altars project the powerful spirituality of Abakuá practice, an aesthetic strategy. The book also traces a biography of Abakuá objects – their shifting forms and meanings – as they participated in successive periods of Cuban cultural history. The book constructs close rhetorical and visual analyses of changing representations of the Abakuá, spanning nineteenth-century arts and letters, modern ethnographic texts, museum displays, paintings, and late twentieth century commercial kitsch. This interdisciplinary work combines art history, African Diaspora, cultural studies and cultural anthropology with Latin American.",
-    "doi": "10.4324/9780429283789",
-    "url": "https://doi.org/10.4324/9780429283789",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Caribbean history, culture, and politics",
-      "Colonialism, slavery, and trade",
-      "Cuban History and Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,24 +77,9 @@
       "value": "2019."
     },
     {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.4324/9780429283789"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Caribbean history, culture, and politics"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Colonialism, slavery, and trade"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Cuban History and Society"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -107,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/RB/RB84QFB3.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.4324/9780429283789"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

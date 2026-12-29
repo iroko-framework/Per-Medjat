@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3NVB96LY",
-    "version": 6978,
+    "version": 7222,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3NVB96LY",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:35Z"
   },
   "display": {
     "title": "Umbanda and Africa",
@@ -26,17 +26,17 @@
     "publisher": "Nova Religio The Journal of Alternative and Emergent Religions",
     "publicationTitle": "Nova Religio The Journal of Alternative and Emergent Religions",
     "bookTitle": "",
-    "journalAbbreviation": "Nova Religio The Journal of Alternative and Emergent Religions",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "15",
-    "issue": "4",
-    "pages": "13-35",
-    "abstract": "This article argues that scholarship on Umbanda (a distinctively Brazilian hybrid of Candomblé, Kardecist Spiritism, and popular Catholicism, with romanticized indigenous elements) manifests certain limitations that lead to insufficient emphasis on the religious tradition's internal doctrinal, ritual, and organizational variation. It compares the complex and ambivalent place of African traditions in Umbanda and Candomblé, highlighting the extent to which Umbanda has been seen as derivative, more distant from Africa. The article also notes other distorting factors such as centros in the southeast of Brazil being considered normative, and scholars focusing inordinately on the question of the tradition's “birth.” The case of Umbanda underlines the Brazilian context of Afro-Brazilian traditions, in contrast to an emphasis on transnationalism.",
-    "doi": "10.1525/nr.2012.15.4.13",
-    "url": "https://doi.org/10.1525/nr.2012.15.4.13",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -44,20 +44,16 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African cultural and philosophical studies",
-      "Anthropological Studies and Insights",
-      "Religion and Society Interactions"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,34 +77,9 @@
       "value": "Nova Religio The Journal of Alternative and Emergent Religions, 2012."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "13-35 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1525/nr.2012.15.4.13"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "African cultural and philosophical studies"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Anthropological Studies and Insights"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society Interactions"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -119,16 +90,8 @@
   "linkedData": {
     "ttl": "/library/data/rdf/3N/3NVB96LY.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1525/nr.2012.15.4.13"
-    ],
-    "about": [
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "sameAs": [],
+    "about": [],
     "authorityMappings": []
   }
 }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3H55INZA",
-    "version": 6797,
+    "version": 7305,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3H55INZA",
     "dateAdded": "2026-05-19T14:18:23Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Boundaries of rule, ties of dependency : Jamaican planters, local society and the metropole, 1800-1834",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Migration, Ethnicity, and Economy"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Warwick Research Archive Portal (University of Warwick), 2003."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

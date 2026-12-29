@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "NWLH4DTY",
-    "version": 6621,
+    "version": 7571,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/NWLH4DTY",
     "dateAdded": "2026-05-19T13:28:38Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "Tangled roots: Kalenda and other neo-African dances in the circum-Caribbean",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Caribbean history, culture, and politics",
       "Music History and Culture"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1163/13822373-90002516"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LVG6QNXM",
-    "version": 6905,
+    "version": 7249,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LVG6QNXM",
     "dateAdded": "2026-05-19T14:19:53Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A History of Methodism in Haiti 1817-1916.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Colonialism, slavery, and trade"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25501/soas.00034083"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

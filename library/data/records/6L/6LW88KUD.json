@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "6LW88KUD",
-    "version": 6762,
+    "version": 7637,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/6LW88KUD",
     "dateAdded": "2026-05-19T14:17:45Z",
-    "dateModified": "2026-12-28T15:54:09Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "UAMSHO: A Theological Study of the Proclamation of the Revival Movement within the Evangelical Lutheran Church in Tanzania",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Christian Theology and Mission",
       "Pentecostalism and Christianity Studies",
       "Religion, Society, and Development"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "1998."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

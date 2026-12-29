@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VEHERWPE",
-    "version": 6708,
+    "version": 7578,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VEHERWPE",
     "dateAdded": "2026-05-19T14:17:07Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The admission of slaves and 'prize slaves' into the Cape Colony, 1797-1818",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Colonialism, slavery, and trade"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Open University of Cape Town (University of Cape Town), 1997."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

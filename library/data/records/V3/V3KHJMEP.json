@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "V3KHJMEP",
-    "version": 6805,
+    "version": 7400,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/V3KHJMEP",
     "dateAdded": "2026-05-19T14:18:29Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Hidden Signs, Haunting Shadows: Literary Currencies of Blackness in Upper Canadian Texts",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American and British Literature Analysis",
       "Canadian Identity and History",
       "Short Stories in Global Literature"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "MacSphere (McMaster University), 2011."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

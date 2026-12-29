@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MMY8V2VS",
-    "version": 6473,
+    "version": 7595,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MMY8V2VS",
     "dateAdded": "2026-05-18T18:57:27Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The epidemiology of, and risk factors for, oro-genital and anal human papillomavirus infections among sexually active Nigerians in Ibadan: a mixed methods study",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cervical Cancer and HPV Research"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.17037/pubs.04659919"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

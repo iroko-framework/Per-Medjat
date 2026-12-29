@@ -13,9 +13,6 @@
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:DNK85JNB" ;
   schema:author "Margarite Fernández Olmos" ;
-  schema:creator "Lizabeth Paravisini-Gebert" ;
   schema:datePublished "2022" ;
   schema:publisher "New York University Press eBooks" ;
-  schema:sameAs <https://doi.org/10.18574/nyu/9781479803538.003.0010> ;
-  dcterms:identifier "doi:10.18574/nyu/9781479803538.003.0010" ;
-  dcterms:subject "Cuban History and Society" .
+  dcterms:subject "Access: Community" .

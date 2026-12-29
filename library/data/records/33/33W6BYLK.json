@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "33W6BYLK",
-    "version": 6845,
+    "version": 7474,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/33W6BYLK",
     "dateAdded": "2026-05-19T14:19:12Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:15:14Z"
   },
   "display": {
     "title": "Mastering Emotions: The Emotional Politics of Slavery",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History of Emotions Research",
       "Literature: history, themes, analysis",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Access to Scholarship at Harvard (DASH) (Harvard University), 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

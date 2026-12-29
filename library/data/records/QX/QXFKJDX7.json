@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "QXFKJDX7",
-    "version": 6869,
+    "version": 7306,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/QXFKJDX7",
     "dateAdded": "2026-05-19T14:19:31Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "British Colonisation of South Africa during the First Half of the 19th Century",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archaeology and Rock Art Studies",
       "Global Maritime and Colonial Histories",
       "South African History and Culture"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository (National Repository of Grey Literature), 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MQFYPHDT",
-    "version": 6448,
+    "version": 7500,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MQFYPHDT",
     "dateAdded": "2026-05-18T18:57:12Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Oro De Los Señores: La Tumba 11 De La Isla De Tilcara (jujuy, Noroeste Argentino)",
@@ -65,6 +65,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Latin American Legal and Economic Studies",
       "Migration, Education, Indigenous Social Dynamics",
       "Paleopathology and ancient diseases"
@@ -99,6 +100,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4067/s0718-68942010000200004"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

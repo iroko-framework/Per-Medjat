@@ -15,7 +15,4 @@
   schema:author "Fernando Ortiz" ;
   schema:datePublished "1906" ;
   schema:publisher "Librería de Fernando Fé" ;
-  dcterms:language "Spanish" ;
-  schema:inLanguage "es" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-palo-mayombe>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-palo-monte> ;
-  dcterms:subject "Afro-Cuban religion", "Cuba", "colonial ethnography", "Abakua", "Palo Mayombe", "Palo Monte" .
+  dcterms:subject "Access: Community" .

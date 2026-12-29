@@ -14,7 +14,4 @@
   dcterms:identifier "zotero:6479329:YAQDCCC2" ;
   schema:creator "leacock, seth", "pressel, esther joan" ;
   schema:datePublished "1974" ;
-  dcterms:language "English" ;
-  schema:inLanguage "en" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda> ;
-  dcterms:subject "brazil", "folk religion", "são paulo, brazil (city)", "são paulo, brazil (city) -- folk religion", "umbanda -- brazil", "Umbanda" .
+  dcterms:subject "Access: Community" .

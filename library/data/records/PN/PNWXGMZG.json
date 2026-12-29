@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PNWXGMZG",
-    "version": 6483,
+    "version": 7530,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PNWXGMZG",
     "dateAdded": "2026-05-18T18:57:32Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Relationship between self-esteem and achievement motivation of women in colleges of education, Kwara State",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Education and Politics",
       "Education, Achievement, and Giftedness"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4314/njgc.v8i1.36966"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

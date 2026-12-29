@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VMUVHS3I",
-    "version": 6477,
+    "version": 7440,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VMUVHS3I",
     "dateAdded": "2026-05-18T18:57:31Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "Land Conservation Through Public/Private Partnerships",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Environmental and Regional History",
       "Environmental Conservation and Management",
       "International Maritime Law Issues"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5070/g31210181"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

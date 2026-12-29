@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "C5ARVMBQ",
-    "version": 90,
+    "version": 7139,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/C5ARVMBQ",
     "dateAdded": "2026-05-05T22:49:12Z",
-    "dateModified": "2026-05-05T22:50:41Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Hoodoo--conjuration--witchcraft--rootwork: Beliefs accepted by many Negroes and white persons, these being orally recorded among Blacks and whites.",
@@ -27,11 +27,11 @@
     "publicationTitle": "",
     "bookTitle": "",
     "journalAbbreviation": "",
-    "place": "Hannibal, Mo",
+    "place": "",
     "edition": "",
-    "series": "Memoirs of the Alma Egan Hyatt Foundation",
+    "series": "",
     "seriesNumber": "",
-    "volume": "1",
+    "volume": "",
     "issue": "",
     "pages": "",
     "abstract": "",
@@ -40,26 +40,20 @@
     "isbn": "",
     "issn": "",
     "university": "",
-    "language": "",
-    "numberOfVolumes": "5"
+    "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Hoodoo"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African Americans -- Southern States",
-      "Folklore -- Southern States",
-      "Hoodoo (Cult)",
-      "Medicine, Magic, mystic, and spagiric -- Southern States"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -80,37 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Hannibal, Mo: Printed by Western Pub.; distributed by American University Bookstore, Washington, 1970."
-    },
-    {
-      "field": "490",
-      "label": "Series",
-      "value": "Memoirs of the Alma Egan Hyatt Foundation"
+      "value": "Printed by Western Pub.; distributed by American University Bookstore, Washington, 1970."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "African Americans -- Southern States"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Folklore -- Southern States"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Hoodoo (Cult)"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Medicine, Magic, mystic, and spagiric -- Southern States"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Hoodoo"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -122,13 +91,7 @@
     "ttl": "/library/data/rdf/C5/C5ARVMBQ.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Hoodoo",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-hoodoo"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

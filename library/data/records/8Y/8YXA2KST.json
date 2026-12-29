@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8YXA2KST",
-    "version": 6910,
+    "version": 7596,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8YXA2KST",
     "dateAdded": "2026-05-19T14:19:57Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The free world confronted: the problem of slavery and progress in American foreign relations, 1833-1844",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Race, History, and American Society"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_dissertations.973"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

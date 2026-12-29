@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VXMWIAVV",
-    "version": 6713,
+    "version": 7366,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VXMWIAVV",
     "dateAdded": "2026-05-19T14:17:08Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "En mal de mots: représentations de la figure paternelle Dans les littératures de la Caraïbe et des Mascareignes",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Diverse Cultural and Historical Studies"
     ],
@@ -94,6 +95,11 @@
       "field": "041",
       "label": "Language",
       "value": "French [fr]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

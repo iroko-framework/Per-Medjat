@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IXYVLFVG",
-    "version": 6921,
+    "version": 7407,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IXYVLFVG",
     "dateAdded": "2026-05-19T14:20:02Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Illicit Mobilities and Wandering Lives: Indigent Transiency in the Mid-Atlantic, 1816-1850",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American History and Culture",
       "Latin American and Latino Studies",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Leicester Research Archive (University of Leicester), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

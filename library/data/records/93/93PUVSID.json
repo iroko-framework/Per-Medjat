@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "93PUVSID",
-    "version": 6637,
+    "version": 7157,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/93PUVSID",
     "dateAdded": "2026-05-19T13:28:46Z",
-    "dateModified": "2026-12-28T15:53:54Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Los Tambores Ñáñigos En El Museo Nacional (Madrid). La Sociedad Cubana Secreta Abakuá Y Las Trayectoriasen El Atlántico Negro",
@@ -32,11 +32,11 @@
     "series": "",
     "seriesNumber": "",
     "volume": "",
-    "issue": "17",
-    "pages": "160-187",
-    "abstract": "Dos de los tambores ñáñigos (ekué y bonkó enchemiyá), expuestos hoy en la Sala de América del Museo Nacional de Antropología, son objetos rituales incautados a la sociedad secreta Abakuá en Cuba. Su itinerario hasta el Museo Biblioteca de Ultramar de Madrid en 1889, se sitúa en un contexto social y político en los años previos a la independencia cubana, con detenciones, incautaciones y deportaciones de los denominados entonces ñáñigos (miembros de la sociedad Abakuá). Su exhibición en el museo en esos años tuvo consecuencias en los futuros estudios académicos que se han realizado sobre esta asociación religiosa afrocubana hasta hoy. La sociedad Abakuá recrea la sociedad Ekpe de Calabar (Nigeria/Camerún) llevada a Cuba por los esclavos carabalí. Muchos deportados ñáñigos llevaron de vuelta esta memoria africana a Fernando Poo (Guinea Ecuatorial). Iniciamos una reflexión sobre la aportación desde Calabar del grupo ndowe, con subgrupos étnicos en Guinea Ecuatorial, Camerún y Gabón, en un complejo entramado de trayectorias en el Atlántico negro...",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
     "doi": "",
-    "url": "http://hdl.handle.net/10486/674671",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,11 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society",
-      "Spanish Literature and Culture Studies"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -78,19 +77,9 @@
       "value": "Ministerio de Educación Cultura y Deporte (España), 2015."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "160-187 p."
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Spanish Literature and Culture Studies"
+      "value": "Access: Community"
     },
     {
       "field": "655",

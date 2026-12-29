@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5V885FIN",
-    "version": 98,
+    "version": 7411,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5V885FIN",
     "dateAdded": "2026-05-08T21:44:40Z",
-    "dateModified": "2026-05-08T21:44:40Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Impuestos locales en Nueva España: negociación y obra pública en el ayuntamiento de Veracruz en el siglo XVIII",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "New Spain",
       "Veracruz",
       "ayuntamiento",
@@ -81,6 +82,11 @@
       "field": "264",
       "label": "Published",
       "value": "Espacio Tiempo y Forma. Serie IV, Historia Moderna, 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ECTIWBBY",
-    "version": 6778,
+    "version": 7283,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ECTIWBBY",
     "dateAdded": "2026-05-19T14:18:04Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:14:47Z"
   },
   "display": {
     "title": "Antjie/Andries Somers: decoding the bodily inscriptions of a South African folklore character",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cultural Identity and Representation",
       "Folklore, Mythology, and Literature Studies",
       "Philippine History and Culture"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "University of the Witwatersrand, Johannesburg Institutional Repository on DSpace (University of the Witwatersrand, Johannesburg), 2011."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

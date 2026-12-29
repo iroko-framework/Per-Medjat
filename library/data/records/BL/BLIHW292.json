@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BLIHW292",
-    "version": 6824,
+    "version": 7614,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BLIHW292",
     "dateAdded": "2026-05-19T14:18:46Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The politics of labour and development in Trinidad and Tobago",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Warwick Research Archive Portal (University of Warwick), 1991."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

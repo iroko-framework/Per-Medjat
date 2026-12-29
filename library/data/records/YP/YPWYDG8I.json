@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YPWYDG8I",
-    "version": 6687,
+    "version": 7443,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YPWYDG8I",
     "dateAdded": "2026-05-19T14:16:57Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Law and community in a slave society : Stellenbosch district, c.1760-1820",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Legal Issues in South Africa",
       "South African History and Culture"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Open University of Cape Town (University of Cape Town), 1991."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

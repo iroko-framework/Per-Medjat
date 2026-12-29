@@ -6,11 +6,11 @@
     },
     "journalArticle": {
       "label": "Journal Article",
-      "count": 213
+      "count": 201
     },
     "book": {
       "label": "Anthology",
-      "count": 130
+      "count": 122
     },
     "bookSection": {
       "label": "Book Chapter",
@@ -32,49 +32,44 @@
   "traditions": {
     "__untagged__": {
       "label": "Untagged",
-      "count": 600
+      "count": 619
     },
-    "Umbanda": 19,
-    "Lucumí": 9,
-    "Santeria": 8,
-    "Abakua": 6,
-    "Palo": 6,
-    "Ekpe": 3,
-    "Haitian Vodou": 3,
-    "Palo Monte": 3,
-    "Espiritismo": 2,
+    "Umbanda": 3,
     "Fon/Ewe-Derived": 2,
-    "Obeah": 2,
-    "Palo Mayombe": 2,
-    "Trinidad Orisha": 2,
+    "Lucumí": 2,
+    "Abakua": 1,
     "Bantu-Derived": 1,
     "Candomble": 1,
-    "Hoodoo": 1,
-    "Kumina": 1,
-    "New Orleans Voodoo": 1,
-    "Quimbanda": 1,
+    "Ekpe": 1,
+    "Espiritismo": 1,
+    "Haitian Vodou": 1,
+    "Obeah": 1,
+    "Palo": 1,
+    "Palo Monte": 1,
     "Rastafari": 1,
+    "Santeria": 1,
     "Shango Baptist": 1,
     "Syncretic/Creole": 1,
+    "Trinidad Orisha": 1,
     "Voodoo": 1,
     "Yoruba-Derived": 1
   },
   "themes": {
     "__untagged__": {
       "label": "Untagged",
-      "count": 645
+      "count": 627
     },
     "Material Culture": 3,
-    "Ritual": 3,
-    "Botanical": 2,
+    "Botanical": 1,
     "Lineage": 1,
     "Music": 1,
+    "Ritual": 1,
     "Secret Society": 1
   },
   "domains": {
     "__untagged__": {
       "label": "Untagged",
-      "count": 617
+      "count": 597
     },
     "resistance": 10,
     "afro-atlantic-history": 9,
@@ -94,12 +89,12 @@
   "language": {
     "__untagged__": {
       "label": "Untagged",
-      "count": 591
+      "count": 598
     },
-    "English": 20,
-    "Portuguese": 18,
-    "Spanish": 16,
-    "French": 6,
+    "Portuguese": 12,
+    "English": 9,
+    "Spanish": 8,
+    "French": 4,
     "Kongo": 4,
     "Yorùbá": 3,
     "Kimbundu": 2,
@@ -107,11 +102,9 @@
     "twi": 1
   },
   "frameworkClasses": {},
-  "frameworkModules": {
-    "Ewé": 2
-  },
+  "frameworkModules": {},
   "access": {
-    "Public": 645,
-    "Community": 6
+    "Public": 461,
+    "Community": 170
   }
 }

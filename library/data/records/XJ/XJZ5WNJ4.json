@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XJZ5WNJ4",
-    "version": 6545,
+    "version": 7534,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XJZ5WNJ4",
     "dateAdded": "2026-05-19T13:27:28Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Reseña de \"Caribbean Dance from Abakuá to Zouk: How Movement Shapes Identity\" de Susanna Sloat (ed.)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Educational Practices and Policies",
       "Sports and Physical Education Studies"
@@ -82,6 +83,11 @@
       "field": "300",
       "label": "Extent",
       "value": "262-266 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

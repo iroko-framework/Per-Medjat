@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HD7L36ZH",
-    "version": 6914,
+    "version": 7568,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HD7L36ZH",
     "dateAdded": "2026-05-19T14:19:59Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "Sugar and coffee: a history of settler agriculture in nineteenth-century Liberia",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Land Rights and Reforms",
       "Urban and Rural Development Challenges"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25148/etd.fi13101591"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

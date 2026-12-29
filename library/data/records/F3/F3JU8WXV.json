@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "F3JU8WXV",
-    "version": 1465,
+    "version": 7212,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/F3JU8WXV",
     "dateAdded": "2026-05-05T00:44:20Z",
-    "dateModified": "2026-05-18T14:30:40Z"
+    "dateModified": "2026-12-28T21:14:34Z"
   },
   "display": {
     "title": "The Relationship between Early Forms of Literacy in Old Calabar and Inherited Manuscripts of the Cuban Abakuá Society",
@@ -31,8 +31,8 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "35",
-    "issue": "2",
+    "volume": "",
+    "issue": "",
     "pages": "",
     "abstract": "",
     "doi": "",
@@ -44,18 +44,17 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Abakua",
-      "Ekpe"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -80,12 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Abakua"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Ekpe"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -97,18 +91,7 @@
     "ttl": "/library/data/rdf/F3/F3JU8WXV.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Abakua",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua"
-      },
-      {
-        "label": "Ekpe",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-ekpe"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YU7YIRB8",
-    "version": 6903,
+    "version": 7511,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YU7YIRB8",
     "dateAdded": "2026-05-19T14:19:52Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Political economy, geographical imagination, and territory in the making and unmaking of New Granada, 1739-1830",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade",
       "Historical and Cultural Archaeology Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15781/t2zs2kd39"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

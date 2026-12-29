@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WGZKWBXN",
-    "version": 141,
+    "version": 7470,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WGZKWBXN",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:14Z"
   },
   "display": {
     "title": "Manifest destiny's underworld: filibustering in antebellum America",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Filibusters",
       "History",
       "Political culture"
@@ -82,6 +83,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "0-8078-2703-7"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

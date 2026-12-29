@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4DK42U7G",
-    "version": 6614,
+    "version": 7199,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4DK42U7G",
     "dateAdded": "2026-05-19T13:28:34Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:14:33Z"
   },
   "display": {
     "title": "The Afro-Cuban Religious Traditions of Regla de Palo and the Abakuá Secret Society",
@@ -26,17 +26,17 @@
     "publisher": "New York University Press eBooks",
     "publicationTitle": "",
     "bookTitle": "Creole Religions of the Caribbean",
-    "journalAbbreviation": "New York University Press eBooks",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
     "issue": "",
-    "pages": "101-129",
+    "pages": "",
     "abstract": "",
-    "doi": "10.18574/nyu/9781479803491.003.0010",
-    "url": "https://doi.org/10.18574/nyu/9781479803491.003.0010",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,19 +77,9 @@
       "value": "New York University Press eBooks, 2022."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "101-129 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.18574/nyu/9781479803491.003.0010"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -100,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/4D/4DK42U7G.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.18574/nyu/9781479803491.003.0010"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "2VF6A7AP",
-    "version": 6918,
+    "version": 7469,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/2VF6A7AP",
     "dateAdded": "2026-05-19T14:20:00Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:14Z"
   },
   "display": {
     "title": "Maladies of Manumission: Illness and Disability in Slave Manumissions in Late Colonial New Granada",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Historical and Cultural Archaeology Studies",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Access to Scholarship at Harvard (DASH) (Harvard University), 2018."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LHZ43WE4",
-    "version": 6803,
+    "version": 7321,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LHZ43WE4",
     "dateAdded": "2026-05-19T14:18:28Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Circuits Of Containment: Iron Collars, Incarceration And The Infrastructure Of Slavery",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "eCommons (Cornell University), 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

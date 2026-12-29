@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GM8B5QSK",
-    "version": 6858,
+    "version": 7455,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GM8B5QSK",
     "dateAdded": "2026-05-19T14:19:26Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Liberdade na escravidão",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Literature, Culture, and Criticism"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.47749/t/unicamp.2008.436056"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

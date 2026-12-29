@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HUMGTFU9",
-    "version": 6600,
+    "version": 7154,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HUMGTFU9",
     "dateAdded": "2026-05-19T13:28:21Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Los enkomo de la religion abakua",
@@ -32,8 +32,8 @@
     "series": "",
     "seriesNumber": "",
     "volume": "",
-    "issue": "18",
-    "pages": "9-22",
+    "issue": "",
+    "pages": "",
     "abstract": "",
     "doi": "",
     "url": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Caribbean and African Literature and Culture"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,14 +77,9 @@
       "value": "1984."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "9-22 p."
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Caribbean and African Literature and Culture"
+      "value": "Access: Community"
     },
     {
       "field": "655",

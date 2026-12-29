@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CCXJW9QX",
-    "version": 100,
+    "version": 7442,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CCXJW9QX",
     "dateAdded": "2026-05-08T21:44:40Z",
-    "dateModified": "2026-05-08T21:44:40Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Las reformas borbónicas y la invención de Veracruz",
@@ -69,6 +69,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Bourbon reforms",
       "New Spain",
       "Veracruz",
@@ -104,6 +105,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-607-8923-53-3"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

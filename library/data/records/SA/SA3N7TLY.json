@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "SA3N7TLY",
-    "version": 6525,
+    "version": 7316,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/SA3N7TLY",
     "dateAdded": "2026-05-19T13:27:17Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Caribbean Dance from Abakuá to Zouk: How Movement Shapes Identity edited by Susanna Sloat. 2002. Gainesville, FL: University Press of Florida, xx + 408 pp., map, photographs, diagrams, glossary, bibliography, index.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Philippine History and Culture"
     ]
@@ -86,6 +87,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.2307/20444602"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

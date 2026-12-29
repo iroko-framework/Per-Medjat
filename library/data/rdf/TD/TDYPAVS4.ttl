@@ -14,4 +14,5 @@
   dcterms:identifier "zotero:6479329:TDYPAVS4" ;
   schema:author "Verger, Pierre" ;
   schema:datePublished "1956" ;
-  schema:publisher "Historical Society of Nigeria" .
+  schema:publisher "Historical Society of Nigeria" ;
+  dcterms:subject "Access: Community" .

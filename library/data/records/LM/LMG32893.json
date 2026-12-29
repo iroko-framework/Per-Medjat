@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LMG32893",
-    "version": 6765,
+    "version": 7239,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LMG32893",
     "dateAdded": "2026-05-19T14:17:49Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:14:40Z"
   },
   "display": {
     "title": "\"Right and Ready\": The law practice of Nathaniel Hart Davis, 1850--1883 (Texas)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American History and Culture",
       "Archaeology and Natural History",
       "Latin American and Latino Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Rice Digital Scholarship Archive (Rice University), 1991."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

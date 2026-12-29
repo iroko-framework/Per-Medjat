@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JWV8B7F2",
-    "version": 6933,
+    "version": 7586,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JWV8B7F2",
     "dateAdded": "2026-05-19T14:20:11Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The convict era in Western Australia: Its economic, social and political consequences",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Australian History and Society",
       "Caribbean history, culture, and politics"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Murdoch Research Repository (Murdoch University), 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

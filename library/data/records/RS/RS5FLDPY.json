@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RS5FLDPY",
-    "version": 6646,
+    "version": 7142,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RS5FLDPY",
     "dateAdded": "2026-05-19T13:28:52Z",
-    "dateModified": "2026-12-28T15:53:57Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Impossible retour. À propos du spectacle Le Rituel abakuà – Les hommes-léopards ekpe, du Nigeria à Cuba",
@@ -26,15 +26,15 @@
     "publisher": "Gradhiva. Revue d'anthropologie et d'histoire des arts",
     "publicationTitle": "Gradhiva. Revue d'anthropologie et d'histoire des arts",
     "bookTitle": "",
-    "journalAbbreviation": "Gradhiva. Revue d'anthropologie et d'histoire des arts",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
-    "issue": "7",
-    "pages": "156-158",
-    "abstract": "Le spectacle Le Rituel abakua, programme a la fin du mois de decembre 2007 par le musee du quai Branly dans le cycle «Le corps animal», a apporte au public parisien une occasion unique de se familiariser avec l’un des rites les plus meconnus de la sphere afro-americaine, l’abakua. Precede d’une conference d’Ivor Miller, le spectacle mettait en scene une societe africaine, ekpe, dont les membres sont des Efik du Nigeria (originaires de la region du Calabar) et des musiciens cubains de New York...",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -50,11 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African history and culture studies",
-      "Caribbean and African Literature and Culture"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -78,19 +77,9 @@
       "value": "Gradhiva. Revue d'anthropologie et d'histoire des arts, 2008."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "156-158 p."
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "African history and culture studies"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Caribbean and African Literature and Culture"
+      "value": "Access: Community"
     },
     {
       "field": "655",

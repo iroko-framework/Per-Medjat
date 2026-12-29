@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XF43J266",
-    "version": 6725,
+    "version": 7297,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XF43J266",
     "dateAdded": "2026-05-19T14:17:14Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Behind Workhouse Walls: The Public Regulation of Slavery in Charleston, 1730-1850",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Cuban History and Society",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "DukeSpace (Duke University), 2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

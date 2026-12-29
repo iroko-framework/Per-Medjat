@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "V9H7I2C6",
-    "version": 6906,
+    "version": 7362,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/V9H7I2C6",
     "dateAdded": "2026-05-19T14:19:54Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Educating Adults Through Distinctive Public Speaking: Lucretia Mott, Quaker Minister",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Education Systems and Policy",
       "University Challenges and Reforms"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "VTechWorks (Virginia Tech), 1999."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

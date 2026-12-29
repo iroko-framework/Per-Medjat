@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WHTMB7GD",
-    "version": 6961,
+    "version": 7459,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WHTMB7GD",
     "dateAdded": "2026-06-19T21:38:13Z",
-    "dateModified": "2026-12-28T15:54:33Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Los bailes y el teatro de los negros en el folklore de Cuba",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Afroamerikanische Musik",
       "Black people",
       "Blacks",
@@ -112,6 +113,11 @@
       "field": "041",
       "label": "Language",
       "value": "Spanish [es]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

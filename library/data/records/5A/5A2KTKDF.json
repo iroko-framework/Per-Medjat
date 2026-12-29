@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5A2KTKDF",
-    "version": 6539,
+    "version": 7118,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5A2KTKDF",
     "dateAdded": "2026-05-19T13:27:24Z",
-    "dateModified": "2026-12-28T15:53:42Z"
+    "dateModified": "2026-12-28T21:14:20Z"
   },
   "display": {
     "title": "Efik in Abakua: Linguistic Evidence for the Formation of a Diaspora Identity",
@@ -31,9 +31,9 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "2",
-    "issue": "2",
-    "pages": "223-238",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "abstract": "",
     "doi": "",
     "url": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African history and culture analysis",
-      "Language, Linguistics, Cultural Analysis",
-      "Names, Identity, and Discrimination Research"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,24 +77,9 @@
       "value": "2004."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "223-238 p."
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "African history and culture analysis"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Language, Linguistics, Cultural Analysis"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Names, Identity, and Discrimination Research"
+      "value": "Access: Community"
     },
     {
       "field": "655",

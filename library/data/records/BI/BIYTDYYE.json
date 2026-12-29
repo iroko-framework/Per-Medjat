@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BIYTDYYE",
-    "version": 6949,
+    "version": 7098,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BIYTDYYE",
     "dateAdded": "2026-06-19T16:44:59Z",
-    "dateModified": "2026-12-28T15:54:32Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "Anago (Colección Del Chichereku En El Exilio)",
@@ -36,14 +36,11 @@
     "pages": "",
     "abstract": "",
     "doi": "",
-    "url": "https://openlibrary.org/works/OL1163130W",
-    "isbn": "0-89729-395-9",
+    "url": "",
+    "isbn": "",
     "issn": "",
     "university": "",
-    "language": "es",
-    "languageCodes": [
-      "es"
-    ]
+    "language": ""
   },
   "publicTags": {
     "recordType": "Book",
@@ -52,18 +49,11 @@
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "Spanish"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuba",
-      "Dialects",
-      "Yoruba language"
-    ],
-    "languageCodes": [
-      "es"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -87,29 +77,9 @@
       "value": "1957."
     },
     {
-      "field": "020",
-      "label": "ISBN",
-      "value": "0-89729-395-9"
-    },
-    {
-      "field": "041",
-      "label": "Language",
-      "value": "Spanish [es]"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuba"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Dialects"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Yoruba language"
+      "value": "Access: Community"
     },
     {
       "field": "655",

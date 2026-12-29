@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PCBRDB4W",
-    "version": 6528,
+    "version": 7317,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PCBRDB4W",
     "dateAdded": "2026-05-19T13:27:18Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Caribbean religious history: an introduction",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics"
     ]
   },
@@ -89,6 +90,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5860/choice.48-2006"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

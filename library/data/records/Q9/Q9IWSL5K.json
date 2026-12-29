@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "Q9IWSL5K",
-    "version": 1485,
+    "version": 7187,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/Q9IWSL5K",
     "dateAdded": "2026-05-05T01:45:48Z",
-    "dateModified": "2026-05-05T01:45:48Z"
+    "dateModified": "2026-12-28T21:14:32Z"
   },
   "display": {
     "title": "Society of the Dead: Quita Manaquita and Palo Praise in Cuba",
@@ -27,7 +27,7 @@
     "publicationTitle": "",
     "bookTitle": "",
     "journalAbbreviation": "",
-    "place": "Berkeley; London",
+    "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
@@ -37,24 +37,24 @@
     "abstract": "",
     "doi": "",
     "url": "",
-    "isbn": "0-520-25684-0",
+    "isbn": "",
     "issn": "",
     "university": "",
     "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Palo"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -74,17 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Berkeley; London: University of California Press, 2010."
-    },
-    {
-      "field": "020",
-      "label": "ISBN",
-      "value": "0-520-25684-0"
+      "value": "University of California Press, 2010."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Palo"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -96,13 +91,7 @@
     "ttl": "/library/data/rdf/Q9/Q9IWSL5K.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Palo",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Palo"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

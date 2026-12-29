@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BLZSKBDJ",
-    "version": 6737,
+    "version": 7631,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BLZSKBDJ",
     "dateAdded": "2026-05-19T14:17:20Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:15:38Z"
   },
   "display": {
     "title": "The view from the border: A study of gender and women's rights in West Virginia during the age of emancipation.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Aging, Elder Care, and Social Issues",
       "Health, Medicine and Society",
       "Hermeneutics and Narrative Identity"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "The Research Repository @ WVU (West Virginia University), 2008."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

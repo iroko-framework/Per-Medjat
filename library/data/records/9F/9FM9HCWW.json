@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "9FM9HCWW",
-    "version": 6958,
+    "version": 7340,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/9FM9HCWW",
     "dateAdded": "2026-06-19T21:38:11Z",
-    "dateModified": "2026-12-28T15:54:33Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Cuban counterpoint",
@@ -74,6 +74,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Civilization",
       "Cuba",
       "Cuba, history",
@@ -116,6 +117,11 @@
       "field": "041",
       "label": "Language",
       "value": "Spanish [es]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

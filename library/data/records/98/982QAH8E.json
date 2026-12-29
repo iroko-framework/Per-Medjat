@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "982QAH8E",
-    "version": 6932,
+    "version": 7417,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/982QAH8E",
     "dateAdded": "2026-05-19T14:20:08Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Indomestizo modernism : national development and indigenous integration in postrevolutionary Bolivia, 1952-1964",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Latin American Cultural Politics",
       "Political and Social Dynamics in Chile and Latin America",
       "Politics and Society in Latin America"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15781/t2jm23z6p"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

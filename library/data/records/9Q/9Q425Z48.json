@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "9Q425Z48",
-    "version": 6496,
+    "version": 7420,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/9Q425Z48",
     "dateAdded": "2026-05-18T18:57:35Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Informal Channels for Conflict Resolution in Ibadan, Nigeria",
@@ -65,6 +65,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "ICT in Developing Communities",
       "Information Society and Technology Trends"
     ]
@@ -93,6 +94,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4000/books.ifra.705"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

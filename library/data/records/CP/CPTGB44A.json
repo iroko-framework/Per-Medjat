@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CPTGB44A",
-    "version": 6568,
+    "version": 7405,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CPTGB44A",
     "dateAdded": "2026-05-19T13:27:43Z",
-    "dateModified": "2026-12-28T15:53:47Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "I Got Voodoo, I Got Hoodoo: Ethnography and Its Objects in Disney’sthe Princess and the Frog",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1080/17432200.2021.1877954"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

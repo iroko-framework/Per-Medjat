@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GLPP9GMD",
-    "version": 136,
+    "version": 7293,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GLPP9GMD",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Atlantic Creoles in the age of revolutions",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Black people -- Caribbean Area -- History -- 18th",
       "Black people -- Caribbean Area -- History -- 19th",
       "Caribbean Area -- History -- 1810-1945",
@@ -87,6 +88,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-674-26528-8"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -14,6 +14,4 @@
   dcterms:identifier "zotero:6479329:GQ8X5Z6A" ;
   schema:author "Renato Ortiz" ;
   schema:datePublished "1991" ;
-  schema:publisher "Editora Brasiliense eBooks" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda> ;
-  dcterms:subject "Race, Identity, and Education in Brazil", "Religion and Society in Latin America", "Urban and sociocultural dynamics", "Umbanda" .
+  dcterms:subject "Access: Community" .

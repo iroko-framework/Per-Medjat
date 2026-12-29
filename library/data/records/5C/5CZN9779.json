@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5CZN9779",
-    "version": 6617,
+    "version": 7608,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5CZN9779",
     "dateAdded": "2026-05-19T13:28:36Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The miracle of creolization : a retrospective",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Cuban History and Society",
       "Race, History, and American Society"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1163/13822373-90002557"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

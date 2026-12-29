@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "W23ZGVLL",
-    "version": 6806,
+    "version": 7251,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/W23ZGVLL",
     "dateAdded": "2026-05-19T14:18:30Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A lei de 10 de junho de 1835",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Race, Identity, and Education in Brazil"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.47749/t/unicamp.2012.896850"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

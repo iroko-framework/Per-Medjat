@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3MZWH2Y6",
-    "version": 5599,
+    "version": 7394,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3MZWH2Y6",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "Grammar and Dictionary of the Yoruba Language, with an Introductory Description of the Country and People of Yoruba",
@@ -60,6 +60,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Medjat Lexicon",
       "Yoruba language",
       "dictionaries"
@@ -98,6 +99,11 @@
       "field": "041",
       "label": "Language",
       "value": "English [en]; Yorùbá [yo]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

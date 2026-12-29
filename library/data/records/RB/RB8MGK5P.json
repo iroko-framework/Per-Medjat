@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RB8MGK5P",
-    "version": 6704,
+    "version": 7447,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RB8MGK5P",
     "dateAdded": "2026-05-19T14:17:05Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Legislation and its effects on race relations in southeastern Indiana, 1785-1860.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "American History and Culture"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.18297/etd/1485"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

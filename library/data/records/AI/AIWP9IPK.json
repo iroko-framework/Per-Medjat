@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "AIWP9IPK",
-    "version": 6758,
+    "version": 7555,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/AIWP9IPK",
     "dateAdded": "2026-05-19T14:17:41Z",
-    "dateModified": "2026-12-28T15:54:09Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slavery in al-Bulqīnī's fatwas",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Global Maritime and Colonial Histories",
       "Islamic Studies and History",
       "Medieval History and Crusades"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository (National Repository of Grey Literature), 2025."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

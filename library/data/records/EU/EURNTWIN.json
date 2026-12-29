@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "EURNTWIN",
-    "version": 6696,
+    "version": 7453,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/EURNTWIN",
     "dateAdded": "2026-05-19T14:17:01Z",
-    "dateModified": "2026-12-28T15:54:02Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Liberated Africans in the Atlantic World : the courts of Mixed Commission in Havana and Rio de Janeiro 1819-1871",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade",
       "Cuban History and Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York), 2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

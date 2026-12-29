@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WS32QGFV",
-    "version": 6816,
+    "version": 7414,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WS32QGFV",
     "dateAdded": "2026-05-19T14:18:39Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "In Whose Image: The Emergence, Development, and Challenge of African-American Evangelicalism",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Religion, Society, and Development",
       "Religion, Spirituality, and Psychology",
       "Theological Perspectives and Practices"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "DukeSpace (Duke University), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

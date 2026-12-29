@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "33TPMQJM",
-    "version": 6514,
+    "version": 7165,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/33TPMQJM",
     "dateAdded": "2026-05-18T23:51:44Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:14:27Z"
   },
   "display": {
     "title": "O festim dos bruxos : estudos sobre a religião no Brasil",
@@ -23,10 +23,10 @@
     ],
     "year": "1987",
     "date": "1987",
-    "publisher": "Medical Entomology and Zoology",
-    "publicationTitle": "Medical Entomology and Zoology",
+    "publisher": "",
+    "publicationTitle": "",
     "bookTitle": "",
-    "journalAbbreviation": "Medical Entomology and Zoology",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Food, Nutrition, and Cultural Practices",
-      "Religion and Society in Latin America",
-      "Urban and sociocultural dynamics"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -76,22 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Medical Entomology and Zoology, 1987."
+      "value": "1987."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Food, Nutrition, and Cultural Practices"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Urban and sociocultural dynamics"
+      "value": "Access: Community"
     },
     {
       "field": "655",

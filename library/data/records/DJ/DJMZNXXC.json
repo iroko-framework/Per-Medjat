@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "DJMZNXXC",
-    "version": 6788,
+    "version": 7635,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/DJMZNXXC",
     "dateAdded": "2026-05-19T14:18:12Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Trouble in our Fields: Health and Human Rights among Mexican and Caribbean Migrant Farm Workers in Canada",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Employment and Welfare Studies",
       "Food Security and Health in Diverse Populations",
       "Migration and Labor Dynamics"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "TSpace, 2010."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

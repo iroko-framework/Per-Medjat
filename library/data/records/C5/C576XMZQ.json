@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "C576XMZQ",
-    "version": 6808,
+    "version": 7626,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/C576XMZQ",
     "dateAdded": "2026-05-19T14:18:32Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:38Z"
   },
   "display": {
     "title": "The Social Reproduction of Systemic Racial Inequality",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Employment and Welfare Studies",
       "Labor Movements and Unions",
       "Social Policy and Reform Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "OakTrust (Texas A&M University Libraries), 2013."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

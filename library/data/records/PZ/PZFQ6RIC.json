@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PZFQ6RIC",
-    "version": 6547,
+    "version": 7548,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PZFQ6RIC",
     "dateAdded": "2026-05-19T13:27:29Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Sikanékue, Mujer Fundacional En Abakuá",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Latin American Cultural Politics",
       "Latin American socio-political dynamics"
     ]
@@ -81,6 +82,11 @@
       "field": "300",
       "label": "Extent",
       "value": "111 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

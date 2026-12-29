@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PS8SDV2J",
-    "version": 6950,
+    "version": 7141,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PS8SDV2J",
     "dateAdded": "2026-06-19T16:45:00Z",
-    "dateModified": "2026-12-28T15:54:32Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Ifá Lucumí",
@@ -36,14 +36,11 @@
     "pages": "",
     "abstract": "",
     "doi": "",
-    "url": "https://openlibrary.org/works/OL32274161W",
-    "isbn": "85-347-0568-2",
+    "url": "",
+    "isbn": "",
     "issn": "",
     "university": "",
-    "language": "pt",
-    "languageCodes": [
-      "pt"
-    ]
+    "language": ""
   },
   "publicTags": {
     "recordType": "Book",
@@ -52,24 +49,11 @@
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "Portuguese"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African influences",
-      "Afro-Caribbean cults",
-      "Divination",
-      "History",
-      "Ifa (Religion)",
-      "Orisha religion",
-      "Orishas",
-      "Religion",
-      "Yoruba (African people)"
-    ],
-    "languageCodes": [
-      "pt"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -93,59 +77,9 @@
       "value": "2020."
     },
     {
-      "field": "020",
-      "label": "ISBN",
-      "value": "85-347-0568-2"
-    },
-    {
-      "field": "041",
-      "label": "Language",
-      "value": "Portuguese [pt]"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "African influences"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Afro-Caribbean cults"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Divination"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "History"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Ifa (Religion)"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Orisha religion"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Orishas"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Yoruba (African people)"
+      "value": "Access: Community"
     },
     {
       "field": "655",

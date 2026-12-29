@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HJE4FXT5",
-    "version": 6983,
+    "version": 7399,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HJE4FXT5",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Hearing the mermaid's song: the Umbanda religion in Rio de Janeiro",
@@ -55,6 +55,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Anthropological Studies and Insights",
       "Religion and Society in Latin America"
     ]
@@ -88,6 +89,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5860/choice.47-6328"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

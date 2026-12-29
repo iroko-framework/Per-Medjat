@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CJXKPZZR",
-    "version": 6837,
+    "version": 7295,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CJXKPZZR",
     "dateAdded": "2026-05-19T14:18:59Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Australian women and the Great War : aspects of ideological change with particular emphasis on Queensland",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Australian History and Society"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.14264/375281"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

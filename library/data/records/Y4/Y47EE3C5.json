@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "Y47EE3C5",
-    "version": 96,
+    "version": 7441,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/Y47EE3C5",
     "dateAdded": "2026-05-08T21:44:40Z",
-    "dateModified": "2026-05-08T21:44:40Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "Las finanzas de las ciudades novohispanas ante el reformismo borbónico: una propuesta historiográfica",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Bourbon reforms",
       "New Spain",
       "colonial cities",
@@ -79,6 +80,11 @@
       "field": "264",
       "label": "Published",
       "value": "Mélanges de la Casa de Velázquez, 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

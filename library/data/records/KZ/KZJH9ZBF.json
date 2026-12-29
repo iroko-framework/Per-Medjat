@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KZJH9ZBF",
-    "version": 6812,
+    "version": 7515,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KZJH9ZBF",
     "dateAdded": "2026-05-19T14:18:36Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Poverty, living conditions and social relations : aspects of life in Cape Town in the 1830's",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Dutch Social and Cultural Studies",
       "Historical Education Studies Worldwide"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Open University of Cape Town (University of Cape Town), 1977."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

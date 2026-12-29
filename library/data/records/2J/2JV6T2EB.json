@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "2JV6T2EB",
-    "version": 6985,
+    "version": 7177,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/2JV6T2EB",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:31Z"
   },
   "display": {
     "title": "religion, class, and context: continuities and discontinuities in Brazilian Umbanda",
@@ -19,10 +19,6 @@
       {
         "role": "author",
         "name": "Diana Brown"
-      },
-      {
-        "role": "editor",
-        "name": "Mario Bick"
       }
     ],
     "year": "1987",
@@ -30,17 +26,17 @@
     "publisher": "American Ethnologist",
     "publicationTitle": "American Ethnologist",
     "bookTitle": "",
-    "journalAbbreviation": "American Ethnologist",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "14",
-    "issue": "1",
-    "pages": "73-93",
-    "abstract": "Earlier research on Afro‐Brazilian religions, influenced by static and simplistic models of syncretism and acculturation, underestimated their fluid and politically sensitive nature. Recent ethnographic and historical approaches to these religions show a complex interplay among elements of Catholicism, African, and other religious practices that responds to changing political and social conditions. This processual complexity is illustrated in the history of Umbanda, which has relied on various sources for the construction of its ideology and ritual within contexts variously charged by the expression of class interests, racial identities, and political positions.",
-    "doi": "10.1525/ae.1987.14.1.02a00050",
-    "url": "https://doi.org/10.1525/ae.1987.14.1.02a00050",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -48,20 +44,16 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Anthropological Studies and Insights",
-      "Religion and Society Interactions",
-      "Religion and Society in Latin America"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -85,39 +77,9 @@
       "value": "American Ethnologist, 1987."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "73-93 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1525/ae.1987.14.1.02a00050"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Anthropological Studies and Insights"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society Interactions"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
-    },
-    {
-      "field": "700",
-      "label": "Added entry - editor",
-      "value": "Mario Bick"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -128,16 +90,8 @@
   "linkedData": {
     "ttl": "/library/data/rdf/2J/2JV6T2EB.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1525/ae.1987.14.1.02a00050"
-    ],
-    "about": [
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "sameAs": [],
+    "about": [],
     "authorityMappings": []
   }
 }

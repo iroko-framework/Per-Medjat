@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "7GJ66V9P",
-    "version": 111,
+    "version": 7564,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/7GJ66V9P",
     "dateAdded": "2026-05-14T15:45:23Z",
-    "dateModified": "2026-05-14T15:45:23Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "Sorting things Out: classification and its consequences",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Classification",
       "Knowledge",
       "Sociology of"
@@ -91,6 +92,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "0-262-26907-4"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "M3T43XL3",
-    "version": 6664,
+    "version": 7437,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/M3T43XL3",
     "dateAdded": "2026-05-19T13:29:02Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La Revolución La Hicieron Los Hombres, Los Machos: La Remise En Cause Du Machisme Dans De Cierta Manera (1974-1977), De Sara Gómez",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cinema History and Criticism",
       "Spanish Culture and Identity"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "HAL (Le Centre pour la Communication Scientifique Directe), 2020."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

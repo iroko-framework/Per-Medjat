@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "P44XDE5V",
-    "version": 196,
+    "version": 7496,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/P44XDE5V",
     "dateAdded": "2026-05-14T15:45:23Z",
-    "dateModified": "2026-05-18T14:30:33Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "Of things said and unsaid: Power, archival silences, and power in silence",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archives",
       "Collective memory",
       "Freedom of information",
@@ -80,6 +81,11 @@
       "field": "264",
       "label": "Published",
       "value": "Ottawa: Association of Canadian Archivists, 2006."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

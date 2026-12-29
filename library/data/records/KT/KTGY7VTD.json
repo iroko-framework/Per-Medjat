@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KTGY7VTD",
-    "version": 6497,
+    "version": 7540,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KTGY7VTD",
     "dateAdded": "2026-05-18T18:57:35Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Rupture and renewal in the Polynesian iconoclasm Sissons, Jeffrey (2014) The Polynesian Iconoclasm: Religious Revolution and the Seasonality of Power. New York and Oxford: Berghahn Books, 160 pp, USD85.00, hbk, ISBN: 9781782384137.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Climate Change, Adaptation, Migration",
       "Island Studies and Pacific Affairs",
       "Pacific and Southeast Asian Studies"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1111/apv.12102"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

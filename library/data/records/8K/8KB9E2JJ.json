@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8KB9E2JJ",
-    "version": 6702,
+    "version": 7495,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8KB9E2JJ",
     "dateAdded": "2026-05-19T14:17:04Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "O trabalho análogo ao escravo na Justiça do Trabalho",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Brazilian Legal Issues",
       "Development, Ethics, and Society",
       "Social and Political Issues"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.47749/t/unicamp.2020.1128753"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

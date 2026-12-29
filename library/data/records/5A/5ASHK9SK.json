@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5ASHK9SK",
-    "version": 6677,
+    "version": 7607,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5ASHK9SK",
     "dateAdded": "2026-05-19T13:29:09Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The Many Faces of Art in Global Africa",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Cultural Industries and Urban Development",
       "Fashion and Cultural Textiles"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.30958/ajha.2-4-2"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

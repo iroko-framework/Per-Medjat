@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ANGVWVR7",
-    "version": 6474,
+    "version": 7573,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ANGVWVR7",
     "dateAdded": "2026-05-18T18:57:29Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "Text-Based Emergency Alert Framework for Under-Resourced Languages in Southern Nigeria",
@@ -65,6 +65,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Natural Language Processing Techniques",
       "Speech and dialogue systems"
     ]
@@ -98,6 +99,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1201/9781003313267-5"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

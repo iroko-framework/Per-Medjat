@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "J52XLG83",
-    "version": 6603,
+    "version": 7458,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/J52XLG83",
     "dateAdded": "2026-05-19T13:28:26Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Los Abakuá: Identidadyresistencia Cultural En La Historia Cubana",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Afro-Latin American Studies",
       "Cuban History and Society",
       "Historical Studies in Central America"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.35645/1711-011-003-012"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

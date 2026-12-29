@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VZFK8YQ5",
-    "version": 6815,
+    "version": 7527,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VZFK8YQ5",
     "dateAdded": "2026-05-19T14:18:38Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Recasting Caste: Histories of Dalit Transnationalism and the Internationalization of Caste Discrimination.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Diverse Philosophical and Cultural Studies",
       "Indian Economic and Social Development",
       "Indian History and Philosophy"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2013."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

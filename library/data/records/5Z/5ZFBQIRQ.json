@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5ZFBQIRQ",
-    "version": 151,
+    "version": 7551,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5ZFBQIRQ",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slave emancipation in cuba",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Enslaved persons -- Emancipation -- Cuba",
       "Plantation life -- Cuba -- History -- 19th century",
       "Sugar trade -- Cuba -- History -- 19th century"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Pittsburgh, Pa: University of Pittsburgh Press, 2000."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

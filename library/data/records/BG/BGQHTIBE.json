@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BGQHTIBE",
-    "version": 6804,
+    "version": 7325,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BGQHTIBE",
     "dateAdded": "2026-05-19T14:18:28Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Company culture : information, scholarship, and the East India Company settlements 1660-1720s",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Global Maritime and Colonial Histories"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Queen Mary Research Online (Queen Mary University of London), 2010."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

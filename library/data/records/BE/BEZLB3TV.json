@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BEZLB3TV",
-    "version": 6986,
+    "version": 7221,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BEZLB3TV",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:35Z"
   },
   "display": {
     "title": "Umbanda : religion and politics in urban Brazil",
@@ -23,10 +23,10 @@
     ],
     "year": "1986",
     "date": "1986",
-    "publisher": "Columbia University Press eBooks",
-    "publicationTitle": "Columbia University Press eBooks",
+    "publisher": "",
+    "publicationTitle": "",
     "bookTitle": "",
-    "journalAbbreviation": "Columbia University Press eBooks",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -34,7 +34,7 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "The history and development of the Brazilian religion Umbanda are explored in this text. The author describes the defining features of the religion, its practices, followers and beliefs, its dramatic geographical spread across the country, and its relationship to rapid urban growth.",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -44,18 +44,16 @@
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Religion and Society in Latin America"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -76,17 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Columbia University Press eBooks, 1986."
+      "value": "1986."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -98,13 +91,7 @@
     "ttl": "/library/data/rdf/BE/BEZLB3TV.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

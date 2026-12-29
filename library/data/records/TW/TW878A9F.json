@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TW878A9F",
-    "version": 130,
+    "version": 7287,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TW878A9F",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Archives power: memory, accountability, and social justice",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archives -- Political aspects",
       "Archives -- Social aspects",
       "Archivists -- Professional ethics",
@@ -84,6 +85,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "1-931666-30-X"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

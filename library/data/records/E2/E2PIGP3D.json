@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "E2PIGP3D",
-    "version": 6761,
+    "version": 7651,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/E2PIGP3D",
     "dateAdded": "2026-05-19T14:17:44Z",
-    "dateModified": "2026-12-28T15:54:09Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "What God Hath Wrought: The Embodiment of Freedom in the Thirteenth Amendment",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Biblical Studies and Interpretation"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Rice Digital Scholarship Archive (Rice University), 1982."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

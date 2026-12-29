@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TDYPAVS4",
-    "version": 71,
+    "version": 7167,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TDYPAVS4",
     "dateAdded": "2026-05-05T19:42:33Z",
-    "dateModified": "2026-05-05T19:42:33Z"
+    "dateModified": "2026-12-28T21:14:27Z"
   },
   "display": {
     "title": "Oral Tradition in the Cult of the Orishas and its Connection with the History of the Yoruba",
@@ -31,12 +31,12 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "1",
-    "issue": "1",
-    "pages": "61-63",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "abstract": "",
     "doi": "",
-    "url": "https://www.jstor.org/stable/41856616",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,9 +50,11 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -75,9 +77,9 @@
       "value": "Historical Society of Nigeria, 1956."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "61-63 p."
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Community"
     },
     {
       "field": "655",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "6QR2D35R",
-    "version": 132,
+    "version": 7655,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/6QR2D35R",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "Wicked flesh: Black women, intimacy, and freedom in the Atlantic world",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African American women -- Louisiana -- New Orleans",
       "African Americans -- Kinship -- History -- 18th ce",
       "African diaspora -- History -- 18th century",
@@ -87,6 +88,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-8122-9724-9"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

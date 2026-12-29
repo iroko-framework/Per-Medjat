@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MP9FK9XE",
-    "version": 6442,
+    "version": 7155,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MP9FK9XE",
     "dateAdded": "2026-05-04T01:04:16Z",
-    "dateModified": "2026-12-28T15:53:34Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Los negros brujos",
@@ -27,7 +27,7 @@
     "publicationTitle": "",
     "bookTitle": "",
     "journalAbbreviation": "",
-    "place": "Madrid",
+    "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
@@ -40,34 +40,20 @@
     "isbn": "",
     "issn": "",
     "university": "",
-    "language": "es",
-    "languageCodes": [
-      "es"
-    ]
+    "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Abakua",
-      "Palo Mayombe",
-      "Palo Monte"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "Spanish"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Afro-Cuban religion",
-      "Cuba",
-      "colonial ethnography"
-    ],
-    "languageCodes": [
-      "es"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -88,42 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Madrid: Librería de Fernando Fé, 1906."
-    },
-    {
-      "field": "041",
-      "label": "Language",
-      "value": "Spanish [es]"
+      "value": "Librería de Fernando Fé, 1906."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Afro-Cuban religion"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Cuba"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "colonial ethnography"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Abakua"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Palo Mayombe"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Palo Monte"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -135,23 +91,7 @@
     "ttl": "/library/data/rdf/MP/MP9FK9XE.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Abakua",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua"
-      },
-      {
-        "label": "Palo Mayombe",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-palo-mayombe"
-      },
-      {
-        "label": "Palo Monte",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-palo-monte"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

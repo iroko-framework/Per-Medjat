@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TUGXX643",
-    "version": 6719,
+    "version": 7413,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TUGXX643",
     "dateAdded": "2026-05-19T14:17:11Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "In the Clearing: Black Female Bodies, Space and Settler Colonial Landscapes",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Literature and Culture",
       "Canadian Identity and History",
       "Latin American and Latino Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository at the University of Maryland (University of Maryland College Park), 2013."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

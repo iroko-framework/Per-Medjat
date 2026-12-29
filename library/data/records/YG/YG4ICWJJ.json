@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YG4ICWJJ",
-    "version": 6881,
+    "version": 7661,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YG4ICWJJ",
     "dateAdded": "2026-05-19T14:19:38Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:15:41Z"
   },
   "display": {
     "title": "“Chibata” return: the reproduction of analogue to slave work through the centuries and the challenges for their combat in the 21st century brazilian scenario",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Health, Education, and Cultural Studies",
       "History of Colonial Brazil",
       "Migration, Racism, and Human Rights"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas), 2019."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

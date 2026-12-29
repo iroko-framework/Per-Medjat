@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IVJB4554",
-    "version": 6512,
+    "version": 7105,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IVJB4554",
     "dateAdded": "2026-05-18T23:51:40Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:14:19Z"
   },
   "display": {
     "title": "Bruxos e Magos",
@@ -26,24 +26,21 @@
     "publisher": "África",
     "publicationTitle": "África",
     "bookTitle": "",
-    "journalAbbreviation": "África",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
-    "issue": "14-15",
-    "pages": "69-80",
-    "abstract": "Este trabalho está relacionado com um tipo específico de abordagem da problemática da possessão e da feitiçaria em sociedades negro-africanas, permitindo situar a questão em nível material e concreto que transcende o enfoque meramente religioso ou psicológico. Essa abordagem envolve necessariamente a noção de pessoa tal como se formula no quadro de valores civilizatórios da África profunda e o chamado princípio vital de animalidade e espiritualidade de “duplo” ou “sombra”.",
-    "doi": "10.11606/issn.2526-303x.v0i14-15p69-80",
-    "url": "https://doi.org/10.11606/issn.2526-303x.v0i14-15p69-80",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
-    "language": "pt",
-    "languageCodes": [
-      "pt"
-    ]
+    "language": ""
   },
   "publicTags": {
     "recordType": "Journal Article",
@@ -52,18 +49,11 @@
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "Portuguese"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Development, Ethics, and Society",
-      "Literature, Culture, and Criticism",
-      "Race, Identity, and Education in Brazil"
-    ],
-    "languageCodes": [
-      "pt"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -87,34 +77,9 @@
       "value": "África, 1992."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "69-80 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.11606/issn.2526-303x.v0i14-15p69-80"
-    },
-    {
-      "field": "041",
-      "label": "Language",
-      "value": "Portuguese [pt]"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Development, Ethics, and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Literature, Culture, and Criticism"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Race, Identity, and Education in Brazil"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -125,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/IV/IVJB4554.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.11606/issn.2526-303x.v0i14-15p69-80"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

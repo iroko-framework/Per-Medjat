@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IVSJQXN8",
-    "version": 6944,
+    "version": 7550,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IVSJQXN8",
     "dateAdded": "2026-05-19T14:20:21Z",
-    "dateModified": "2026-12-28T15:54:32Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Silver or scarcity: the material culture of early nineteenth century Fairfax County, Virginia",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Architecture, Design, and Social History",
       "Fashion and Cultural Textiles",
       "Historical and Cultural Archaeology Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Library, Museums and Press - UDSpace (University of Delaware), 1989."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

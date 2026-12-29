@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "2WE4ZJ8N",
-    "version": 6736,
+    "version": 7457,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/2WE4ZJ8N",
     "dateAdded": "2026-05-19T14:17:18Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Literaturas africanas e afro-brasileira no ensino fundamental II",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Linguistics and Education Research",
       "Literature, Culture, and Criticism",
       "Race, Identity, and Education in Brazil"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.11606/d.8.2015.tde-11122015-131614"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

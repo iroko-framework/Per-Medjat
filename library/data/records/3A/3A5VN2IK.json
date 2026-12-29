@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3A5VN2IK",
-    "version": 6887,
+    "version": 7489,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3A5VN2IK",
     "dateAdded": "2026-05-19T14:19:42Z",
-    "dateModified": "2026-12-28T15:54:22Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "Negotiating Identities, Striving for State Recongition: Blacks in Cordoba, Argentina 1776-1853",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Cuban History and Society",
       "Politics and Society in Latin America"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25148/etd.fi11080808"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

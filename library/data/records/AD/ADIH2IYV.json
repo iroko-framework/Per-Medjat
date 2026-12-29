@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ADIH2IYV",
-    "version": 6707,
+    "version": 7657,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ADIH2IYV",
     "dateAdded": "2026-05-19T14:17:06Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "Women and the Law of Property Under Louisiana Civil Law, 1782--1835.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Gender, Labor, and Family Dynamics",
       "Historical Economic and Social Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_disstheses.320"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

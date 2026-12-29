@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "W4BG6LLF",
-    "version": 6911,
+    "version": 7642,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/W4BG6LLF",
     "dateAdded": "2026-05-19T14:19:58Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Urban utopias in Havana's representations. An interdisciplinary analysis",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Middlesex University Research Repository (Middlesex University Of London), 2008."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

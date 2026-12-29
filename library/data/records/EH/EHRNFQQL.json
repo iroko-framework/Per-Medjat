@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "EHRNFQQL",
-    "version": 1466,
+    "version": 7147,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/EHRNFQQL",
     "dateAdded": "2026-05-05T00:47:15Z",
-    "dateModified": "2026-05-05T00:48:12Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "La sociedad secreta Abakuá",
@@ -27,8 +27,8 @@
     "publicationTitle": "",
     "bookTitle": "",
     "journalAbbreviation": "",
-    "place": "Miami, Fla",
-    "edition": "Rev. ed.",
+    "place": "",
+    "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
@@ -44,20 +44,16 @@
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Abakua"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Colección del Chicherekú",
-      "Sociedad Abakuá",
-      "Witchcraft -- Cuba"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -76,34 +72,14 @@
       "value": "La sociedad secreta Abakuá"
     },
     {
-      "field": "250",
-      "label": "Edition",
-      "value": "Rev. ed."
-    },
-    {
       "field": "264",
       "label": "Published",
-      "value": "Miami, Fla: Ediciones CR, 1970."
+      "value": "Ediciones CR, 1970."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Colección del Chicherekú"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Sociedad Abakuá"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Witchcraft -- Cuba"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Abakua"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -115,13 +91,7 @@
     "ttl": "/library/data/rdf/EH/EHRNFQQL.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Abakua",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

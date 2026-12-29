@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "G7V3AN9R",
-    "version": 6848,
+    "version": 7322,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/G7V3AN9R",
     "dateAdded": "2026-05-19T14:19:15Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Citizen Marx: the relationship between Karl Marx and republicanism",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Marxism and Critical Theory",
       "Political Economy and Marxism",
       "Political Theory and Influence"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5287/ora-z65ypyvx1"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

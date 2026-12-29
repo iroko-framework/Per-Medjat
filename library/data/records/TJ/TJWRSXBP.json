@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TJWRSXBP",
-    "version": 6832,
+    "version": 7244,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TJWRSXBP",
     "dateAdded": "2026-05-19T14:18:52Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A Collection of Discrete Essays with the Common Theme of Gender and Slavery at the Cape of Good Hope with a Focus on the 1820s",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Colonialism, slavery, and trade",
       "Global Maritime and Colonial Histories"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Open University of Cape Town (University of Cape Town), 1993."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

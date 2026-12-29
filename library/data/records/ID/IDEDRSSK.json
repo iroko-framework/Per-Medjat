@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IDEDRSSK",
-    "version": 6540,
+    "version": 7102,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IDEDRSSK",
     "dateAdded": "2026-05-19T13:27:25Z",
-    "dateModified": "2026-12-28T15:53:42Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "Bongó Itá: leopard society music and language in West Africa, Western Cuba, and New York City",
@@ -26,17 +26,17 @@
     "publisher": "African and Black Diaspora An International Journal",
     "publicationTitle": "African and Black Diaspora An International Journal",
     "bookTitle": "",
-    "journalAbbreviation": "African and Black Diaspora An International Journal",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "5",
-    "issue": "1",
-    "pages": "85-103",
-    "abstract": "The Abakuá mutual-aid society of Cuba, recreated from the Ékpè leopard society of West Africa's Cross River basin, is a richly detailed example of African cultural transmission to the Americas. Its material culture, such as masquerades and drum construction, as well as rhythmic structures, are largely based on Ékpè models. Its ritual language is expressed through hundreds of chants that identify source regions and historical events; many can be interpreted by speakers of Èfìk, the pre-colonial lingua franca of the Cross River region (Miller 2005). With the help of both Ékpè and Abakuá leaders, I have examined relationships between the musical practices of West African Ékpè, Cuban Abakuá, as well as Cuban migrants to the United States whose commercial recordings have evoked West African places and events historically relevant to Abakuá, meanwhile contributing to the evolution of North American jazz.",
-    "doi": "10.1080/17528631.2012.629437",
-    "url": "https://doi.org/10.1080/17528631.2012.629437",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Caribbean and African Literature and Culture",
-      "Caribbean history, culture, and politics",
-      "Hispanic-African Historical Relations"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,29 +77,9 @@
       "value": "African and Black Diaspora An International Journal, 2011."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "85-103 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1080/17528631.2012.629437"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Caribbean and African Literature and Culture"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Caribbean history, culture, and politics"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Hispanic-African Historical Relations"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -112,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/ID/IDEDRSSK.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1080/17528631.2012.629437"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

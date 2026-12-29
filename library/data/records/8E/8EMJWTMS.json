@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8EMJWTMS",
-    "version": 6464,
+    "version": 7436,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8EMJWTMS",
     "dateAdded": "2026-05-18T18:57:20Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La muerte barroca: ceremonia y sociabilidad funeral en Huelva durante el siglo XVII",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical Art and Architecture Studies",
       "Historical Studies on Spain"
     ]
@@ -80,6 +81,11 @@
       "field": "264",
       "label": "Published",
       "value": "Universidad de Huelva eBooks, 1999."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

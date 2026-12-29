@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "C8338MEL",
-    "version": 6716,
+    "version": 7376,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/C8338MEL",
     "dateAdded": "2026-05-19T14:17:10Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:15:03Z"
   },
   "display": {
     "title": "Fantasies of Consent: Black Women's Sexual Labor in 19th Century New Orleans",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Literature: history, themes, analysis",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Access to Scholarship at Harvard (DASH) (Harvard University), 2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

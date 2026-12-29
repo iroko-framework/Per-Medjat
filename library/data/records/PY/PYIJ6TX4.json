@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PYIJ6TX4",
-    "version": 6847,
+    "version": 7609,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PYIJ6TX4",
     "dateAdded": "2026-05-19T14:19:14Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The Missouri compromise revisited",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "American History and Culture",
       "Mormonism, Religion, and History"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Durham e-Theses (Durham University), 1990."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

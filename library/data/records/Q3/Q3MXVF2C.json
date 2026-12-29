@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "Q3MXVF2C",
-    "version": 6774,
+    "version": 7324,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/Q3MXVF2C",
     "dateAdded": "2026-05-19T14:17:59Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Commemorations and conflicts in the production of South African national pasts : the 1952 Jan van Riebeeck tercentenary festival",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "South African History and Culture"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Open University of Cape Town (University of Cape Town), 1997."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

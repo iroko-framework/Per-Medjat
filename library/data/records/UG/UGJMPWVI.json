@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "UGJMPWVI",
-    "version": 6671,
+    "version": 7255,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/UGJMPWVI",
     "dateAdded": "2026-05-19T13:29:06Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A Short Introduction to the Military Units to Aid Production (UMAP), Cuba, 1965–1968",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1093/acrefore/9780199366439.013.1107"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

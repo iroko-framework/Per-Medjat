@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "T4R62BSS",
-    "version": 5617,
+    "version": 7501,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/T4R62BSS",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Os africanos no Brasil",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African languages",
       "Bahia",
       "Brazil",
@@ -91,6 +92,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

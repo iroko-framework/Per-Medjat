@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "35TPVIXL",
-    "version": 6721,
+    "version": 7454,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/35TPVIXL",
     "dateAdded": "2026-05-19T14:17:11Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Liberating the family? Gender, labor, and sexuality in the rural Western Cape, South Africa, 1823-1853. (Volumes I and II).",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "South African History and Culture"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 1993."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

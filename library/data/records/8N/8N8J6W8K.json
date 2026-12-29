@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8N8J6W8K",
-    "version": 6919,
+    "version": 7583,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8N8J6W8K",
     "dateAdded": "2026-05-19T14:20:01Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The Biafran frontier, trade, slaves, and Aro society, c. 1750-1905",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture analysis",
       "African history and culture studies",
       "Historical and Contemporary Political Dynamics"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "TSpace (University of Toronto), 1999."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

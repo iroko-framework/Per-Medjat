@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FRDFX2CH",
-    "version": 6579,
+    "version": 7084,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FRDFX2CH",
     "dateAdded": "2026-05-19T13:27:55Z",
-    "dateModified": "2026-12-28T15:53:47Z"
+    "dateModified": "2026-12-28T21:14:17Z"
   },
   "display": {
     "title": "Abakuá",
@@ -33,10 +33,10 @@
     "seriesNumber": "",
     "volume": "",
     "issue": "",
-    "pages": "212-218",
+    "pages": "",
     "abstract": "",
-    "doi": "10.2307/j.ctv11cw953.48",
-    "url": "https://doi.org/10.2307/j.ctv11cw953.48",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Computer science"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,19 +77,9 @@
       "value": "2004."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "212-218 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.2307/j.ctv11cw953.48"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Computer science"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -100,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/FR/FRDFX2CH.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.2307/j.ctv11cw953.48"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

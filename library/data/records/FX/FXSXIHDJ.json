@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FXSXIHDJ",
-    "version": 6852,
+    "version": 7310,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FXSXIHDJ",
     "dateAdded": "2026-05-19T14:19:20Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Calypso as a Vehicle for Political Commentary: An Endangered Musical Species",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Music History and Culture"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.22215/etd/2015-11142"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

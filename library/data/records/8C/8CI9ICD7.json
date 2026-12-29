@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8CI9ICD7",
-    "version": 6786,
+    "version": 7558,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8CI9ICD7",
     "dateAdded": "2026-05-19T14:18:10Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slavery, Fear, and Disunion in the Lone Star State: Texans' Attitudes toward Secession and the Union, 1846-1861",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Irish and British Studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "University of North Texas Digital Library (University of North Texas), 1972."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

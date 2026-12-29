@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZC4Y94QG",
-    "version": 6454,
+    "version": 7134,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZC4Y94QG",
     "dateAdded": "2026-05-18T18:57:15Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Gender Exclusion: A Study of Oro Cult among Awori of Ojo, Nigeria",
@@ -26,17 +26,17 @@
     "publisher": "Journal of International Social Research",
     "publicationTitle": "Journal of International Social Research",
     "bookTitle": "",
-    "journalAbbreviation": "Journal of International Social Research",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "8",
-    "issue": "38",
-    "pages": "550-550",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "abstract": "",
-    "doi": "10.17719/jisr.20153813665",
-    "url": "https://doi.org/10.17719/jisr.20153813665",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Religion and Sociopolitical Dynamics in Nigeria"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,19 +77,9 @@
       "value": "Journal of International Social Research, 2015."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "550-550 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.17719/jisr.20153813665"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Religion and Sociopolitical Dynamics in Nigeria"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -100,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/ZC/ZC4Y94QG.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.17719/jisr.20153813665"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

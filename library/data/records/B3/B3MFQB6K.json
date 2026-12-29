@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "B3MFQB6K",
-    "version": 6705,
+    "version": 7557,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/B3MFQB6K",
     "dateAdded": "2026-05-19T14:17:06Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slavery in the Republic of Texas",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archaeology and Natural History",
       "Cuban History and Society",
       "Latin American and Latino Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "University of North Texas Digital Library (University of North Texas), 1982."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

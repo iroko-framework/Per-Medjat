@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZF6BBHF8",
-    "version": 6809,
+    "version": 7547,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZF6BBHF8",
     "dateAdded": "2026-05-19T14:18:33Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Shades of grey: slaveholding free women of color in antebellum New Orleans, 1800-1840",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Cuban History and Society",
       "Race, History, and American Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_dissertations.3072"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

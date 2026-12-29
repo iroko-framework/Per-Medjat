@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MCRKSD9N",
-    "version": 6860,
+    "version": 7644,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MCRKSD9N",
     "dateAdded": "2026-05-19T14:19:27Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Victim of an 'Extraordinary Conspiracy'? Sir John Eardley Eardley-Wilmot Lieutenant-Governor of Van Diemen's Land 1843-46",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Australian History and Society",
       "Caribbean history, culture, and politics"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25959/23210483"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

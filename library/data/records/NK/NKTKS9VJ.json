@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "NKTKS9VJ",
-    "version": 5615,
+    "version": 7368,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/NKTKS9VJ",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "English-Tshi (Asante): A Dictionary",
@@ -60,6 +60,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Akan language",
       "Medjat Lexicon",
       "Twi language",
@@ -99,6 +100,11 @@
       "field": "041",
       "label": "Language",
       "value": "English [en]; twi [twi]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

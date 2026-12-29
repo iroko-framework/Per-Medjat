@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8PH48VQQ",
-    "version": 6729,
+    "version": 7278,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8PH48VQQ",
     "dateAdded": "2026-05-19T14:17:15Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:14:47Z"
   },
   "display": {
     "title": "An analysis of the evolution of the South African law on the warranty against latent defects",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Legal Issues in South Africa"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "UpSpace Institutional Repository (University of Pretoria), 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

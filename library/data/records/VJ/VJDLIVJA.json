@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VJDLIVJA",
-    "version": 6836,
+    "version": 7388,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VJDLIVJA",
     "dateAdded": "2026-05-19T14:18:58Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "From statutes to altars: sanctuary, manumission, and slavery in Christianised Rome",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Classical Antiquity Studies",
       "Classical Studies and Legal History",
       "Historical and Religious Studies of Rome"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25949/19442912"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

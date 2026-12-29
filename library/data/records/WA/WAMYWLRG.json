@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WAMYWLRG",
-    "version": 6820,
+    "version": 7370,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WAMYWLRG",
     "dateAdded": "2026-05-19T14:18:42Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "Entre o fim do tráfico e a abolição: a manutenção da escravidão em Pelotas, RS, na segunda metade do século XIX (1850 a 1884)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Migration, Racism, and Human Rights"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.11606/d.8.2012.tde-11032013-120538"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

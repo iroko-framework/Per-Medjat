@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LQNYGUV6",
-    "version": 6673,
+    "version": 7544,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LQNYGUV6",
     "dateAdded": "2026-05-19T13:29:07Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Sarita and the Revolution: Race and Cuban Cinema",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cinema and Media Studies",
       "Cuban History and Society"
     ]
@@ -86,6 +87,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.18352/erlacs.9642"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

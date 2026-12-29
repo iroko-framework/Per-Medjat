@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "9LC33LSF",
-    "version": 6663,
+    "version": 7261,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/9LC33LSF",
     "dateAdded": "2026-05-19T13:29:02Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "Abakuás en la ficción criminal cubana",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cinema History and Criticism",
       "Cuban History and Society",
       "Latin American Literature Studies"
@@ -82,6 +83,11 @@
       "field": "300",
       "label": "Extent",
       "value": "28-48 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

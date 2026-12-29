@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "499YE3HM",
-    "version": 6959,
+    "version": 7430,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/499YE3HM",
     "dateAdded": "2026-06-19T21:38:11Z",
-    "dateModified": "2026-12-28T15:54:33Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La africanía de la musica folklórica de Cuba",
@@ -62,6 +62,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Music",
       "African influences",
       "Black people",
@@ -110,6 +111,11 @@
       "field": "041",
       "label": "Language",
       "value": "Spanish [es]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

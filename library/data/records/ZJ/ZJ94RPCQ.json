@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZJ94RPCQ",
-    "version": 13,
+    "version": 7320,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZJ94RPCQ",
     "dateAdded": "2026-05-04T18:24:49Z",
-    "dateModified": "2026-05-04T18:24:49Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Charles Wright in Cuba, 1856-1867",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Public",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Public"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -83,6 +85,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-89887-059-6"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "655",

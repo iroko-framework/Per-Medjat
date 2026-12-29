@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FBCP777L",
-    "version": 6711,
+    "version": 7510,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FBCP777L",
     "dateAdded": "2026-05-19T14:17:08Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Policing Slavery: Order and the Development of Early Nineteenth-Century New Orleans and Salvador",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade",
       "Cuban History and Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25148/etd.fidc000107"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

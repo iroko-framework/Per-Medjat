@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GCLQ7AP9",
-    "version": 6873,
+    "version": 7619,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GCLQ7AP9",
     "dateAdded": "2026-05-19T14:19:34Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:15:34Z"
   },
   "display": {
     "title": "The Right to Petition for Redress of Grievances: Constitutional Development and Interpretations",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Criminal Law and Evidence",
       "Legal Rights and Human Rights",
       "Ombudsman and Human Rights"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "ThinkTech (Texas Tech University), 1971."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

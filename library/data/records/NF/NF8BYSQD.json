@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "NF8BYSQD",
-    "version": 2425,
+    "version": 7369,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/NF8BYSQD",
     "dateAdded": "2026-05-19T19:15:15Z",
-    "dateModified": "2026-05-19T19:15:15Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "Enslaved Fugitives in the Lesser Antilles, 1760s-1860s",
@@ -73,7 +73,9 @@
     ],
     "access": "Public",
     "custody": "metadata-only",
-    "subjects": [],
+    "subjects": [
+      "Access: Public"
+    ],
     "languageCodes": [
       "en"
     ]
@@ -112,6 +114,11 @@
       "field": "041",
       "label": "Language",
       "value": "English [en]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "700",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "NU3N2DCQ",
-    "version": 6735,
+    "version": 7333,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/NU3N2DCQ",
     "dateAdded": "2026-05-19T14:17:18Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:14:55Z"
   },
   "display": {
     "title": "Covert commerce : a social history of contraband trade in Venezuela, 1701-1789",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History and Politics in Latin America"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15781/t2gt5fh15"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

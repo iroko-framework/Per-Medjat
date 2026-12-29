@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "C2YCEA2N",
-    "version": 6888,
+    "version": 7630,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/C2YCEA2N",
     "dateAdded": "2026-05-19T14:19:43Z",
-    "dateModified": "2026-12-28T15:54:22Z"
+    "dateModified": "2026-12-28T21:15:38Z"
   },
   "display": {
     "title": "The Use of Slaves in Early Christianity: Slaves as Subjects of Life and Thought",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Biblical Studies and Interpretation",
       "Colonialism, slavery, and trade",
       "Development, Ethics, and Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Access to Scholarship at Harvard (DASH) (Harvard University), 2017."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

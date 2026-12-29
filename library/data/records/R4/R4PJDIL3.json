@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "R4PJDIL3",
-    "version": 6590,
+    "version": 7483,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/R4PJDIL3",
     "dateAdded": "2026-05-19T13:28:08Z",
-    "dateModified": "2026-12-28T15:53:48Z"
+    "dateModified": "2026-12-28T21:15:18Z"
   },
   "display": {
     "title": "Mito, literatura y nación: el mito de Sikán y la construcción del mundo Abakuá en Alejo Carpentier y Lydia Cabrera",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Literature, Magical Realism, García Márquez",
       "Philippine History and Culture"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5565/rev/mitologias.602"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

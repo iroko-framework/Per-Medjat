@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "B4V6W52V",
-    "version": 6747,
+    "version": 7498,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/B4V6W52V",
     "dateAdded": "2026-05-19T14:17:30Z",
-    "dateModified": "2026-12-28T15:54:08Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "On the transition from slave work to salaried work in Brazil under the perspective of E. Pashukanis General Theory of Law: the juridical phenomenon in the Brazilian capitalism formation.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Brazilian Legal Issues",
       "Health, Education, and Cultural Studies",
       "Social and Political Issues"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Library of Theses and Dissertations (Universidade de São Paulo), 2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

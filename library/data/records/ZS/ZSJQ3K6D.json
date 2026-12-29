@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZSJQ3K6D",
-    "version": 6741,
+    "version": 7456,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZSJQ3K6D",
     "dateAdded": "2026-05-19T14:17:24Z",
-    "dateModified": "2026-12-28T15:54:06Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Liberty like thunder: Law, history, and the emancipatory politics of Reconstruction America.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2003."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

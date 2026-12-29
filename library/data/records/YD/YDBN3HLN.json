@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YDBN3HLN",
-    "version": 6723,
+    "version": 7151,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YDBN3HLN",
     "dateAdded": "2026-05-19T14:17:13Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Law and Slavery: Attacks on the Legal Freedom of Slaves in the Province of Maranhão (1860-1888)",
@@ -23,10 +23,10 @@
     ],
     "year": "2013",
     "date": "2013",
-    "publisher": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
-    "publicationTitle": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+    "publisher": "",
+    "publicationTitle": "",
     "bookTitle": "",
-    "journalAbbreviation": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -34,9 +34,9 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "Submitted by Rosivalda Pereira (mrs.pereira@ufma.br) on 2017-05-19T21:11:51Z No. of bitstreams: 1 DaylanaLopes.pdf: 967909 bytes, checksum: d4929af48e68345562655ba36fba9449 (MD5)",
+    "abstract": "",
     "doi": "",
-    "url": "http://tedebc.ufma.br:8080/jspui/handle/tede/1455",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Colonialism, slavery, and trade",
-      "Historical Economic and Legal Thought",
-      "History of Colonial Brazil"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -76,22 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas), 2013."
+      "value": "2013."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Colonialism, slavery, and trade"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Historical Economic and Legal Thought"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "History of Colonial Brazil"
+      "value": "Access: Community"
     },
     {
       "field": "655",

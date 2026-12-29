@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8R8V6NVJ",
-    "version": 1477,
+    "version": 7166,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8R8V6NVJ",
     "dateAdded": "2026-05-05T19:42:33Z",
-    "dateModified": "2026-05-05T19:42:33Z"
+    "dateModified": "2026-12-28T21:14:27Z"
   },
   "display": {
     "title": "Obeah, Orisa, and religious identity in Trinidad. Volume II, Orisa: Africana nations and the power of black sacred imagination",
@@ -27,44 +27,33 @@
     "publicationTitle": "",
     "bookTitle": "",
     "journalAbbreviation": "",
-    "place": "Durham",
+    "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "\"Obeah, Orisa, and Religious Identity in Trinidad is an expansive two-volume examination of social imaginaries concerning Obeah and Yoruba-Orisa from colonialism to the present. Analyzing their entangled histories and systems of devotion, Tracey E. Hucks and Dianne M. Stewart articulate how these religions were criminalized during slavery and colonialism yet still demonstrated autonomous modes of expression and self-defense. In Volume II, Orisa, Stewart scrutinizes the West African heritage and religious imagination of Yoruba-Orisa devotees in Trinidad from the mid-nineteenth century to the present and explores their meaning-making traditions in the wake of slavery and colonialism. She investigates the pivotal periods of nineteenth-century liberated African resettlement, the twentieth-century Black Power movement, and subsequent campaigns for the civil right to religious freedom in Trinidad. Disrupting syncretism frameworks, Stewart probes the salience of Africa as a religious symbol and the prominence of Africana nations and religious nationalisms in projects of black belonging and identity formation, including those of Orisa mothers. Contributing to global womanist thought and activism, Yoruba-Orisa spiritual mothers disclose the fullness of the black religious imagination's affective, hermeneutic, and political capacities.\"-- Provided by publisher.",
-    "doi": "10.1515/9781478092773",
+    "abstract": "",
+    "doi": "",
     "url": "",
-    "isbn": "978-1-4780-2215-2",
+    "isbn": "",
     "issn": "",
     "university": "",
     "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Obeah",
-      "Trinidad Orisha"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Black people -- Trinidad and Tobago -- Trinidad --",
-      "Cults -- Law and legislation -- Trinidad and Tobag",
-      "Orisha",
-      "Orisha religion -- Trinidad and Tobago -- Trinidad",
-      "Postcolonialism -- Trinidad and Tobago -- Trinidad",
-      "Religion and law -- Trinidad and Tobago -- Trinida",
-      "Religion and sociology -- Trinidad and Tobago -- T",
-      "Religions -- African influences",
-      "Trinidad -- Religion -- African influences"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -85,72 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Durham: Duke University Press, 2022."
-    },
-    {
-      "field": "020",
-      "label": "ISBN",
-      "value": "978-1-4780-2215-2"
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1515/9781478092773"
+      "value": "Duke University Press, 2022."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Black people -- Trinidad and Tobago -- Trinidad --"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Cults -- Law and legislation -- Trinidad and Tobag"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Orisha"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Orisha religion -- Trinidad and Tobago -- Trinidad"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Postcolonialism -- Trinidad and Tobago -- Trinidad"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and law -- Trinidad and Tobago -- Trinida"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and sociology -- Trinidad and Tobago -- T"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religions -- African influences"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Trinidad -- Religion -- African influences"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Obeah"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Trinidad Orisha"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -161,21 +90,8 @@
   "linkedData": {
     "ttl": "/library/data/rdf/8R/8R8V6NVJ.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1515/9781478092773"
-    ],
-    "about": [
-      {
-        "label": "Obeah",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-obeah"
-      },
-      {
-        "label": "Trinidad Orisha",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-trinidad-orisha"
-      }
-    ],
+    "sameAs": [],
+    "about": [],
     "authorityMappings": []
   }
 }

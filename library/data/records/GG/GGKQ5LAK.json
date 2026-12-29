@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GGKQ5LAK",
-    "version": 6907,
+    "version": 7468,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GGKQ5LAK",
     "dateAdded": "2026-05-19T14:19:54Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Making Black Girls Real: Reconstructing Black Girlhood In the U.S., 1861-1963",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Gender Roles and Identity Studies",
       "Historical Studies on Reproduction, Gender, Health, and Societal Changes",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "University of Minnesota Digital Conservancy (University of Minnesota), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

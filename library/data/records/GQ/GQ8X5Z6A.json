@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GQ8X5Z6A",
-    "version": 6980,
+    "version": 7079,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GQ8X5Z6A",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:16Z"
   },
   "display": {
     "title": "A morte branca do feiticeiro negro : Umbanda e sociedade brasileira",
@@ -23,10 +23,10 @@
     ],
     "year": "1991",
     "date": "1991",
-    "publisher": "Editora Brasiliense eBooks",
-    "publicationTitle": "Editora Brasiliense eBooks",
+    "publisher": "",
+    "publicationTitle": "",
     "bookTitle": "",
-    "journalAbbreviation": "Editora Brasiliense eBooks",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -44,20 +44,16 @@
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Race, Identity, and Education in Brazil",
-      "Religion and Society in Latin America",
-      "Urban and sociocultural dynamics"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -78,27 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Editora Brasiliense eBooks, 1991."
+      "value": "1991."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Race, Identity, and Education in Brazil"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Urban and sociocultural dynamics"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -110,13 +91,7 @@
     "ttl": "/library/data/rdf/GQ/GQ8X5Z6A.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "K9B9NI4C",
-    "version": 6643,
+    "version": 7290,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/K9B9NI4C",
     "dateAdded": "2026-05-19T13:28:51Z",
-    "dateModified": "2026-12-28T15:53:57Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Artist Segue 5: José Bedia",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History, Culture, and Society"
     ]
   },
@@ -89,6 +90,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4324/9780429262326-11"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

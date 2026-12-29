@@ -17,4 +17,5 @@
   schema:datePublished "2013" ;
   schema:publisher "Routledge" ;
   schema:sameAs <https://doi.org/10.1080/1743873X.2013.765750> ;
-  dcterms:identifier "doi:10.1080/1743873X.2013.765750" .
+  dcterms:identifier "doi:10.1080/1743873X.2013.765750" ;
+  dcterms:subject "Access: Public" .

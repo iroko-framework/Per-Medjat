@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BLBW5RAF",
-    "version": 6790,
+    "version": 7629,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BLBW5RAF",
     "dateAdded": "2026-05-19T14:18:15Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:15:38Z"
   },
   "display": {
     "title": "The Toronto \"Globe\" and the slavery issues, 1850--1860",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Canadian Identity and History"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.20381/ruor-8843"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

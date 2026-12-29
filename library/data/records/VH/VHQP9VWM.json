@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VHQP9VWM",
-    "version": 6746,
+    "version": 7367,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VHQP9VWM",
     "dateAdded": "2026-05-19T14:17:29Z",
-    "dateModified": "2026-12-28T15:54:08Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "Engendered Experiences of Freedom: Liberated African Women in Rio De Janeiro, 1834-1864",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Race, History, and American Society"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.13016/vsmi-jwco"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

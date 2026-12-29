@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XDU3XS8A",
-    "version": 6632,
+    "version": 7268,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XDU3XS8A",
     "dateAdded": "2026-05-19T13:28:44Z",
-    "dateModified": "2026-12-28T15:53:54Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "Afro-Cuban Religions and the Arts",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Latin American and Latino Studies"
     ]
@@ -86,6 +87,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5771/9781793639837"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

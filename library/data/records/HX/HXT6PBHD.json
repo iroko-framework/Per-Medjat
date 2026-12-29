@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HXT6PBHD",
-    "version": 6817,
+    "version": 7623,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HXT6PBHD",
     "dateAdded": "2026-05-19T14:18:39Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:34Z"
   },
   "display": {
     "title": "The slave family in the parish of N. S. Carmo of Piracuruca , Piauí - ( 1850-1888 )",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Migration, Racism, and Human Rights"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

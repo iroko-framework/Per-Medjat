@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YXYIK753",
-    "version": 6739,
+    "version": 7426,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YXYIK753",
     "dateAdded": "2026-05-19T14:17:21Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:15:10Z"
   },
   "display": {
     "title": "L'autre citoyen : universalisme civique et exclusion sociale et politique au miroir des colonies post-esclavagistes de la Caraïbe française (Martinique, Guadeloupe, années 1840 - années 1890)",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Colonialism, slavery, and trade",
       "Migration, Identity, and Health"
@@ -90,6 +91,11 @@
       "field": "041",
       "label": "Language",
       "value": "French [fr]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

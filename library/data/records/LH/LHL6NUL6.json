@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LHL6NUL6",
-    "version": 6656,
+    "version": 7616,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LHL6NUL6",
     "dateAdded": "2026-05-19T13:28:58Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The Primitive Quality of the Modern",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Animal Law and Welfare",
       "Caribbean history, culture, and politics",
       "Race, History, and American Society"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1093/oso/9780197693179.003.0007"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "85Z4GB4C",
-    "version": 6710,
+    "version": 7327,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/85Z4GB4C",
     "dateAdded": "2026-05-19T14:17:07Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:14:55Z"
   },
   "display": {
     "title": "Conflitos entre jesuitas e colonos na America Portuguesa",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History of Colonial Brazil",
       "Migration, Racism, and Human Rights"
     ],
@@ -94,6 +95,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

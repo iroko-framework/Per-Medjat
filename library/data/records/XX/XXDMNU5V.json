@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XXDMNU5V",
-    "version": 6740,
+    "version": 7247,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XXDMNU5V",
     "dateAdded": "2026-05-19T14:17:23Z",
-    "dateModified": "2026-12-28T15:54:06Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A escravidão em São Mateus/ES: economia e demografia (1848-1888)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Urban Development and Societal Issues"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.11606/t.8.2011.tde-04052012-124952"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

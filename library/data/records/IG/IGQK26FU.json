@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IGQK26FU",
-    "version": 6893,
+    "version": 7375,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IGQK26FU",
     "dateAdded": "2026-05-19T14:19:46Z",
-    "dateModified": "2026-12-28T15:54:25Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "Exodus: Literary Migrations of Afro-Atlantic Authors, 1760-1903",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Latin American and Latino Studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository at the University of Maryland (University of Maryland College Park), 2007."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

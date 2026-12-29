@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "97UFSQKS",
-    "version": 1468,
+    "version": 7282,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/97UFSQKS",
     "dateAdded": "2026-05-05T01:14:22Z",
-    "dateModified": "2026-05-05T01:14:22Z"
+    "dateModified": "2026-12-28T21:14:47Z"
   },
   "display": {
     "title": "Animal Sacrifice and Religious Freedom: Church of the Lukumi Babalu Aye v. City of Hialeah",
@@ -54,7 +54,9 @@
     "language": [],
     "access": "Public",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Public"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -80,6 +82,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-7006-1303-8"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

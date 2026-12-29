@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "S8H9HPMN",
-    "version": 6800,
+    "version": 7588,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/S8H9HPMN",
     "dateAdded": "2026-05-19T14:18:25Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The creative writer and West Indian society : Jamaica 1900-1950",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Migration, Ethnicity, and Economy"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "St Andrews Research Repository (St Andrews Research Repository), 1981."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

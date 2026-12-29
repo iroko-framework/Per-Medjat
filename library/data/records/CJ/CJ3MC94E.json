@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CJ3MC94E",
-    "version": 5611,
+    "version": 7349,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CJ3MC94E",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Diccionario da lingua bunda, ou angolense, explicada na portugueza, e latina",
@@ -61,6 +61,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Kimbundu language",
       "Medjat Lexicon",
       "dictionaries"
@@ -94,6 +95,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]; Latin [la]; Kimbundu"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

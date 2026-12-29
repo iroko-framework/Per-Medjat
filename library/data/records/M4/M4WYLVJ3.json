@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "M4WYLVJ3",
-    "version": 6693,
+    "version": 7582,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/M4WYLVJ3",
     "dateAdded": "2026-05-19T14:17:00Z",
-    "dateModified": "2026-12-28T15:54:02Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The archaeology of New World slave societies: A comparative analysis with particular reference to St. Eustatius, Netherlands Antilles.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade",
       "Historical and Cultural Archaeology Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "OpenGrey (Institut de l'Information Scientifique et Technique), 2005."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

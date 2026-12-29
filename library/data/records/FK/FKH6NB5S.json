@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FKH6NB5S",
-    "version": 6830,
+    "version": 7296,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FKH6NB5S",
     "dateAdded": "2026-05-19T14:18:51Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Bayesian Belief Nets and Vines in Aviation Safety and other Applications",
@@ -54,6 +54,7 @@
     "custody": "metadata-only",
     "subjects": [
       "AI-based Problem Solving and Planning",
+      "Access: Public",
       "Bayesian Modeling and Causal Inference",
       "Risk and Safety Analysis"
     ]
@@ -82,6 +83,11 @@
       "field": "650",
       "label": "Subject",
       "value": "AI-based Problem Solving and Planning"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

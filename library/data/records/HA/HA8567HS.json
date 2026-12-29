@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HA8567HS",
-    "version": 6877,
+    "version": 7259,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HA8567HS",
     "dateAdded": "2026-05-19T14:19:36Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "A Study of the Views of Major Eighteenth Century Evangelicals on Slavery and Race, with Special Reference to John Wesley",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Mormonism, Religion, and History",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Commons - George Fox University (George Fox University), 1982."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

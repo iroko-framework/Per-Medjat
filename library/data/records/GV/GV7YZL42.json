@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GV7YZL42",
-    "version": 6743,
+    "version": 7497,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GV7YZL42",
     "dateAdded": "2026-05-19T14:17:27Z",
-    "dateModified": "2026-12-28T15:54:08Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "On the Edge of Freedom: Free Black Communities, Archaeology, and the Underground Railroad",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Environmental and Regional History",
       "Archaeological Research and Protection",
       "Historical and Cultural Archaeology Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository at the University of Maryland (University of Maryland College Park), 2004."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LAB7YINU",
-    "version": 6855,
+    "version": 7438,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LAB7YINU",
     "dateAdded": "2026-05-19T14:19:23Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La réparation des séquelles de la traite négrière transatlantique et de l'esclavage colonial français : obstacles juridiques et perspectives politiques",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Colonialism, slavery, and trade",
       "Migration, Identity, and Health"
@@ -90,6 +91,11 @@
       "field": "041",
       "label": "Language",
       "value": "French [fr]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

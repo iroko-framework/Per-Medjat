@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KHKNYNP6",
-    "version": 6853,
+    "version": 7562,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KHKNYNP6",
     "dateAdded": "2026-05-19T14:19:21Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Sociedade e escravidão no século XIX: crianças escravas em Uberaba 1871-1888",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Urban Development and Societal Issues"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.14393/ufu.di.2013.174"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

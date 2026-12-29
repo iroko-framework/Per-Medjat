@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZJCM6CKX",
-    "version": 5032,
+    "version": 7363,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZJCM6CKX",
     "dateAdded": "2026-05-08T21:44:40Z",
-    "dateModified": "2026-07-16T23:03:17Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "El Ayuntamiento de Xalapa y su potestad fiscal: definición, negociación y milicias, 1794-1803",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Ayuntamientos",
       "Bourbon reforms",
       "City Council",
@@ -101,6 +102,11 @@
       "field": "041",
       "label": "Language",
       "value": "Spanish [es]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3WGQ9SSU",
-    "version": 6706,
+    "version": 7554,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3WGQ9SSU",
     "dateAdded": "2026-05-19T14:17:06Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slavery and the household in Bengal, 1770-1880.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Historical and Contemporary Political Dynamics",
       "Vietnamese History and Culture Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25501/soas.00029751"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

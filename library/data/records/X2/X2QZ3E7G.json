@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "X2QZ3E7G",
-    "version": 6927,
+    "version": 7432,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/X2QZ3E7G",
     "dateAdded": "2026-05-19T14:20:05Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La Flamme de l'égalité (2014-2024). La mise en récit de l'histoire des traites et des esclavages au prisme d'un dispositif institutionnel : le concours scolaire",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Studies and Ethnography",
       "Cultural Identity and Heritage",
       "Migration and Exile Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "HAL (Le Centre pour la Communication Scientifique Directe), 2025."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

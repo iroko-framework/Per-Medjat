@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IC9HGKEJ",
-    "version": 6458,
+    "version": 7418,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IC9HGKEJ",
     "dateAdded": "2026-05-18T18:57:18Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Influence Of Culture on Women and Leadership Position Among the Yoruba",
@@ -61,6 +61,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Education and Politics"
     ]
   },
@@ -93,6 +94,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.35629/9467-13064351"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

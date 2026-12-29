@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "DL4UTAUH",
-    "version": 6727,
+    "version": 7378,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/DL4UTAUH",
     "dateAdded": "2026-05-19T14:17:15Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:15:03Z"
   },
   "display": {
     "title": "Florida's Dissenters, Rebels and Runaways: Territorial Days to Emancipation",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Race, History, and American Society"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25602/gold.00028988"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

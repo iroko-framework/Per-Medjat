@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "IG7RSHA6",
-    "version": 6565,
+    "version": 7580,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/IG7RSHA6",
     "dateAdded": "2026-05-19T13:27:41Z",
-    "dateModified": "2026-12-28T15:53:46Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The Africanness of Dance in Cuba",
@@ -48,6 +48,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Diversity and Impact of Dance",
       "Theater, Performance, and Music History"
@@ -77,6 +78,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5744/florida/9780813034676.003.0005"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

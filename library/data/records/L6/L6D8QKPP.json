@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "L6D8QKPP",
-    "version": 6833,
+    "version": 7660,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/L6D8QKPP",
     "dateAdded": "2026-05-19T14:18:53Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "“Africanized Colonies,” The Exploration of African Slave Cultures in Colonial South Carolina from 1690-1800",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "The Atrium (University of Guelph), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

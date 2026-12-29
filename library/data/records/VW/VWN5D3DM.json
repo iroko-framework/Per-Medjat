@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VWN5D3DM",
-    "version": 6506,
+    "version": 7519,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VWN5D3DM",
     "dateAdded": "2026-05-18T18:57:37Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Proverbial Oppression of Women in Yoruba African Culture: A Philosophical Overview",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Language, Metaphor, and Cognition",
       "Literary Theory and Cultural Hermeneutics",
       "Postcolonial and Cultural Literary Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4314/tp.v2i1.57663"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

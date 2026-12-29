@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "V2JSMDNM",
-    "version": 6876,
+    "version": 7513,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/V2JSMDNM",
     "dateAdded": "2026-05-19T14:19:35Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Por-Tugu-Ese?: The protestant Tugu community of Jakarta, Indonesia",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Anthropological Studies and Insights",
       "Asian Studies and History",
       "Colonialism, slavery, and trade"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Repositório Institucional do ISCTE-IUL (ISCTE-IUL), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

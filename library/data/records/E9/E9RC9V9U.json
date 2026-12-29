@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "E9RC9V9U",
-    "version": 6485,
+    "version": 7532,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/E9RC9V9U",
     "dateAdded": "2026-05-18T18:57:32Z",
-    "dateModified": "2026-12-28T15:53:37Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Representaciones rituales hispánicas de conquista",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cultural and Mythological Studies",
       "Historical Art and Architecture Studies",
       "Literary and Cultural Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "2011."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "86VK4JC3",
-    "version": 153,
+    "version": 7541,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/86VK4JC3",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Saltwater slavery: a middle passage from africa to american diaspora",
@@ -55,6 +55,7 @@
     "subjects": [
       "17th century",
       "18th century",
+      "Access: Public",
       "Africa",
       "African"
     ]
@@ -93,6 +94,11 @@
       "field": "650",
       "label": "Subject",
       "value": "18th century"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

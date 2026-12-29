@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8PNBJB8G",
-    "version": 6619,
+    "version": 7111,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8PNBJB8G",
     "dateAdded": "2026-05-19T13:28:37Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:14:19Z"
   },
   "display": {
     "title": "Cubans in Calabar: Ékpè Has One Voice",
@@ -26,17 +26,17 @@
     "publisher": "",
     "publicationTitle": "",
     "bookTitle": "University Press of Mississippi eBooks",
-    "journalAbbreviation": "University Press of Mississippi eBooks",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
     "issue": "",
-    "pages": "179-182",
-    "abstract": "This epilogue describes an encounter of Abakuá and Ékpè in Calabar at the International Ékpè Festival in 2004. This event greatly impacted Abakuá and Ékpè groups, who are confirming their local history through the practice of their counterparts.",
-    "doi": "10.14325/mississippi/9781934110836.003.0010",
-    "url": "https://doi.org/10.14325/mississippi/9781934110836.003.0010",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African history and culture studies",
-      "Cuban History and Society",
-      "Race, History, and American Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,29 +77,9 @@
       "value": "2009."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "179-182 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.14325/mississippi/9781934110836.003.0010"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "African history and culture studies"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Race, History, and American Society"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -112,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/8P/8PNBJB8G.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.14325/mississippi/9781934110836.003.0010"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

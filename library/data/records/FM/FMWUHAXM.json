@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FMWUHAXM",
-    "version": 6564,
+    "version": 7343,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FMWUHAXM",
     "dateAdded": "2026-05-19T13:27:41Z",
-    "dateModified": "2026-12-28T15:53:46Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Cuban Music from A to Z",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1515/9780822385219"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

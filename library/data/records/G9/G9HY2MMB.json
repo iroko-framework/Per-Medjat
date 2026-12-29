@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "G9HY2MMB",
-    "version": 138,
+    "version": 7553,
     "itemType": "document",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/G9HY2MMB",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slave societies digital archive",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Public",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Public"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -73,6 +75,11 @@
       "field": "264",
       "label": "Published",
       "value": "Vanderbilt University, 2003."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "655",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "W8QFR3FJ",
-    "version": 6956,
+    "version": 7159,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/W8QFR3FJ",
     "dateAdded": "2026-06-19T16:45:03Z",
-    "dateModified": "2026-12-28T15:54:32Z"
+    "dateModified": "2026-12-28T21:14:27Z"
   },
   "display": {
     "title": "Lucumí",
@@ -36,32 +36,24 @@
     "pages": "",
     "abstract": "",
     "doi": "",
-    "url": "https://openlibrary.org/works/OL7226931W",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
-    "language": "en",
-    "languageCodes": [
-      "en"
-    ]
+    "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Santeria"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "English"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": [],
-    "languageCodes": [
-      "en"
+    "subjects": [
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -85,14 +77,9 @@
       "value": "1973."
     },
     {
-      "field": "041",
-      "label": "Language",
-      "value": "English [en]"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Santeria"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -104,13 +91,7 @@
     "ttl": "/library/data/rdf/W8/W8QFR3FJ.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Santeria",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-santeria"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

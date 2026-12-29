@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZZ67CBB6",
-    "version": 6445,
+    "version": 7659,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZZ67CBB6",
     "dateAdded": "2026-05-18T18:57:10Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "Òwe l'ẹṣin ọrọ : Yoruba proverbs - their meaning and usage",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Language, Linguistics, Cultural Analysis",
       "Language, Metaphor, and Cognition",
       "Swearing, Euphemism, Multilingualism"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Oxford University Press eBooks, 1966."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

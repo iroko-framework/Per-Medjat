@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "C5DQX9SY",
-    "version": 6593,
+    "version": 7425,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/C5DQX9SY",
     "dateAdded": "2026-05-19T13:28:12Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Kinetic Conversations: Creative Dance-Music Performance and the Negotiation of Identity in Contemporary Havana, Cuba.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Spanish Literature and Culture Studies"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

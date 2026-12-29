@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "NPD3FEA9",
-    "version": 6571,
+    "version": 7416,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/NPD3FEA9",
     "dateAdded": "2026-05-19T13:27:46Z",
-    "dateModified": "2026-12-28T15:53:47Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Incorporating the averse. Emulating freemasonry? approach to racial and hermeneutical entanglement in the abakuá religious exercitatio",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Cuban History and Society"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Dialnet (Universidad de la Rioja), 2019."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

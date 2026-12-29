@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MIKPTKW7",
-    "version": 6772,
+    "version": 7466,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MIKPTKW7",
     "dateAdded": "2026-05-19T14:17:57Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Los Raperos: rap, race, and social transformation in contemporary Cuba",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Latin American and Latino Studies"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Texas ScholarWorks (Texas Digital Library), 2004."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

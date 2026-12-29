@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BU5D742B",
-    "version": 5601,
+    "version": 7245,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BU5D742B",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A Dictionary of the Yoruba Language",
@@ -60,6 +60,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Medjat Lexicon",
       "Yoruba language",
       "dictionaries"
@@ -93,6 +94,11 @@
       "field": "041",
       "label": "Language",
       "value": "Yorùbá [yo]; English [en]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

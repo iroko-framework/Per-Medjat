@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "L4QEHGQE",
-    "version": 6792,
+    "version": 7248,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/L4QEHGQE",
     "dateAdded": "2026-05-19T14:18:18Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "A history of Barbuda under the Codringtons 1738-1833",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade",
       "Global Maritime and Colonial Histories"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "University of Birmingham Institutional Research Archive (University of Birmingham), 1981."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

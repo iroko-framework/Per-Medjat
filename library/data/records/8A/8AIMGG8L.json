@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8AIMGG8L",
-    "version": 6886,
+    "version": 7522,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8AIMGG8L",
     "dateAdded": "2026-05-19T14:19:42Z",
-    "dateModified": "2026-12-28T15:54:22Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Railroading Black Families: African American Men, Family, and Labor in Post-Emancipation Georgia.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American History and Culture",
       "Canadian Identity and History",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

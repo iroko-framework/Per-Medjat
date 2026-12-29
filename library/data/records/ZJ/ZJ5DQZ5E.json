@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZJ5DQZ5E",
-    "version": 6943,
+    "version": 7622,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZJ5DQZ5E",
     "dateAdded": "2026-05-19T14:20:20Z",
-    "dateModified": "2026-12-28T15:54:32Z"
+    "dateModified": "2026-12-28T21:15:34Z"
   },
   "display": {
     "title": "The Schooline of black: special historical Alagoad (1840-1890)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History of Colonial Brazil",
       "History of Education Research in Brazil",
       "Race, Identity, and Education in Brazil"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas), 2011."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

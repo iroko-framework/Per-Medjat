@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "EZF4W8ZV",
-    "version": 6659,
+    "version": 7634,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/EZF4W8ZV",
     "dateAdded": "2026-05-19T13:29:00Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Transculturación y sincretismo: una visión holística desde la proyección músico-danzaria en diferentes contextos socioculturales cubanos",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Latin American and Latino Studies"
     ]
@@ -86,6 +87,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.36253/ccselap-13463"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

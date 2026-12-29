@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "A459C3DY",
-    "version": 6644,
+    "version": 7144,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/A459C3DY",
     "dateAdded": "2026-05-19T13:28:51Z",
-    "dateModified": "2026-12-28T15:53:57Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Introduction",
@@ -26,17 +26,17 @@
     "publisher": "",
     "publicationTitle": "",
     "bookTitle": "University Press of Mississippi eBooks",
-    "journalAbbreviation": "University Press of Mississippi eBooks",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
     "issue": "",
-    "pages": "3-36",
-    "abstract": "This introductory chapter discusses the main themes and research methodology used in the presented study. This book tells the story of how several generations of West Africans, who were enslaved and forced to migrate to the Caribbean, were able to regroup to form communities in which their specific philosophies and lifeways could be taught to their off spring. It details how the Abakuá mutual aid society of Cuba was recreated in the 1830s from several local variants of the Ékpè leopard society of West Africa’s Cross River basin.",
-    "doi": "10.14325/mississippi/9781934110836.003.0001",
-    "url": "https://doi.org/10.14325/mississippi/9781934110836.003.0001",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African history and culture studies"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,19 +77,9 @@
       "value": "2009."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "3-36 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.14325/mississippi/9781934110836.003.0001"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "African history and culture studies"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -100,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/A4/A459C3DY.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.14325/mississippi/9781934110836.003.0001"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

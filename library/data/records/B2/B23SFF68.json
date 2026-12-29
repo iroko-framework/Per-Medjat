@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "B23SFF68",
-    "version": 6900,
+    "version": 7427,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/B23SFF68",
     "dateAdded": "2026-05-19T14:19:49Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:15:10Z"
   },
   "display": {
     "title": "L'esclavage dans l'Empire ottoman (XVIe-XVIIe siècle) : fondements juridiques, réalités socio-économiques, représentations",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Global Maritime and Colonial Histories",
       "Islamic Studies and History"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "HAL (Le Centre pour la Communication Scientifique Directe), 2017."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "QWBYJ79H",
-    "version": 6569,
+    "version": 7150,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/QWBYJ79H",
     "dateAdded": "2026-05-19T13:27:44Z",
-    "dateModified": "2026-12-28T15:53:47Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Las Religiones Populares Cubanas: Breves Comentarios a Medio Siglo",
@@ -26,7 +26,7 @@
     "publisher": "Redalyc (Universidad Autónoma del Estado de México)",
     "publicationTitle": "Redalyc (Universidad Autónoma del Estado de México)",
     "bookTitle": "",
-    "journalAbbreviation": "Redalyc (Universidad Autónoma del Estado de México)",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -34,7 +34,7 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "\"A cincuenta años de Revolución Cubana las religiones populares de marcada matriz africana han logrado una importante visibilidad nacional e interna-cional escamoteada en otras etapas históricas. Su diversidad ha estado marcada por la coexistencia de prácticas de palomonte, santería o regla de ocha, sacerdocios de Ifá y de Osain, sociedades masculinas abakuá, cultos arará, iyesá, gangá, las variantes cu-banas del vodú y el rastafari, junto diversas expresiones del espiritismo (de mesa, cruzado y de cordón), y otras prácticas domésticas híbridas de unas y otras, que no son dependientes de una institución eclesial por su formación originaria, sino que la institucionalidad radica en la propia \"familia religiosa\", donde descansa su núcleo du-ro de estabilidad y continuidad.\"",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society",
-      "Cultural and Mythological Studies",
-      "Spanish Literature and Culture Studies"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,17 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Cultural and Mythological Studies"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Spanish Literature and Culture Studies"
+      "value": "Access: Community"
     },
     {
       "field": "655",

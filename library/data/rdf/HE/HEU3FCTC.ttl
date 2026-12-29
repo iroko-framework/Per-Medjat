@@ -11,4 +11,5 @@
   schema:name "How Europe underdeveloped Africa - Tulane University" ;
   schema:url <https://medjat.irokosociety.org/library/?item=HEU3FCTC> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
-  dcterms:identifier "zotero:6479329:HEU3FCTC" .
+  dcterms:identifier "zotero:6479329:HEU3FCTC" ;
+  dcterms:subject "Access: Community" .

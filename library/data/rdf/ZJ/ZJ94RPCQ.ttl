@@ -15,4 +15,5 @@
   schema:author "Howard, Richard A." ;
   schema:datePublished "1986" ;
   schema:publisher "Mecklermedia" ;
-  dcterms:identifier "isbn:978-0-89887-059-6" .
+  dcterms:identifier "isbn:978-0-89887-059-6" ;
+  dcterms:subject "Access: Public" .

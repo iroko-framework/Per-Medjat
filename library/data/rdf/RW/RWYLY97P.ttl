@@ -13,7 +13,5 @@
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:RWYLY97P" ;
   schema:author "Rafael López Valdés" ;
-  schema:creator "Aviva Chomsky" ;
   schema:datePublished "2019" ;
-  schema:sameAs <https://doi.org/10.1215/9781478004561-045> ;
-  dcterms:identifier "doi:10.1215/9781478004561-045" .
+  dcterms:subject "Access: Community" .

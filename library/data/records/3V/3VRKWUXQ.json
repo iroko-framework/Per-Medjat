@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3VRKWUXQ",
-    "version": 6865,
+    "version": 7533,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3VRKWUXQ",
     "dateAdded": "2026-05-19T14:19:29Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Repressions of the open sea : contesting modernity in nineteenth century literature of Brazil, Britain, and the United States",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Latin American and Latino Studies"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15781/t22f7jv2m"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

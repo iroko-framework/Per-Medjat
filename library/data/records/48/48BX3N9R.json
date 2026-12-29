@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "48BX3N9R",
-    "version": 6543,
+    "version": 7096,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/48BX3N9R",
     "dateAdded": "2026-05-19T13:27:26Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "An All Too Present Absence: Fernando Ortiz's Work on Abaku? in its Sociocultural Context",
@@ -23,10 +23,6 @@
       {
         "role": "author",
         "name": "Elizabeth Pérez"
-      },
-      {
-        "role": "editor",
-        "name": "R.M.A.L. Hoefte"
       }
     ],
     "year": "2005",
@@ -34,17 +30,17 @@
     "publisher": "New West Indian Guide / Nieuwe West-Indische Gids",
     "publicationTitle": "New West Indian Guide / Nieuwe West-Indische Gids",
     "bookTitle": "",
-    "journalAbbreviation": "New West Indian Guide / Nieuwe West-Indische Gids",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "79",
-    "issue": "3-4",
-    "pages": "219-228",
-    "abstract": "Focuses on the Abakuá associations, Afro-Cuban male initiatory secret societies, as such originated in Regla, Havana in 1836. Authors describe how Abakuá titleholders gained powerful social and labour positions in the Havana area, and how they were eventually outlawed in 1876. They point out how Abakuá societies by and since then were designated as negative and criminal in the public sphere, and condemned by many writers and politicians. They show how published accounts of Abakuá since the late 19th c and early 20th c. were thus seldom merely descriptive, but were presented as proof of Cuba's lagging modernity, and of a for some undesired Africanization. They further relate how Fernando Ortiz's studies and work on Abakuá fit in this. They note how Ortiz' s earlier \"criminal anthropology\" work on Abakuá was in the same negative and criminalizing vein, yet they point at changes, as in time he described and evaluated Abakuá as more positive, and as part of Cuban culture. They describe how Ortiz dedicated much effort to studying different aspects of Abakuá, and that extensive notations on these became part of his archive, which, as he told fellow-scholars, he would work out in an eventual monograph on Abakuá. The authors deplore that this monograph was not only never published, but also seems to have been lost.",
-    "doi": "https://doi.org/10.1163/22134360-90002506",
-    "url": "https://brill.com/view/journals/nwig/79/3-4/article-p219_2.xml",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -58,11 +54,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society",
-      "Latin American and Latino Studies"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -86,34 +81,14 @@
       "value": "New West Indian Guide / Nieuwe West-Indische Gids, 2005."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "219-228 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "https://doi.org/10.1163/22134360-90002506"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Latin American and Latino Studies"
+      "value": "Access: Community"
     },
     {
       "field": "700",
       "label": "Added entry",
       "value": "Elizabeth Pérez"
-    },
-    {
-      "field": "700",
-      "label": "Added entry - editor",
-      "value": "R.M.A.L. Hoefte"
     },
     {
       "field": "655",
@@ -124,9 +99,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/48/48BX3N9R.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/https://doi.org/10.1163/22134360-90002506"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

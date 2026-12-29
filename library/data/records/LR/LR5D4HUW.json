@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LR5D4HUW",
-    "version": 6703,
+    "version": 7271,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LR5D4HUW",
     "dateAdded": "2026-05-19T14:17:04Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "After 1833: British Entanglement with Brazilian Slavery",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Durham e-Theses (Durham University), 2018."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

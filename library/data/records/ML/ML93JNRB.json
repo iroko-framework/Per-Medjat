@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ML93JNRB",
-    "version": 6694,
+    "version": 7591,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ML93JNRB",
     "dateAdded": "2026-05-19T14:17:00Z",
-    "dateModified": "2026-12-28T15:54:02Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The development of criminal law in Jamaica up to 1900",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science), 1968."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

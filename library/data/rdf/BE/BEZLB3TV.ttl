@@ -12,9 +12,6 @@
   schema:url <https://medjat.irokosociety.org/library/?item=BEZLB3TV> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:BEZLB3TV" ;
-  schema:description "The history and development of the Brazilian religion Umbanda are explored in this text. The author describes the defining features of the religion, its practices, followers and beliefs, its dramatic geographical spread across the country, and its relationship to rapid urban growth." ;
   schema:author "Diana Brown" ;
   schema:datePublished "1986" ;
-  schema:publisher "Columbia University Press eBooks" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda> ;
-  dcterms:subject "Religion and Society in Latin America", "Umbanda" .
+  dcterms:subject "Access: Community" .

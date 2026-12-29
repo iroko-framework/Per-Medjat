@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "P8G69BBI",
-    "version": 6596,
+    "version": 7272,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/P8G69BBI",
     "dateAdded": "2026-05-19T13:28:17Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "After the Revolution: The Search for Roots in Afro-Cuban Culture",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1017/s002387910003483x"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

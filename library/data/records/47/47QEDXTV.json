@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "47QEDXTV",
-    "version": 6609,
+    "version": 7198,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/47QEDXTV",
     "dateAdded": "2026-05-19T13:28:29Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:14:33Z"
   },
   "display": {
     "title": "The Afro-Cuban Religious Traditions of Regla de Palo and the Abakuá Secret Society",
@@ -19,10 +19,6 @@
       {
         "role": "author",
         "name": "Lizabeth Paravisini-Gebert"
-      },
-      {
-        "role": "editor",
-        "name": "Margarite Fernández Olmos"
       }
     ],
     "year": "2020",
@@ -30,17 +26,17 @@
     "publisher": "New York University Press eBooks",
     "publicationTitle": "",
     "bookTitle": "Creole Religions of the Caribbean",
-    "journalAbbreviation": "New York University Press eBooks",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
     "volume": "",
     "issue": "",
-    "pages": "88-115",
+    "pages": "",
     "abstract": "",
-    "doi": "10.18574/nyu/9780814728253.003.0010",
-    "url": "https://doi.org/10.18574/nyu/9780814728253.003.0010",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -54,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,24 +77,9 @@
       "value": "New York University Press eBooks, 2020."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "88-115 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.18574/nyu/9780814728253.003.0010"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "700",
-      "label": "Added entry - editor",
-      "value": "Margarite Fernández Olmos"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -109,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/47/47QEDXTV.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.18574/nyu/9780814728253.003.0010"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

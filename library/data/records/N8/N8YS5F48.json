@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "N8YS5F48",
-    "version": 6451,
+    "version": 7257,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/N8YS5F48",
     "dateAdded": "2026-05-18T18:57:14Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "A spatio‐temporal analysis of ‘Oro cult marae in the’ Opunohu Valley, Mo'orea, Society Islands",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archaeology and ancient environmental studies",
       "Geology and Paleoclimatology Research",
       "Pacific and Southeast Asian Studies"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1002/j.1834-4453.2010.tb00085.x"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

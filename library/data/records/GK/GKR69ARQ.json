@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GKR69ARQ",
-    "version": 6688,
+    "version": 7358,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GKR69ARQ",
     "dateAdded": "2026-05-19T14:16:58Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Disorderly Love: Illicit Friendships, Violence, and Law in a Slave Society at War, Popayan-Colombia, 1809-1830",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Historical Studies in Latin America",
       "History and Politics in Latin America"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2017."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

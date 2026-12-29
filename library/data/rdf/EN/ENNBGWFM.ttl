@@ -12,11 +12,7 @@
   schema:url <https://medjat.irokosociety.org/library/?item=ENNBGWFM> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:ENNBGWFM" ;
-  schema:description "O artigo considera a umbanda, religião afro-brasileira de constituição recente, como estando dividida entre os apelos de suas raízes negras e os atrativos legitimadores da adoção dos princípios éticos cristãos. Embora pouco racionalizada e postulando uma visão de mundo predominantemente encantada, vem crescentemente moralizando-se a partir, sobretudo, das influências do ideal kardecista da caridade. Tal incorporação não é, contudo, linear, mas reinterpretada a partir da vivência concreta de seus agentes e moderada pela necessidade da cobrança por serviços religiosos prestados e pela \"demanda\", concepção mágica de conflito inter-individual." ;
   schema:author "Lísias Nogueira Negrão" ;
   schema:datePublished "1993" ;
   schema:publisher "Tempo Social" ;
-  schema:sameAs <https://doi.org/10.1590/ts.v5i1/2.84951> ;
-  dcterms:identifier "doi:10.1590/ts.v5i1/2.84951" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda> ;
-  dcterms:subject "Religion and Society in Latin America", "Religion, Society, and Development", "Umbanda" .
+  dcterms:subject "Access: Community" .

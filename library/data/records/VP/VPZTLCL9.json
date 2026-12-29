@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VPZTLCL9",
-    "version": 6548,
+    "version": 7360,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VPZTLCL9",
     "dateAdded": "2026-05-19T13:27:30Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Drumming for the Gods: The Life and Times of Felipe Garcia Villamil, Santero, Palero, and Abakua",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cultural and Mythological Studies",
       "Literature, Magical Realism, García Márquez",
       "Spanish Literature and Culture Studies"
@@ -91,6 +92,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.2307/852788"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

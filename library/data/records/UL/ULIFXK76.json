@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ULIFXK76",
-    "version": 6630,
+    "version": 7095,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ULIFXK76",
     "dateAdded": "2026-05-19T13:28:43Z",
-    "dateModified": "2026-12-28T15:53:54Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "Afro-Cuban religions and the arts a dog has four legs but takes only one path",
@@ -34,7 +34,7 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "\"This book examines the philosophical and spiritual facets of religions like Regla de Ocha, Palo, Abakuá, and Vodou, and how deeply embedded they are in Cuban popular culture and art, be it music, the visual arts, film, or literature.\"--",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Caribbean and African Literature and Culture",
-      "Cuban History and Society",
-      "Latin American and Latino Studies"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -76,17 +74,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Caribbean and African Literature and Culture"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Latin American and Latino Studies"
+      "value": "Access: Community"
     },
     {
       "field": "655",

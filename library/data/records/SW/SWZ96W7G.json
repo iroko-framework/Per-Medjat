@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "SWZ96W7G",
-    "version": 6572,
+    "version": 7428,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/SWZ96W7G",
     "dateAdded": "2026-05-19T13:27:47Z",
-    "dateModified": "2026-12-28T15:53:47Z"
+    "dateModified": "2026-12-28T21:15:10Z"
   },
   "display": {
     "title": "L. Cabrera. La sociedad secreta Abakuá, narrada por viejos adeptos",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History and Politics in Latin America",
       "Indigenous Cultures and History",
       "Latin American Cultural Politics"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Persée (Ministère de lEnseignement supérieur et de la Recherche), 1960."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

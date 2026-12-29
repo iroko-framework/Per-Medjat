@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "SX2846CL",
-    "version": 4918,
+    "version": 7302,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/SX2846CL",
     "dateAdded": "2026-06-05T14:28:10Z",
-    "dateModified": "2026-07-16T20:18:39Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Black Atlantic Crossings: The Lives and Anti-Racist Tactics of Booker T. Washington and Manuel R. Querino",
@@ -66,6 +66,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Black Atlantic",
       "Black intellectual history",
       "Booker T. Washington",
@@ -120,6 +121,11 @@
       "field": "041",
       "label": "Language",
       "value": "English [en]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

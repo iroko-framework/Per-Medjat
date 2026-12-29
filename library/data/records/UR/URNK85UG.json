@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "URNK85UG",
-    "version": 6766,
+    "version": 7531,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/URNK85UG",
     "dateAdded": "2026-05-19T14:17:49Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Remembered in the Body: Disability and Slavery in England and the Caribbean 1500-1834",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean and African Literature and Culture",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "TSpace, 2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

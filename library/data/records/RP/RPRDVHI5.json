@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RPRDVHI5",
-    "version": 6892,
+    "version": 7264,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RPRDVHI5",
     "dateAdded": "2026-05-19T14:19:46Z",
-    "dateModified": "2026-12-28T15:54:25Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "African American women administrators in higher education: exploring the challenges and experiences at Louisiana public colleges and universities",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Gender Diversity and Inequality",
       "Higher Education Research Studies",
       "Mentoring and Academic Development"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_dissertations.2074"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

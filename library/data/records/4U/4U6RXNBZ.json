@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4U6RXNBZ",
-    "version": 6639,
+    "version": 7422,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4U6RXNBZ",
     "dateAdded": "2026-05-19T13:28:47Z",
-    "dateModified": "2026-12-28T15:53:55Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "IVOR L. MILLER. Voice of the Leopard: African Secret Societies and Cuba. Foreword by ENGR. (CHIEF) BASSEY E. BASSEY. (Caribbean Studies Series.) Jackson: University Press of Mississippi. 2009. Pp. xx, 364. $55.00",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1086/ahr.115.1.257-a"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

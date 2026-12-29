@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "T96EZ6XJ",
-    "version": 6750,
+    "version": 7613,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/T96EZ6XJ",
     "dateAdded": "2026-05-19T14:17:34Z",
-    "dateModified": "2026-12-28T15:54:09Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The Politics and culture of literacy in Georgia, 1800-1920",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Media, Communication, and Education"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.18130/v3t930"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

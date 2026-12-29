@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "W7QBQLRG",
-    "version": 6640,
+    "version": 7521,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/W7QBQLRG",
     "dateAdded": "2026-05-19T13:28:48Z",
-    "dateModified": "2026-12-28T15:53:55Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Race, Gender, and Class Embodied in Cuban Dance",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Latin American and Latino Studies",
       "Theater, Performance, and Music History"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.7275/6889"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

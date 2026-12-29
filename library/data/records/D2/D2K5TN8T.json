@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "D2K5TN8T",
-    "version": 6615,
+    "version": 7345,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/D2K5TN8T",
     "dateAdded": "2026-05-19T13:28:35Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Dancing the Black Atlantic: Katherine Dunham’s Research-to-Performance Method",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Diversity and Impact of Dance",
       "Sport and Mega-Event Impacts"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15695/amqst.v7i2.165"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

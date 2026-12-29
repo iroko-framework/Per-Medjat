@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZNALMU47",
-    "version": 6552,
+    "version": 7130,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZNALMU47",
     "dateAdded": "2026-05-19T13:27:32Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Etre abakuá à La Havane: pouvoir en jeu, enjeux de pouvoir et mise en scène de soi",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Agriculture and Rural Development Research",
-      "Caribbean and African Literature and Culture",
-      "Migration, Identity, and Health"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,17 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Agriculture and Rural Development Research"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Caribbean and African Literature and Culture"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Migration, Identity, and Health"
+      "value": "Access: Community"
     },
     {
       "field": "655",

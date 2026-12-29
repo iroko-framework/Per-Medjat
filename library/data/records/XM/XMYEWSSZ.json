@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XMYEWSSZ",
-    "version": 6608,
+    "version": 7269,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XMYEWSSZ",
     "dateAdded": "2026-05-19T13:28:29Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "Afro-Cuban Theology: Religion, Race, Culture, and Identity",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1215/00182168-2008-339"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

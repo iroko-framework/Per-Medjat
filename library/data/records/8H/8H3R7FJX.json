@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8H3R7FJX",
-    "version": 7060,
+    "version": 7460,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8H3R7FJX",
     "dateAdded": "2026-06-19T21:50:03Z",
-    "dateModified": "2026-12-28T16:42:17Z"
+    "dateModified": "2026-12-28T21:15:13Z"
   },
   "display": {
     "title": "Los Instrumentos De La Música Afrocubana",
@@ -59,6 +59,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African influences",
       "Black people",
       "Blacks",
@@ -102,6 +103,11 @@
       "field": "041",
       "label": "Language",
       "value": "Spanish [es]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

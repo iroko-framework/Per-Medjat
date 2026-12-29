@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3VSXMNYP",
-    "version": 6456,
+    "version": 7590,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3VSXMNYP",
     "dateAdded": "2026-05-18T18:57:17Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The Decline of Proverbs as a Creative Oral Expression: A Case Study of Proverb Usage among the Ondo in the South Western Part of Nigeria",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Language, Metaphor, and Cognition"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "300",
       "label": "Extent",
       "value": "127-148 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

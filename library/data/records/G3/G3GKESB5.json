@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "G3GKESB5",
-    "version": 6493,
+    "version": 7421,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/G3GKESB5",
     "dateAdded": "2026-05-18T18:57:34Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Inter-religious relations in Yorubaland, Nigeria: corpus methods and anthropological survey data",
@@ -61,6 +61,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Natural Language Processing Techniques",
       "Swearing, Euphemism, Multilingualism"
     ]
@@ -94,6 +95,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.3366/cor.2018.0135"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

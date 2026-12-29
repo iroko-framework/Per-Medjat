@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "29DQBEEF",
-    "version": 1463,
+    "version": 7236,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/29DQBEEF",
     "dateAdded": "2026-05-05T00:44:20Z",
-    "dateModified": "2026-05-18T14:30:43Z"
+    "dateModified": "2026-12-28T21:14:40Z"
   },
   "display": {
     "title": "Voice of the leopard: African secret societies and Cuba",
@@ -27,7 +27,7 @@
     "publicationTitle": "",
     "bookTitle": "",
     "journalAbbreviation": "",
-    "place": "Jackson",
+    "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
@@ -37,28 +37,23 @@
     "abstract": "",
     "doi": "",
     "url": "",
-    "isbn": "978-1-934110-83-6",
+    "isbn": "",
     "issn": "",
     "university": "",
     "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Abakua",
-      "Ekpe"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Black people -- Cuba -- Social life and customs",
-      "Secret societies -- Cuba",
-      "Sociedad Abakuá (Cuba)"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,37 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Jackson: University Press of Mississippi, 2009."
-    },
-    {
-      "field": "020",
-      "label": "ISBN",
-      "value": "978-1-934110-83-6"
+      "value": "University Press of Mississippi, 2009."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Black people -- Cuba -- Social life and customs"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Secret societies -- Cuba"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Sociedad Abakuá (Cuba)"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Abakua"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Ekpe"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -121,18 +91,7 @@
     "ttl": "/library/data/rdf/29/29DQBEEF.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Abakua",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-abakua"
-      },
-      {
-        "label": "Ekpe",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-ekpe"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

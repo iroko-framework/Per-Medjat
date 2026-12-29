@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XSD3XH24",
-    "version": 5597,
+    "version": 7260,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XSD3XH24",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "A Vocabulary of the Yoruba Language",
@@ -60,6 +60,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Medjat Lexicon",
       "Yoruba language",
       "dictionaries"
@@ -93,6 +94,11 @@
       "field": "041",
       "label": "Language",
       "value": "English [en]; Yorùbá [yo]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

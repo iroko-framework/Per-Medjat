@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "EML6BSVZ",
-    "version": 6923,
+    "version": 7331,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/EML6BSVZ",
     "dateAdded": "2026-05-19T14:20:03Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:14:55Z"
   },
   "display": {
     "title": "Controlling the Dragon: An ethno-historical analysis of social engagement among the Kamoro of South-West New Guinea (Indonesian Papua/Irian Jaya)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Pacific and Southeast Asian Studies"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25911/5d7a29e964c71"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

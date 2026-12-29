@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "2JHG23HS",
-    "version": 6628,
+    "version": 7415,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/2JHG23HS",
     "dateAdded": "2026-05-19T13:28:42Z",
-    "dateModified": "2026-12-28T15:53:54Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Incorporating the Averse. Emulating Freemasonry?",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Environmental and Cultural Studies in Latin America and Beyond",
       "Financial Crisis of the 21st Century",
       "Psychedelics and Drug Studies"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15517/rehmlac.v12i1-2.41637"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "2FUW98PL",
-    "version": 6987,
+    "version": 7076,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/2FUW98PL",
     "dateAdded": "2026-07-16T19:52:33Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:16Z"
   },
   "display": {
     "title": "21 Divisions",
@@ -19,10 +19,6 @@
       {
         "role": "author",
         "name": "Hector Salva"
-      },
-      {
-        "role": "series editor",
-        "name": "Hoodoo Sen Moise"
       }
     ],
     "year": "2020",
@@ -40,14 +36,11 @@
     "pages": "",
     "abstract": "",
     "doi": "",
-    "url": "https://openlibrary.org/works/OL21664205W",
-    "isbn": "1-63341-154-0",
+    "url": "",
+    "isbn": "",
     "issn": "",
     "university": "",
-    "language": "en",
-    "languageCodes": [
-      "en"
-    ]
+    "language": ""
   },
   "publicTags": {
     "recordType": "Book",
@@ -56,18 +49,11 @@
     "domains": [],
     "connects": [],
     "region": [],
-    "language": [
-      "English"
-    ],
-    "access": "Public",
+    "language": [],
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Magic",
-      "Occultism",
-      "Witchcraft"
-    ],
-    "languageCodes": [
-      "en"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -91,34 +77,9 @@
       "value": "2020."
     },
     {
-      "field": "020",
-      "label": "ISBN",
-      "value": "1-63341-154-0"
-    },
-    {
-      "field": "041",
-      "label": "Language",
-      "value": "English [en]"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Magic"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Occultism"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Witchcraft"
-    },
-    {
-      "field": "700",
-      "label": "Added entry - series editor",
-      "value": "Hoodoo Sen Moise"
+      "value": "Access: Community"
     },
     {
       "field": "655",

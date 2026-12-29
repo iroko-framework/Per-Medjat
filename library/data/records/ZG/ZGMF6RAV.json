@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZGMF6RAV",
-    "version": 6667,
+    "version": 7318,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZGMF6RAV",
     "dateAdded": "2026-05-19T13:29:04Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Carnival and National Identity in the Poetry of Afrocubanismo by Thomas S Anderson",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Latin American and Latino Studies",
       "Spanish Literature and Culture Studies"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1353/cal.2013.0099"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

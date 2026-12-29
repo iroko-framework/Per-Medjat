@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "U47AAJ97",
-    "version": 6756,
+    "version": 7356,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/U47AAJ97",
     "dateAdded": "2026-05-19T14:17:40Z",
-    "dateModified": "2026-12-28T15:54:09Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Diretrizes curriculares para o ensino de história e cultura afro-brasileira e indígena: implementação e impactos na formação, saberes e práticas de professores de história iniciantes (Mato Grosso, Brasil )",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Linguistics and Education Research",
       "Race, Identity, and Education in Brazil",
       "Urban and sociocultural dynamics"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.14393/ufu.te.2015.28"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

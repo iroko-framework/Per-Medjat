@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "UAALKZPM",
-    "version": 6791,
+    "version": 7502,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/UAALKZPM",
     "dateAdded": "2026-05-19T14:18:16Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Our Country is the World: Radical American Abolitionists Abroad",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Race, History, and American Society"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Rice Digital Scholarship Archive (Rice University), 2006."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PLXRFH26",
-    "version": 6531,
+    "version": 7209,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PLXRFH26",
     "dateAdded": "2026-05-19T13:27:19Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:14:34Z"
   },
   "display": {
     "title": "The Light Inside: Abakuá Society Arts and Cuban Cultural History",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,7 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
+      "value": "Access: Community"
     },
     {
       "field": "655",

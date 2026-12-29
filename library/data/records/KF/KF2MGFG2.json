@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KF2MGFG2",
-    "version": 6501,
+    "version": 7646,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KF2MGFG2",
     "dateAdded": "2026-05-18T18:57:36Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "Violencia, Racismo e Insalubridad en Colombia",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Conflict, Peace, and Violence in Colombia",
       "Cultural and political discourse analysis",
       "History and Politics in Latin America"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "DOAJ (DOAJ: Directory of Open Access Journals), 1995."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

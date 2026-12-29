@@ -14,7 +14,4 @@
   dcterms:identifier "zotero:6479329:W8QFR3FJ" ;
   schema:author "Carlos Canet" ;
   schema:datePublished "1973" ;
-  dcterms:language "English" ;
-  schema:inLanguage "en" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-santeria> ;
-  dcterms:subject "Santeria" .
+  dcterms:subject "Access: Community" .

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "B54J8G6L",
-    "version": 6607,
+    "version": 7537,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/B54J8G6L",
     "dateAdded": "2026-05-19T13:28:28Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Rhythmic Archetypes in Instrumental Music from Africa and the Diaspora",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Music History and Culture",
       "Music Technology and Sound Studies",
       "Musicology and Musical Analysis"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.30535/mto.16.4.1"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

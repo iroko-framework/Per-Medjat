@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YGJI9X3I",
-    "version": 6541,
+    "version": 7197,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YGJI9X3I",
     "dateAdded": "2026-05-19T13:27:25Z",
-    "dateModified": "2026-12-28T15:53:42Z"
+    "dateModified": "2026-12-28T21:14:33Z"
   },
   "display": {
     "title": "The Afro-Cuban Abakua: Rhythmic origins to modern applications",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society",
-      "Music History and Culture",
-      "Theater, Performance, and Music History"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,17 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Music History and Culture"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Theater, Performance, and Music History"
+      "value": "Access: Community"
     },
     {
       "field": "655",

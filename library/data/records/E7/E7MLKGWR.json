@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "E7MLKGWR",
-    "version": 6479,
+    "version": 7524,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/E7MLKGWR",
     "dateAdded": "2026-05-18T18:57:31Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Re-Africanization in Secondary Religious Diasporas: Constructing a World Religion",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Diaspora, migration, transnational identity",
       "Race, History, and American Society"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4000/civilisations.656"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

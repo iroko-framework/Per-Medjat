@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZIQW993N",
-    "version": 6461,
+    "version": 7647,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZIQW993N",
     "dateAdded": "2026-05-18T18:57:19Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "Violent histories and the ambivalences of recognition in postcolonial Papua New Guinea",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Anthropological Studies and Insights",
       "Island Studies and Pacific Affairs",
       "Pacific and Southeast Asian Studies"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1080/13688790.2017.1355879"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

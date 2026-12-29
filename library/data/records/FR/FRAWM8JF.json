@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FRAWM8JF",
-    "version": 1482,
+    "version": 7194,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FRAWM8JF",
     "dateAdded": "2026-05-05T01:14:22Z",
-    "dateModified": "2026-05-05T01:20:25Z"
+    "dateModified": "2026-12-28T21:14:33Z"
   },
   "display": {
     "title": "Tell My Horse: Voodoo and Life in Haiti and Jamaica",
@@ -27,7 +27,7 @@
     "publicationTitle": "",
     "bookTitle": "",
     "journalAbbreviation": "",
-    "place": "Philadelphia",
+    "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
@@ -37,25 +37,24 @@
     "abstract": "",
     "doi": "",
     "url": "",
-    "isbn": "0-06-169513-0",
+    "isbn": "",
     "issn": "",
     "university": "",
     "language": ""
   },
   "publicTags": {
     "recordType": "Book",
-    "traditions": [
-      "Haitian Vodou",
-      "Kumina"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -75,22 +74,12 @@
     {
       "field": "264",
       "label": "Published",
-      "value": "Philadelphia: J. B. Lippincott, 1938."
-    },
-    {
-      "field": "020",
-      "label": "ISBN",
-      "value": "0-06-169513-0"
+      "value": "J. B. Lippincott, 1938."
     },
     {
       "field": "650",
       "label": "Subject",
-      "value": "Haitian Vodou"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Kumina"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -102,18 +91,7 @@
     "ttl": "/library/data/rdf/FR/FRAWM8JF.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Haitian Vodou",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-haitian-vodou"
-      },
-      {
-        "label": "Kumina",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-kumina"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MLP43TB9",
-    "version": 6589,
+    "version": 7091,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MLP43TB9",
     "dateAdded": "2026-05-19T13:28:07Z",
-    "dateModified": "2026-12-28T15:53:48Z"
+    "dateModified": "2026-12-28T21:14:17Z"
   },
   "display": {
     "title": "Abakuá Secret Society",
@@ -19,10 +19,6 @@
       {
         "role": "author",
         "name": "Mark Juergensmeyer"
-      },
-      {
-        "role": "editor",
-        "name": "Wade ClarkRoof"
       }
     ],
     "year": "2012",
@@ -30,7 +26,7 @@
     "publisher": "Encyclopedia of Global Religion",
     "publicationTitle": "Encyclopedia of Global Religion",
     "bookTitle": "",
-    "journalAbbreviation": "Encyclopedia of Global Religion",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -39,8 +35,8 @@
     "issue": "",
     "pages": "",
     "abstract": "",
-    "doi": "10.4135/9781412997898.n1",
-    "url": "https://doi.org/10.4135/9781412997898.n1",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -54,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Crime, Illicit Activities, and Governance"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,19 +77,9 @@
       "value": "Encyclopedia of Global Religion, 2012."
     },
     {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.4135/9781412997898.n1"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Crime, Illicit Activities, and Governance"
-    },
-    {
-      "field": "700",
-      "label": "Added entry - editor",
-      "value": "Wade ClarkRoof"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -104,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/ML/MLP43TB9.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.4135/9781412997898.n1"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

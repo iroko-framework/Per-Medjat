@@ -14,8 +14,4 @@
   dcterms:identifier "zotero:6479329:82EA4AW6" ;
   schema:author "Vagner Gonçalves da Silva" ;
   schema:datePublished "1994" ;
-  schema:publisher "Editora Atica eBooks" ;
-  dcterms:language "Portuguese" ;
-  schema:inLanguage "pt" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda> ;
-  dcterms:subject "Religion and Society in Latin America", "Religion, Society, and Development", "Urban and sociocultural dynamics", "Umbanda" .
+  dcterms:subject "Access: Community" .

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "Z79TVXMT",
-    "version": 6631,
+    "version": 7650,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/Z79TVXMT",
     "dateAdded": "2026-05-19T13:28:43Z",
-    "dateModified": "2026-12-28T15:53:54Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "Vélez, María Teresa. Drumming for the gods. The life and times of Felipe García Villamil, Santero, Palero and Abakua. Philadelphia: Temple University Press, 2000, 210 p",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cultural and Mythological Studies",
       "Latin American history and culture",
       "Literature, Magical Realism, García Márquez"
@@ -82,6 +83,11 @@
       "field": "300",
       "label": "Extent",
       "value": "177-179 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HPA8VE2E",
-    "version": 6960,
+    "version": 7429,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HPA8VE2E",
     "dateAdded": "2026-06-19T21:38:13Z",
-    "dateModified": "2026-12-28T15:54:33Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La \"clave\" xilofónica de la música cubana",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "History and criticism",
       "Music",
       "Percussion instruments"
@@ -90,6 +91,11 @@
       "field": "041",
       "label": "Language",
       "value": "Spanish [es]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

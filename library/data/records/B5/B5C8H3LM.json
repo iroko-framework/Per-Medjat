@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "B5C8H3LM",
-    "version": 6453,
+    "version": 7526,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/B5C8H3LM",
     "dateAdded": "2026-05-18T18:57:15Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Reading Psalm 35 in Africa (Yoruba) Perspective",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Biblical Studies and Interpretation",
       "Christian Theology and Mission",
       "Contemporary Christian Leadership and Education"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.17159/2312-3621/2019/v32n3a9"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

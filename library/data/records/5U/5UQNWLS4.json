@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5UQNWLS4",
-    "version": 6641,
+    "version": 7298,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5UQNWLS4",
     "dateAdded": "2026-05-19T13:28:49Z",
-    "dateModified": "2026-12-28T15:53:55Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Belkis Ayón: su propia voz",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cinema History and Criticism",
       "Cuban History and Society"
     ]
@@ -81,6 +82,11 @@
       "field": "300",
       "label": "Extent",
       "value": "62-69 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

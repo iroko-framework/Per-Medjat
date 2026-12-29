@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JKHHUW88",
-    "version": 6668,
+    "version": 7300,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JKHHUW88",
     "dateAdded": "2026-05-19T13:29:05Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Beyond the Border Colonialism, Diaspora and Displacement: Artistic Narratives between Memory and Identity",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Asian American and Pacific Histories",
       "Colonial History and Postcolonial Studies",
       "Diaspora, migration, transnational identity"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.22501/rc.3507774"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "K9TE56IP",
-    "version": 6835,
+    "version": 7556,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/K9TE56IP",
     "dateAdded": "2026-05-19T14:18:57Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slavery in the Bengal Presidency Under East India Company Rule, 1772-1843.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonial History and Postcolonial Studies",
       "Colonialism, slavery, and trade",
       "Cuban History and Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25501/soas.00033956"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

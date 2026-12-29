@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "T6N9PVSX",
-    "version": 6447,
+    "version": 7490,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/T6N9PVSX",
     "dateAdded": "2026-05-18T18:57:11Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "No More Glass Ceiling? Negotiating Women's Leadership Role in Eternal Sacred Order of Cherubim and Seraphim",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Sexualities and LGBTQ+ Issues",
       "African cultural and philosophical studies",
       "African studies and sociopolitical issues"
@@ -82,6 +83,11 @@
       "field": "300",
       "label": "Extent",
       "value": "128 p."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

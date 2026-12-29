@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "II5KVLMW",
-    "version": 6870,
+    "version": 7652,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/II5KVLMW",
     "dateAdded": "2026-05-19T14:19:33Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "What is the maid's home? the intersection between space, inequality and experiences in domestic work",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Migration, Racism, and Human Rights",
       "Race, Identity, and Education in Brazil",
       "Urban Development and Societal Issues"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas), 2024."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

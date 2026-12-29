@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BE87WKHU",
-    "version": 6745,
+    "version": 7384,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BE87WKHU",
     "dateAdded": "2026-05-19T14:17:28Z",
-    "dateModified": "2026-12-28T15:54:08Z"
+    "dateModified": "2026-12-28T21:15:03Z"
   },
   "display": {
     "title": "Freedom, Kinship, and Property: Free Women of African Descent in the French Atlantic, 1685-1810",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Historical Economic and Social Studies",
       "Historical Studies and Socio-cultural Analysis"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository at the University of Maryland (University of Maryland College Park), 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

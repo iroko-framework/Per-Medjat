@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "8WP5E2PK",
-    "version": 6647,
+    "version": 7174,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/8WP5E2PK",
     "dateAdded": "2026-05-19T13:28:53Z",
-    "dateModified": "2026-12-28T15:53:58Z"
+    "dateModified": "2026-12-28T21:14:27Z"
   },
   "display": {
     "title": "Prácticas mágico – religiosas en Ecué – Yamba",
@@ -31,10 +31,10 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "1",
-    "issue": "1",
+    "volume": "",
+    "issue": "",
     "pages": "",
-    "abstract": "Este Articulo pretende mostrar como las practicas magico - religiosas afrocubanas reafirman la identidad cultural a traves de la obra Ecue-Yamba-O. En ella convergen manifestaciones culturales afrocubanas en la que se develan rasgos de identidad: Creencias magico- religiosas como: Mito, Ritos, Brujeria, La Cosmogonia Yoruba y La Religion Catolica, El naniguismo o Abakua. Todos y cada uno de estos aspectos logran mantenerse gracias a la funcionalidad de la oralidad que apuesta a la memoria cultural de personajes como MenegildoCue y su familia.",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -50,11 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Literature, Culture, and Aesthetics",
-      "Literature, Magical Realism, García Márquez"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -80,12 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Literature, Culture, and Aesthetics"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Literature, Magical Realism, García Márquez"
+      "value": "Access: Community"
     },
     {
       "field": "655",

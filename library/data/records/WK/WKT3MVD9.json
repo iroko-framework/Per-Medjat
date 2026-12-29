@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WKT3MVD9",
-    "version": 6794,
+    "version": 7326,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WKT3MVD9",
     "dateAdded": "2026-05-19T14:18:19Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:14:55Z"
   },
   "display": {
     "title": "Comparing alternative landscapes: power negotiations in enslaved communities in Louisiana and the Bahamas, an archaeological and historical perspective",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Environmental and Regional History",
       "Colonialism, slavery, and trade",
       "Historical and Cultural Archaeology Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Texas ScholarWorks (Texas Digital Library), 2004."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

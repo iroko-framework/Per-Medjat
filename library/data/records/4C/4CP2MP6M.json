@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4CP2MP6M",
-    "version": 6793,
+    "version": 7535,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4CP2MP6M",
     "dateAdded": "2026-05-19T14:18:18Z",
-    "dateModified": "2026-12-28T15:54:14Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Resistance, the Church, and a Comparison of Ceramics from Sixteenth-Century Caluco, El Salvador",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical Studies in Central America",
       "Latin American history and culture"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.30707/etd2015.hodges.a"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

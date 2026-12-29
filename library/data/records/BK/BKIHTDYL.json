@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BKIHTDYL",
-    "version": 6730,
+    "version": 7309,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BKIHTDYL",
     "dateAdded": "2026-05-19T14:17:16Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Calamity’s Empire: Slavery, Scarcity, and the Political Economy of Provisioning in the British Caribbean, C. 1775-1834",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Access to Scholarship at Harvard (DASH) (Harvard University), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

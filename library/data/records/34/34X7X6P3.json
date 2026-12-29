@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "34X7X6P3",
-    "version": 6979,
+    "version": 7224,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/34X7X6P3",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:35Z"
   },
   "display": {
     "title": "Umbanda and Hybridity",
@@ -26,17 +26,17 @@
     "publisher": "Numen",
     "publicationTitle": "Numen",
     "bookTitle": "",
-    "journalAbbreviation": "Numen",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "56",
-    "issue": "5",
-    "pages": "545-577",
-    "abstract": "Abstract Scholars of religion continue to talk of syncretism where their colleagues have moved on to talk of hybridity. This paper reviews critiques of the latter concept and argues that “hybridity” can be a useful concept, but only if further specified. I follow Peter Wade in distinguishing between hybridity of origin (the combination of pre-existing forms), and hybridity of encounter (the result of diasporic movements). I propose a third type, hybridity of refraction, in order to highlight the manner in which religious or cultural phenomena refract social tensions within a specific nation or society, resulting in a spectrum of ritual, doctrinal and/or religious forms. The typology is not meant to be complete or mutually exclusive: it suggests the value of adopting distinct, potentially overlapping, perspectives on hybridization. I illustrate the heuristic value of this approach with the case of Umbanda, a twentieth-century Brazilian religion.",
-    "doi": "10.1163/002959709x12469430260084",
-    "url": "https://doi.org/10.1163/002959709x12469430260084",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -44,20 +44,16 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Anthropological Studies and Insights",
-      "Religion and Society Interactions",
-      "Religion and Society in Latin America"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,34 +77,9 @@
       "value": "Numen, 2009."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "545-577 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1163/002959709x12469430260084"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Anthropological Studies and Insights"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society Interactions"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -119,16 +90,8 @@
   "linkedData": {
     "ttl": "/library/data/rdf/34/34X7X6P3.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1163/002959709x12469430260084"
-    ],
-    "about": [
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "sameAs": [],
+    "about": [],
     "authorityMappings": []
   }
 }

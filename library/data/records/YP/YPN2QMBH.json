@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YPN2QMBH",
-    "version": 6469,
+    "version": 7478,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YPN2QMBH",
     "dateAdded": "2026-05-18T18:57:24Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:18Z"
   },
   "display": {
     "title": "Mellan fromhet och vidskepelse: Materialitet och religiositet i det efterreformatoriska Sverige",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical Legal Studies and Society",
       "Reformation and Early Modern Christianity"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Gothenburg University Publications Electronic Archive (Gothenburg University), 2017."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

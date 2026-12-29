@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ALVV8DXE",
-    "version": 6606,
+    "version": 7082,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ALVV8DXE",
     "dateAdded": "2026-05-19T13:28:27Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:14:17Z"
   },
   "display": {
     "title": "Abakua: rytuał i tragedia / Fernando Ortiz ; przełoż. Katarzyna Górna-Urbańska.",
@@ -19,10 +19,6 @@
       {
         "role": "author",
         "name": "Fernando Ortiz"
-      },
-      {
-        "role": "editor",
-        "name": "Katarzyna Górna-Urbańska"
       }
     ],
     "year": "1989",
@@ -30,13 +26,13 @@
     "publisher": "Dialog : miesięcznik Związku Literatów Polskich",
     "publicationTitle": "Dialog : miesięcznik Związku Literatów Polskich",
     "bookTitle": "",
-    "journalAbbreviation": "Dialog : miesięcznik Związku Literatów Polskich",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "34",
-    "issue": "3",
+    "volume": "",
+    "issue": "",
     "pages": "",
     "abstract": "",
     "doi": "",
@@ -54,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Central European Literary Studies"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -83,12 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Central European Literary Studies"
-    },
-    {
-      "field": "700",
-      "label": "Added entry - editor",
-      "value": "Katarzyna Górna-Urbańska"
+      "value": "Access: Community"
     },
     {
       "field": "655",

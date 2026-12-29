@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YXGKLVUM",
-    "version": 1483,
+    "version": 7509,
     "itemType": "newspaperArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YXGKLVUM",
     "dateAdded": "2026-05-05T01:14:22Z",
-    "dateModified": "2026-05-05T01:14:22Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Pierre Verger, 93, Photographer And a Brazilian Voodoo Priest",
@@ -54,7 +54,9 @@
     "language": [],
     "access": "Public",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Public"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -75,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "The New York Times, 1996."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XVI9KAQQ",
-    "version": 6984,
+    "version": 7146,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XVI9KAQQ",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Kardecismo e Umbanda",
@@ -26,17 +26,17 @@
     "publisher": "Revista de Antropologia",
     "publicationTitle": "Revista de Antropologia",
     "bookTitle": "",
-    "journalAbbreviation": "Revista de Antropologia",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "12",
-    "issue": "1-2",
-    "pages": "135-137",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "abstract": "",
-    "doi": "10.11606/2179-0892.ra.1964.110743",
-    "url": "https://doi.org/10.11606/2179-0892.ra.1964.110743",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -44,19 +44,16 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Espiritismo",
-      "Umbanda"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Religion and Society in Latin America"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -80,29 +77,9 @@
       "value": "Revista de Antropologia, 1964."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "135-137 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.11606/2179-0892.ra.1964.110743"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Religion and Society in Latin America"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Espiritismo"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Umbanda"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -113,21 +90,8 @@
   "linkedData": {
     "ttl": "/library/data/rdf/XV/XVI9KAQQ.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.11606/2179-0892.ra.1964.110743"
-    ],
-    "about": [
-      {
-        "label": "Espiritismo",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-espiritismo"
-      },
-      {
-        "label": "Umbanda",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda"
-      }
-    ],
+    "sameAs": [],
+    "about": [],
     "authorityMappings": []
   }
 }

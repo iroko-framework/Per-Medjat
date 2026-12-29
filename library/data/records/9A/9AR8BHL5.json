@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "9AR8BHL5",
-    "version": 6712,
+    "version": 7452,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/9AR8BHL5",
     "dateAdded": "2026-05-19T14:17:08Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Liberated Africans and Law in the South Atlantic, c. 1839-1871",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Colonialism, slavery, and trade",
       "Global Maritime and Colonial Histories"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.17863/cam.54347"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

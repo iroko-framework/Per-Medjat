@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "AELNGXBY",
-    "version": 6973,
+    "version": 7403,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/AELNGXBY",
     "dateAdded": "2026-07-16T19:51:29Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "História da Umbanda: uma religião brasileira",
@@ -64,6 +64,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "brazil",
       "history",
       "religious life and customs",
@@ -98,6 +99,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

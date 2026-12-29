@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5U5VP4VX",
-    "version": 6583,
+    "version": 7542,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5U5VP4VX",
     "dateAdded": "2026-05-19T13:27:59Z",
-    "dateModified": "2026-12-28T15:53:48Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Santería grand slam: Afro-Cuban religious studies and the study of Afro-Cuban religion",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonialism, slavery, and trade",
       "Cuban History and Society"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1163/13822373-90002510"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

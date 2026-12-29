@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "69SQD4W2",
-    "version": 6726,
+    "version": 7379,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/69SQD4W2",
     "dateAdded": "2026-05-19T14:17:14Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:15:03Z"
   },
   "display": {
     "title": "For All Such, a Country is Provided: Choctaw Removal, Slave Trading, and Law in Southwestern Mississippi, 1800-1841",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "American Environmental and Regional History",
       "Race, History, and American Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15368/theses.2018.61"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

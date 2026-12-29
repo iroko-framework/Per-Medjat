@@ -14,7 +14,4 @@
   dcterms:identifier "zotero:6479329:RZLKIJTX" ;
   schema:creator "borges, dain", "isaia, artur cesar" ;
   schema:datePublished "1998" ;
-  dcterms:language "Portuguese" ;
-  schema:inLanguage "pt" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda> ;
-  dcterms:subject "Umbanda" .
+  dcterms:subject "Access: Community" .

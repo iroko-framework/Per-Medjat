@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "REI9SVRS",
-    "version": 6695,
+    "version": 7409,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/REI9SVRS",
     "dateAdded": "2026-05-19T14:17:01Z",
-    "dateModified": "2026-12-28T15:54:02Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Imprensa e escravidão: política e tráfico negreiro no império do Brasil (Rio de Janeiro, 1822-1850)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Brazilian History and Foreign Policy",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.11606/d.8.2011.tde-06072011-090553"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

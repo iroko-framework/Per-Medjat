@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "DF8VSQ5K",
-    "version": 6857,
+    "version": 7301,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/DF8VSQ5K",
     "dateAdded": "2026-05-19T14:19:25Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Beyond the Erotics of Orientalism: Homeland Security, Liberal War and the Pacification of the Global Frontier",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Anarchism and Radical Politics",
       "Race, History, and American Society"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "YorkSpace (York University), 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

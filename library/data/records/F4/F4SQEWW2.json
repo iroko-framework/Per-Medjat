@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "F4SQEWW2",
-    "version": 6777,
+    "version": 7136,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/F4SQEWW2",
     "dateAdded": "2026-05-19T14:18:03Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "God is just: A defense of the Old Testament civil laws",
@@ -34,7 +34,7 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "This thesis ethically defends the civil code as revealed by God in the Older Testament against humanism. By humanism we mean the philosophy that says “man is the measure of all things” instead of God. This thesis is applicable to all societies, but specifically targets secular-humanistic America, where there is a simultaneous increase in hostility to a biblical view of state justice and an increase in state injustice (as evidenced in state-sanctioned genocide of unborn children, the horrendous prison system, attacks on Christianity, etc.). We defend those areas of the O.T. civil code most frequently under attack: the civil code's theocratic nature, crime and punishment (especially capital sanctions), and slave laws. The methodology for this defense involves demonstrating the O.T. civil code is just by (1) presupposing it as God's divinely revealed truth, and (2) reducing humanist objections—and humanistic alternatives—to absurdity. Along the way, we expound certain areas of the O.T. civil code, clear up misconceptions about them, and explain their benefits to society. We ultimately demonstrate that in matters of the state, God—and only God—is just. This thesis is written for American Christians, in hopes that the church will wake-up and consistently recognize Christ's Lordship in the sociopolitical realm. This thesis concludes that indeed God and God alone is just, and that man is naturally unjust. Attempts by humanists to escape biblical theocracy, biblical crime and punishment, and biblical slavery do not result in the hoped-for results, but only in perverse, humanistic versions of theocracy, crime and punishment, and slavery.",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Evolving Legal Systems and Governance",
-      "Reformed Theology and Governance",
-      "War, Ethics, and Justification"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -76,17 +74,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Evolving Legal Systems and Governance"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Reformed Theology and Governance"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "War, Ethics, and Justification"
+      "value": "Access: Community"
     },
     {
       "field": "655",

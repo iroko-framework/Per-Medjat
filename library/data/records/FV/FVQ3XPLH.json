@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FVQ3XPLH",
-    "version": 6686,
+    "version": 7361,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FVQ3XPLH",
     "dateAdded": "2026-05-19T13:29:15Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Editorial: Africa, the African diaspora & development",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Diaspora, migration, transnational identity",
       "Migration and Labor Dynamics",
       "Migration, Ethnicity, and Economy"
@@ -86,6 +87,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1080/03056240208704609"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

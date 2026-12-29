@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3W7SA44R",
-    "version": 6538,
+    "version": 7618,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3W7SA44R",
     "dateAdded": "2026-05-19T13:27:24Z",
-    "dateModified": "2026-12-28T15:53:42Z"
+    "dateModified": "2026-12-28T21:15:34Z"
   },
   "display": {
     "title": "The Racial Other's Dancing Body in El milagro de anaquillé (1927): Avant-Garde Ballet and Ethnography of Afro-Cuban Performance",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Spanish Literature and Culture Studies",
       "Theater, Performance, and Music History"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1353/cub.2018.0010"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

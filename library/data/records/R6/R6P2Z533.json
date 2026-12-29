@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "R6P2Z533",
-    "version": 134,
+    "version": 7304,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/R6P2Z533",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Black society in spanish florida",
@@ -55,6 +55,7 @@
     "subjects": [
       "1565-1763",
       "1784-1821",
+      "Access: Public",
       "African Americans -- Florida -- History",
       "African Americans -- Florida -- Social conditions",
       "Florida -- History -- Spanish colony",
@@ -100,6 +101,11 @@
       "field": "650",
       "label": "Subject",
       "value": "1784-1821"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

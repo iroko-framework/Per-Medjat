@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GTUDXZU5",
-    "version": 6885,
+    "version": 7380,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GTUDXZU5",
     "dateAdded": "2026-05-19T14:19:41Z",
-    "dateModified": "2026-12-28T15:54:22Z"
+    "dateModified": "2026-12-28T21:15:03Z"
   },
   "display": {
     "title": "Forced labor and slave labor in Brazil: conceptualdifference and seek of efficience on this combat",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Contemporary Social and Educational Issues",
       "History of Colonial Brazil",
       "Migration, Racism, and Human Rights"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas), 2013."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

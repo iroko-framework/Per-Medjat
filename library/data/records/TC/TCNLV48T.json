@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TCNLV48T",
-    "version": 6909,
+    "version": 7579,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TCNLV48T",
     "dateAdded": "2026-05-19T14:19:56Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The African Boom? Evaluating Economic Growth in the Roman Province of Africa Proconsularis",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Classical Antiquity Studies",
       "Historical and Architectural Studies",
       "Islamic Finance and Banking Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Leicester Research Archive (University of Leicester), 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

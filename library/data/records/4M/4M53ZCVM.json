@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4M53ZCVM",
-    "version": 6683,
+    "version": 7577,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4M53ZCVM",
     "dateAdded": "2026-05-19T13:29:13Z",
-    "dateModified": "2026-12-28T15:53:59Z"
+    "dateModified": "2026-12-28T21:15:31Z"
   },
   "display": {
     "title": "The Adaptation of English Consonants by Efik Learners of English",
@@ -57,6 +57,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Linguistic Variation and Morphology",
       "Phonetics and Phonology Research",
       "Syntax, Semantics, Linguistic Variation"
@@ -86,6 +87,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5539/elt.v7n3p38"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

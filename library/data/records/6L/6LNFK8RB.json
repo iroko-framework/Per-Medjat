@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "6LNFK8RB",
-    "version": 6755,
+    "version": 7570,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/6LNFK8RB",
     "dateAdded": "2026-05-19T14:17:39Z",
-    "dateModified": "2026-12-28T15:54:09Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "Supreme Court decision-making in slavery cases",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Migration and Labor Dynamics",
       "Sex work and related issues"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25549/usctheses-m729"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

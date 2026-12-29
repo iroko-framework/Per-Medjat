@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4WTN2JJY",
-    "version": 6862,
+    "version": 7507,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4WTN2JJY",
     "dateAdded": "2026-05-19T14:19:28Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Picturing the West India regiments: race, empire, and photography c.1850-1914",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Colonial History and Postcolonial Studies",
       "Colonialism, slavery, and trade"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Warwick Research Archive Portal (University of Warwick), 2018."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

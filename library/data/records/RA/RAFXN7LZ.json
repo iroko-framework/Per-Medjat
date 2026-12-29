@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RAFXN7LZ",
-    "version": 6515,
+    "version": 7493,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RAFXN7LZ",
     "dateAdded": "2026-05-18T23:51:45Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "O bruxo contra o comunista ou: o incômodo ceticismo de Machado de Assis",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Brazilian cultural history and politics",
       "Cultural, Media, and Literary Studies",
       "Literature, Culture, and Criticism"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1590/s0100-512x2007000100014"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

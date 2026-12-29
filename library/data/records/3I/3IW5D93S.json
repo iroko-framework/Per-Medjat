@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3IW5D93S",
-    "version": 6486,
+    "version": 7633,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3IW5D93S",
     "dateAdded": "2026-05-18T18:57:33Z",
-    "dateModified": "2026-12-28T15:53:37Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Tierra y piel en el ser indio de Quintín Lame Chantre",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Educational and Organizational Development",
       "Indigenous Cultures and Socio-Education",
       "Latin American Cultural Politics"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25100/hye.v4i31.1685"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

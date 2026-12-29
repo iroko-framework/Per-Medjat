@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LDADYYKY",
-    "version": 6618,
+    "version": 7397,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LDADYYKY",
     "dateAdded": "2026-05-19T13:28:36Z",
-    "dateModified": "2026-12-28T15:53:53Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "Havana Is the Key",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.14325/mississippi/9781934110836.003.0008"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

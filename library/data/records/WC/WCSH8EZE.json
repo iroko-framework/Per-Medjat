@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WCSH8EZE",
-    "version": 6875,
+    "version": 7567,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WCSH8EZE",
     "dateAdded": "2026-05-19T14:19:35Z",
-    "dateModified": "2026-12-28T15:54:21Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "State building in the colonial era : public revenue, expenditure and borrowing patterns in the Cape Colony, 1820-1910",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "South African History and Culture"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "SUNScholar (Stellenbosch University), 2018."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

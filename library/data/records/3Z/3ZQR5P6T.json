@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "3ZQR5P6T",
-    "version": 155,
+    "version": 7549,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/3ZQR5P6T",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Silencing the past: power and the production of history",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historicism",
       "Historiography",
       "Power (Social sciences)"
@@ -82,6 +83,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-8070-4310-3"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "D4PCZ5MU",
-    "version": 1484,
+    "version": 7237,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/D4PCZ5MU",
     "dateAdded": "2026-05-05T01:14:22Z",
-    "dateModified": "2026-05-05T01:14:22Z"
+    "dateModified": "2026-12-28T21:14:40Z"
   },
   "display": {
     "title": "Yoruba Influences on Haitian Vodou and New Orleans Voodoo",
@@ -31,11 +31,11 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "37",
-    "issue": "5",
-    "pages": "775-791",
-    "abstract": "The enormous impact of the Yoruba religion on the New World African diaspora has been well established by scholars, especially when referring to the heavily Yorubanized popular Creole belief systems of Cuba (Santeriaf Lucumi, Palo) and Brazil (Umbanda, Candomble). Far less known are the connections between the Yoruba faith and the African-based religions of Haiti (Vodou) and New Orleans (Voodoo/Voudou). This article seeks to fill these lacunae and explores the Yoruba influences on these two neo-",
-    "doi": "10.1177/0021934705280410",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
     "url": "",
     "isbn": "",
     "issn": "",
@@ -44,18 +44,17 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Haitian Vodou",
-      "New Orleans Voodoo"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -78,24 +77,9 @@
       "value": "Journal of Black Studies, 2007."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "775-791 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1177/0021934705280410"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Haitian Vodou"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "New Orleans Voodoo"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -106,21 +90,8 @@
   "linkedData": {
     "ttl": "/library/data/rdf/D4/D4PCZ5MU.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1177/0021934705280410"
-    ],
-    "about": [
-      {
-        "label": "Haitian Vodou",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-haitian-vodou"
-      },
-      {
-        "label": "New Orleans Voodoo",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-new-orleans-voodoo"
-      }
-    ],
+    "sameAs": [],
+    "about": [],
     "authorityMappings": []
   }
 }

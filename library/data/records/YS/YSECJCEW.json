@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YSECJCEW",
-    "version": 6495,
+    "version": 7101,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YSECJCEW",
     "dateAdded": "2026-05-18T18:57:34Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "Awe-Kikọ Ọrọ Yoruba Anjemi (Yoruba Anjemi grammar book)",
@@ -19,10 +19,6 @@
       {
         "role": "author",
         "name": "Markaz Ihyahil Islam Abayawo"
-      },
-      {
-        "role": "editor",
-        "name": "Ilorin – Nigeria"
       }
     ],
     "year": "2020",
@@ -38,7 +34,7 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "The entire manuscript is available for download as a single PDF file. Higher-resolution images may be available upon request. For technical assistance, please contact open-help@bu.edu. Fieldwork Team: Dr. Mustapha Hashim Kurfi (Principal Investigator), Malam Umar Hajji Mustapha (Local Project Manager) and Abdullahi Mohammed (General Field Facilitator). Technical Team: Prof. Fallou Ngom (Director African Studies Center), and Eleni Castro (Technical Lead, BU Libraries). This collection of Yoruba Anjemi materials are copied as part of the African Studies Center’s African Ajami Library. Access Condition and Copyright: These materials are subject to copyright. All rights reserved to the author. For use, distribution or reproduction contact Professor Fallou Ngom (fngom@bu.edu). Citation: Materials in this web edition should be cited as: Kurfi, Mustapha Hashim, Ngom, Fallou, and Castro, Eleni (2019). African Ajami Library: Digital Preservation of Yoruba Anjemi Materials of Southwestern Nigeria. Boston: Boston University Libraries: http://hdl.handle.net/2144/38122. For Inquiries: Please contact Professor Fallou Ngom (fngom@bu.edu).",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -54,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "African history and culture analysis",
-      "Language, Linguistics, Cultural Analysis",
-      "Linguistic Studies and Language Acquisition"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -85,22 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "African history and culture analysis"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Language, Linguistics, Cultural Analysis"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Linguistic Studies and Language Acquisition"
-    },
-    {
-      "field": "700",
-      "label": "Added entry - editor",
-      "value": "Ilorin – Nigeria"
+      "value": "Access: Community"
     },
     {
       "field": "655",

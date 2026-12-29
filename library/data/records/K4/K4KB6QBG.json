@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "K4KB6QBG",
-    "version": 6846,
+    "version": 7559,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/K4KB6QBG",
     "dateAdded": "2026-05-19T14:19:13Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Slaves and Slaveholders in the Choctaw Nation: 1830-1866",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Literature and Culture",
       "Canadian Identity and History",
       "Migration, Health, Geopolitics, Historical Geography"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.12794/metadc28371"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

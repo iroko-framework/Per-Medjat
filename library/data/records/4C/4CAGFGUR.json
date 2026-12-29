@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4CAGFGUR",
-    "version": 6724,
+    "version": 7545,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4CAGFGUR",
     "dateAdded": "2026-05-19T14:17:13Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:15:26Z"
   },
   "display": {
     "title": "Search for a New Land: Imperial Power and Afro-Creole Resistance in the British Leeward Islands 1624-1745.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical and Cultural Archaeology Studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2011."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

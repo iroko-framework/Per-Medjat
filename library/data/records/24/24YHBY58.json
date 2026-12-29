@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "24YHBY58",
-    "version": 6598,
+    "version": 7242,
     "itemType": "bookSection",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/24YHBY58",
     "dateAdded": "2026-05-19T13:28:19Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:14:41Z"
   },
   "display": {
     "title": "47The Abakuá Murals: Visual Coefficients of Mythical Narratives",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Anthropological Studies and Insights",
       "Archaeology and Rock Art Studies",
       "Public Spaces through Art"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1515/9783112224939-003"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

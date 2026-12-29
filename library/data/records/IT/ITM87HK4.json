@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ITM87HK4",
-    "version": 6602,
+    "version": 7410,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ITM87HK4",
     "dateAdded": "2026-05-19T13:28:25Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Improvising in a different clave: Steve Coleman and AfroCuba de Matanzas",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Caribbean history, culture, and politics",
       "Cuban History and Society",
       "Music History and Culture"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "eScholarship (California Digital Library), 2004."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

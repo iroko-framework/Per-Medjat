@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "EZURACKR",
-    "version": 6940,
+    "version": 7451,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/EZURACKR",
     "dateAdded": "2026-05-19T14:20:17Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Lex Aquilia and delict damnum iniuria datum of roman law",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Classical Studies and Legal History",
       "Comparative and International Law Studies",
       "Diverse Legal and Medical Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository (National Repository of Grey Literature), 2020."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

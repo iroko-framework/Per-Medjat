@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LK8P59IP",
-    "version": 6924,
+    "version": 7393,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LK8P59IP",
     "dateAdded": "2026-05-19T14:20:04Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "Government and opinion in the Gambia, 1816-1901",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Colonialism, slavery, and trade"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25501/soas.00032195"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

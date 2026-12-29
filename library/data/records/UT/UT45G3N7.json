@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "UT45G3N7",
-    "version": 6928,
+    "version": 7446,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/UT45G3N7",
     "dateAdded": "2026-05-19T14:20:06Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Leadership and the gospel in the early Pauline churches",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Biblical Studies and Interpretation",
       "Christian Theology and Mission",
       "Religion, Society, and Development"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Boloka Institutional Repository (North-west University), 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

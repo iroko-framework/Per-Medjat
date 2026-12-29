@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JKI8CJHN",
-    "version": 6920,
+    "version": 7398,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JKI8CJHN",
     "dateAdded": "2026-05-19T14:20:01Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "He Wahine, He Whenua I Ngaro Ai? Maori Women, Maori Marriage Customs and the Native Land Court, 1865-1909.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Canadian Identity and History",
       "Historical Legal Studies and Society",
       "Vietnamese History and Culture Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Otago University Research Archive (University of Otago), 2017."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

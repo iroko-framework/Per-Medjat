@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XZG75JJ9",
-    "version": 6818,
+    "version": 7565,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XZG75JJ9",
     "dateAdded": "2026-05-19T14:18:40Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:27Z"
   },
   "display": {
     "title": "Southern Apologetic Themes, as Expressed in Selected Ceremonial Speaking of Confederate Veterans, 1889-1900.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics"
     ]
   },
@@ -80,6 +81,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_disstheses.2047"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

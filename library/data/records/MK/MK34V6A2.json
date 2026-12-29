@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "MK34V6A2",
-    "version": 6443,
+    "version": 7344,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/MK34V6A2",
     "dateAdded": "2026-05-05T00:42:47Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Dahomey, an Ancient West African Kingdom",
@@ -59,6 +59,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Afro-Atlantic",
       "Dahomey",
       "Ethnology -- Benin",
@@ -86,6 +87,11 @@
       "field": "264",
       "label": "Published",
       "value": "Evanston: J.J. Augustin, 1938."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

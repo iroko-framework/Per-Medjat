@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JYW49U6Q",
-    "version": 6784,
+    "version": 7372,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JYW49U6Q",
     "dateAdded": "2026-05-19T14:18:09Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "Escravos e terras entre posses e títulos: a construção social do direito de propriedade no Brasil (1835-1889)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Development, Ethics, and Society",
       "History of Colonial Brazil"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.11606/t.2.2018.tde-06112020-183430"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZN24MJKN",
-    "version": 6889,
+    "version": 7347,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZN24MJKN",
     "dateAdded": "2026-05-19T14:19:43Z",
-    "dateModified": "2026-12-28T15:54:22Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Deep River: Slavery, Empire, and Emancipation in the Upper Mississippi River Valley, 1730-1860",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Environmental and Regional History",
       "Colonialism, slavery, and trade",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Repository at the University of Maryland (University of Maryland College Park), 2013."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

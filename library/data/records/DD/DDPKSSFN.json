@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "DDPKSSFN",
-    "version": 5613,
+    "version": 7351,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/DDPKSSFN",
     "dateAdded": "2026-09-24T22:26:26Z",
-    "dateModified": "2026-09-24T22:26:26Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Diccionario portuguez-kimbundu",
@@ -59,6 +59,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Kimbundu language",
       "Medjat Lexicon",
       "dictionaries"
@@ -91,6 +92,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]; Kimbundu"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

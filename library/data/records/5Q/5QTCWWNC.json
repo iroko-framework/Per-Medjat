@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "5QTCWWNC",
-    "version": 6484,
+    "version": 7097,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/5QTCWWNC",
     "dateAdded": "2026-05-18T18:57:32Z",
-    "dateModified": "2026-12-28T15:53:37Z"
+    "dateModified": "2026-12-28T21:14:18Z"
   },
   "display": {
     "title": "An Overview of Taboo and Superstition among the Yoruba of Southwest of Nigeria",
@@ -26,7 +26,7 @@
     "publisher": "Mediterranean Journal of Social Sciences",
     "publicationTitle": "Mediterranean Journal of Social Sciences",
     "bookTitle": "",
-    "journalAbbreviation": "Mediterranean Journal of Social Sciences",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -34,9 +34,9 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "A taboo is something looked down upon by society because of social custom. This article therefore examines an overview of taboo and superstition among the Yoruba of southwest of Nigeria. This work explores the concept of taboos in Yoruba land. It also confirmed whether superstition and taboo means the same thing in Yoruba society. The importance of taboos in Yoruba society is also discussed. It was discovered that taboo in the concept of Yoruba belief is different from superstition because of its usefulness in the society. DOI: 10.5901/mjss.2013.v4n2p221",
-    "doi": "10.5901/mjss.2013.v4n2p221",
-    "url": "https://doi.org/10.5901/mjss.2013.v4n2p221",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Education and Islamic Studies",
-      "Language, Linguistics, Cultural Analysis",
-      "Religion and Sociopolitical Dynamics in Nigeria"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,24 +77,9 @@
       "value": "Mediterranean Journal of Social Sciences, 2013."
     },
     {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.5901/mjss.2013.v4n2p221"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Education and Islamic Studies"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Language, Linguistics, Cultural Analysis"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Religion and Sociopolitical Dynamics in Nigeria"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -107,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/5Q/5QTCWWNC.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.5901/mjss.2013.v4n2p221"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

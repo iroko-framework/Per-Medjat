@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "LXVIH4Q2",
-    "version": 6471,
+    "version": 7448,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/LXVIH4Q2",
     "dateAdded": "2026-05-18T18:57:25Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-28T21:15:12Z"
   },
   "display": {
     "title": "Les villes du Bénin méridional : entre nature et culture ?",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Botany and Ecology Studies",
       "African Studies and Ethnography",
       "Agriculture and Rural Development Research"
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.4000/gc.2384"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PYMPGDSP",
-    "version": 6843,
+    "version": 7336,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PYMPGDSP",
     "dateAdded": "2026-05-19T14:19:09Z",
-    "dateModified": "2026-12-28T15:54:19Z"
+    "dateModified": "2026-12-28T21:14:55Z"
   },
   "display": {
     "title": "Crime, mercado e controle social de elites: sobre o tratamento jurídico dado ao trabalho escravo",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Brazilian Legal Issues",
       "Migration, Racism, and Human Rights",
       "Social and Political Issues"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "2005."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

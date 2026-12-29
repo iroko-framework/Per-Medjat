@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "P2S5H7IA",
-    "version": 1464,
+    "version": 7308,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/P2S5H7IA",
     "dateAdded": "2026-05-05T00:44:20Z",
-    "dateModified": "2026-05-05T01:51:23Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Calabar on the Cross River : historical and cultural studies",
@@ -63,6 +63,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Calabar (Nigeria) -- History",
       "Calabar (Nigeria) -- Social conditions -- History",
       "Calabar (Nigeria) -- Social life and customs -- Hi",
@@ -98,6 +99,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-1-56902-571-0"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

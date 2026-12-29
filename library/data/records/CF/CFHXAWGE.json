@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CFHXAWGE",
-    "version": 6863,
+    "version": 7625,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CFHXAWGE",
     "dateAdded": "2026-05-19T14:19:28Z",
-    "dateModified": "2026-12-28T15:54:20Z"
+    "dateModified": "2026-12-28T21:15:34Z"
   },
   "display": {
     "title": "The social and economic history of slavery in Libya (1800-1950)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African Studies and Geopolitics",
       "African history and culture studies",
       "Global Maritime and Colonial Histories"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Research Portal (King's College London), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

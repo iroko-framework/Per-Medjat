@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CZY9TH7X",
-    "version": 6582,
+    "version": 7431,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CZY9TH7X",
     "dateAdded": "2026-05-19T13:27:58Z",
-    "dateModified": "2026-12-28T15:53:48Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La Cultura Musical Ndowe En El Tránsito Esclavista Del Atlántico. Influencia En La Sociedad Cubana Abakuá Y De Vuelta a África, En Guinea Ecuatorial / Ndowe Musical Cultura in the Atlantic Slave Trade. Influence on Cuban Society Abakuá and Return to Africa in Equatorial Guinea",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Hispanic-African Historical Relations",
       "Media, Journalism, and Communication History",
@@ -78,6 +79,11 @@
       "field": "264",
       "label": "Published",
       "value": "Coloquios de Historia Canario Americana, 2014."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

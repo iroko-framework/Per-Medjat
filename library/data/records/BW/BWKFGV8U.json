@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BWKFGV8U",
-    "version": 6838,
+    "version": 7654,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BWKFGV8U",
     "dateAdded": "2026-05-19T14:19:02Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:15:40Z"
   },
   "display": {
     "title": "Why not marry them? History, essentialism and the condition of slave descendants among the southern Betsileo (Madagascar)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Colonialism, slavery, and trade",
       "Global Maritime and Colonial Histories"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "UPT. Syiah Kuala University Library (Syiah Kuala University), 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "6W74TVMY",
-    "version": 109,
+    "version": 7615,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/6W74TVMY",
     "dateAdded": "2026-05-14T15:45:23Z",
-    "dateModified": "2026-05-14T15:45:23Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The price for their pound of flesh: the value of the enslaved, from womb to grave, in the building of a nation",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Enslaved children -- United States -- Social condi",
       "Enslaved older people -- United States -- Social c",
       "Enslaved persons -- United States -- Economic cond",
@@ -86,6 +87,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-8070-4762-0"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BWA87A8Z",
-    "version": 6783,
+    "version": 7529,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BWA87A8Z",
     "dateAdded": "2026-05-19T14:18:08Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:15:25Z"
   },
   "display": {
     "title": "Rejecting the False Choice: Foregrounding Indigenous Sovereignty in Planning Theory and Practice",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Anthropological Studies and Insights",
       "Indigenous Health, Education, and Rights",
       "Water Governance and Infrastructure"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "TSpace, 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

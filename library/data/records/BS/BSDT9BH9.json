@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "BSDT9BH9",
-    "version": 6535,
+    "version": 7081,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/BSDT9BH9",
     "dateAdded": "2026-05-19T13:27:22Z",
-    "dateModified": "2026-12-28T15:53:42Z"
+    "dateModified": "2026-12-28T21:14:17Z"
   },
   "display": {
     "title": "A view from itia ororó kande1",
@@ -26,17 +26,17 @@
     "publisher": "Social Anthropology",
     "publicationTitle": "Social Anthropology",
     "bookTitle": "",
-    "journalAbbreviation": "Social Anthropology",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "14",
-    "issue": "1",
-    "pages": "99-118",
-    "abstract": "La confrerie esoterique cubaine abakua est interpretee depuis longtemps comme une version transatlantique deplacee du type de societe secrete connue sous le nom de ekpe ou ngbe dans la region du Cross River au sud-est du Nigeria et au sud-ouest du Cameroun. Cet essai ne conteste pas leurs origines africaines, mais essaie de retracer les contours d'une histoire alternative des abakua. Mon objectif est de confronter les recits «objectivistes» de l'histoire de la diffusion des ekpe et abakua a la facon dont les membres contemporains des abakua cubains produisent des relations avec un passe africain qu'ils creent en lui donnant vie de maniere performative dans le present du Nouveau Monde.",
-    "doi": "10.1111/j.1469-8676.2006.tb00026.x",
-    "url": "https://doi.org/10.1111/j.1469-8676.2006.tb00026.x",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Anthropological Studies and Insights",
-      "Caribbean and African Literature and Culture",
-      "Colonialism, slavery, and trade"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,29 +77,9 @@
       "value": "Social Anthropology, 2007."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "99-118 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.1111/j.1469-8676.2006.tb00026.x"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Anthropological Studies and Insights"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Caribbean and African Literature and Culture"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Colonialism, slavery, and trade"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -112,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/BS/BSDT9BH9.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.1111/j.1469-8676.2006.tb00026.x"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

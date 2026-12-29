@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XHYURL46",
-    "version": 6754,
+    "version": 7424,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XHYURL46",
     "dateAdded": "2026-05-19T14:17:37Z",
-    "dateModified": "2026-12-28T15:54:09Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Jornalero: Indigenous Migrant Farmworkers along the U.S./Mexican Border",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Migration and Labor Dynamics",
       "Migration, Ethnicity, and Economy"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Scholars' Bank (University of Oregon), 2020."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

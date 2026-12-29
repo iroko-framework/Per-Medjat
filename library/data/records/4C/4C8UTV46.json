@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "4C8UTV46",
-    "version": 6577,
+    "version": 7517,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/4C8UTV46",
     "dateAdded": "2026-05-19T13:27:53Z",
-    "dateModified": "2026-12-28T15:53:47Z"
+    "dateModified": "2026-12-28T21:15:21Z"
   },
   "display": {
     "title": "Presencia de la sociedad abakuá en Fernando Poo a finales del siglo XIX. Deportados ñáñigos cubanos en la prensa española / Presence of the Abakuá society in Fernando Poo at the end of the 19th Century. Deported Cuban ñañigos in the Spanish press",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Hispanic-African Historical Relations",
       "Spanish Literature and Culture Studies"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Coloquios de Historia Canario Americana, 2012."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

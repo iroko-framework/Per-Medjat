@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "RBV2DQJC",
-    "version": 6542,
+    "version": 7195,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/RBV2DQJC",
     "dateAdded": "2026-05-19T13:27:26Z",
-    "dateModified": "2026-12-28T15:53:44Z"
+    "dateModified": "2026-12-28T21:14:33Z"
   },
   "display": {
     "title": "The Abakua Secret Society in Cuba: Language and Culture",
@@ -26,17 +26,17 @@
     "publisher": "Hispania",
     "publicationTitle": "Hispania",
     "bookTitle": "",
-    "journalAbbreviation": "Hispania",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "71",
-    "issue": "1",
-    "pages": "148-148",
+    "volume": "",
+    "issue": "",
+    "pages": "",
     "abstract": "",
-    "doi": "10.2307/343234",
-    "url": "https://doi.org/10.2307/343234",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -77,19 +77,9 @@
       "value": "Hispania, 1988."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "148-148 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.2307/343234"
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -100,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/RB/RBV2DQJC.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.2307/343234"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

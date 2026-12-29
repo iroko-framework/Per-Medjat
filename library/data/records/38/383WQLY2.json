@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "383WQLY2",
-    "version": 6601,
+    "version": 7605,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/383WQLY2",
     "dateAdded": "2026-05-19T13:28:23Z",
-    "dateModified": "2026-12-28T15:53:52Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The Light Inside: Abakuá Society Arts and Cuban Cultural History. By David H. Brown. (Washington and London, Smithsonian Books, 2003, xviii+286 p., black/white photographs, colour plates, index, ISBN 1-58834-123-2)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.7202/013763ar"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -13,7 +13,5 @@
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:LK9EP643" ;
   schema:author "Lino Arturo Neira Betancourt" ;
-  schema:creator "Argeliers León" ;
   schema:datePublished "1991" ;
-  schema:publisher "Medical Entomology and Zoology" ;
-  dcterms:subject "Cultural and Social Studies in Latin America", "Indigenous Studies in Latin America", "Latin American Literature Studies" .
+  dcterms:subject "Access: Community" .

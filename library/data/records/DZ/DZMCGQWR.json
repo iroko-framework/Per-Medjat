@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "DZMCGQWR",
-    "version": 6781,
+    "version": 7294,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/DZMCGQWR",
     "dateAdded": "2026-05-19T14:18:07Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:14:48Z"
   },
   "display": {
     "title": "Atlantic Crossings: Race, Gender, and the Construction of Families in Eighteenth-Century La Rochelle.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical Gender and Feminism Studies",
       "Historical Studies and Socio-cultural Analysis",
       "Migration, Health, Geopolitics, Historical Geography"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Deep Blue (University of Michigan), 2008."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GRLIDDJI",
-    "version": 72,
+    "version": 7267,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GRLIDDJI",
     "dateAdded": "2026-05-05T19:42:40Z",
-    "dateModified": "2026-05-05T19:42:40Z"
+    "dateModified": "2026-12-28T21:14:42Z"
   },
   "display": {
     "title": "African traditional religions in the Caribbean and Brazil: models of religious tourism and impacts of commodification",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Public",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Public"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -83,6 +85,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1080/1743873X.2013.765750"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "655",

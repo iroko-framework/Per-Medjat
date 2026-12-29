@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "NCI7848I",
-    "version": 6638,
+    "version": 7137,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/NCI7848I",
     "dateAdded": "2026-05-19T13:28:47Z",
-    "dateModified": "2026-12-28T15:53:55Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "Grammatical Structure, Historical Development, and Religious Usage of Afro-Cuban Bozal Speech",
@@ -26,7 +26,7 @@
     "publisher": "IUScholarWorks (Indiana University)",
     "publicationTitle": "IUScholarWorks (Indiana University)",
     "bookTitle": "",
-    "journalAbbreviation": "IUScholarWorks (Indiana University)",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -36,7 +36,7 @@
     "pages": "",
     "abstract": "",
     "doi": "",
-    "url": "http://hdl.handle.net/2022/2093",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -50,12 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Cuban History and Society",
-      "Linguistic Variation and Morphology",
-      "Multilingual Education and Policy"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -81,17 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Cuban History and Society"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Linguistic Variation and Morphology"
-    },
-    {
-      "field": "650",
-      "label": "Subject",
-      "value": "Multilingual Education and Policy"
+      "value": "Access: Community"
     },
     {
       "field": "655",

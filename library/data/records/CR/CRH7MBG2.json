@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "CRH7MBG2",
-    "version": 6935,
+    "version": 7594,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/CRH7MBG2",
     "dateAdded": "2026-05-19T14:20:13Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The emancipation process of slavery in southern Brazil (Alegrete, 1871-1911)",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Migration, Racism, and Human Rights"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas), 2022."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

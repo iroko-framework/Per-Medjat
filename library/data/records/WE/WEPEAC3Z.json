@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "WEPEAC3Z",
-    "version": 6823,
+    "version": 7503,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/WEPEAC3Z",
     "dateAdded": "2026-05-19T14:18:45Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Outpost of empire, endpost of blackness : African Americans, the Dominican Republic, and U.S. Foreign Policy, 1869-1965",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Race, History, and American Society"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15781/t2901zj8v"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

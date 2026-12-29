@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "775P388K",
-    "version": 6826,
+    "version": 7311,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/775P388K",
     "dateAdded": "2026-05-19T14:18:48Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:14:49Z"
   },
   "display": {
     "title": "Caminhos da emancipação: redes solidárias de libertação dos escravos na região central do Espírito Santo oitocentista",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "History of Colonial Brazil",
       "Literature, Culture, and Criticism"
@@ -90,6 +91,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

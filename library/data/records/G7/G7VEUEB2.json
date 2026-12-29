@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "G7VEUEB2",
-    "version": 6785,
+    "version": 7328,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/G7VEUEB2",
     "dateAdded": "2026-05-19T14:18:10Z",
-    "dateModified": "2026-12-28T15:54:11Z"
+    "dateModified": "2026-12-28T21:14:55Z"
   },
   "display": {
     "title": "Contested nationalism and the 1932 overthrow of the absolute monarchy in Siam",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Asian Geopolitics and Ethnography",
       "Cambodian History and Society",
       "Southeast Asian Sociopolitical Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25911/5d7785f1c8f41"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

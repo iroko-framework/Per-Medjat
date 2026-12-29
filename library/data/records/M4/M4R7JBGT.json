@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "M4R7JBGT",
-    "version": 107,
+    "version": 7504,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/M4R7JBGT",
     "dateAdded": "2026-05-14T15:45:23Z",
-    "dateModified": "2026-05-14T15:45:23Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Owning memory: how a Caribbean community lost its archives and found its history",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Archives -- Virgin Islands of the United States",
       "Memory -- Social aspects -- Virgin Islands of the",
       "United States Virgin Islands -- Historiography"
@@ -82,6 +83,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "979-8-4006-9475-2"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -18,4 +18,5 @@
   schema:sameAs <https://doi.org/10.14321/jsdp.7.1.0001> ;
   dcterms:identifier "doi:10.14321/jsdp.7.1.0001" ;
   dcterms:language "English" ;
-  schema:inLanguage "en" .
+  schema:inLanguage "en" ;
+  dcterms:subject "Access: Public" .

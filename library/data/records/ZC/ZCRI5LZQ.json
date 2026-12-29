@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZCRI5LZQ",
-    "version": 203,
+    "version": 7643,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZCRI5LZQ",
     "dateAdded": "2026-05-14T15:45:24Z",
-    "dateModified": "2026-05-18T14:30:42Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Urgent archives: Enacting liberatory memory work",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "South Asian American Digital Archive",
       "Western archival theories",
       "archival temporalities",
@@ -85,6 +86,11 @@
       "field": "264",
       "label": "Published",
       "value": "Oxford: Routledge, 2021."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

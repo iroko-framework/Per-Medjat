@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "EZ5XWX9A",
-    "version": 6981,
+    "version": 7492,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/EZ5XWX9A",
     "dateAdded": "2026-07-16T19:52:04Z",
-    "dateModified": "2026-12-28T15:54:34Z"
+    "dateModified": "2026-12-28T21:15:19Z"
   },
   "display": {
     "title": "O Brasil com axé: candomblé e umbanda no mercado religioso",
@@ -55,6 +55,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Religion and Society in Latin America"
     ]
   },
@@ -87,6 +88,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.1590/s0103-40142004000300015"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

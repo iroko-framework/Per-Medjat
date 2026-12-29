@@ -12,10 +12,7 @@
   schema:url <https://medjat.irokosociety.org/library/?item=8IMEF25Y> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:8IMEF25Y" ;
-  schema:description "Brown's work gives a very complete ethno-history of Santeria to date. He also gives the only treatment of the history of the office of the Babalawo in Cuba. He introduces the reader to Adechina, the first Babalawo in Cuba. Brown also tells how Adechina and his students were able to propagate the traditions of Ifa in Cuba. This text will provide the bulk of my details on Cuba and her Babalawo." ;
   schema:author "Brown, David H." ;
   schema:datePublished "2003" ;
   schema:publisher "University of Chicago Press" ;
-  dcterms:identifier "isbn:0-226-07610-5" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-lucumi>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-santeria> ;
-  dcterms:subject "Art and religion -- Cuba -- History", "Art and religion -- United States -- History", "Arte y religión Cuba Historia", "Arte y religión Estados Unidos Historia", "Kings and rulers -- Religious aspects -- Santeria", "Kings and rulers in art", "Reyes y soberanos Aspectos religiosos Santería Hi", "Santeria -- Historia", "Santeria -- History", "Lucumí", "Santeria" .
+  dcterms:subject "Access: Community" .

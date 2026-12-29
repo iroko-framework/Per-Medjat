@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "AU3XB8NL",
-    "version": 6770,
+    "version": 7499,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/AU3XB8NL",
     "dateAdded": "2026-05-19T14:17:54Z",
-    "dateModified": "2026-12-28T15:54:10Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Opportunities of Empire: Three Barbary captives and American nation-building, 1770-1840",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Asian American and Pacific Histories",
       "Colonialism, slavery, and trade"
     ]
@@ -81,6 +82,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.25911/5d5146e4ad106"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

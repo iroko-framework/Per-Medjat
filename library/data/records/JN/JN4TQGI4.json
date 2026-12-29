@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JN4TQGI4",
-    "version": 1488,
+    "version": 7169,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JN4TQGI4",
     "dateAdded": "2026-05-05T01:45:48Z",
-    "dateModified": "2026-05-05T01:45:48Z"
+    "dateModified": "2026-12-28T21:14:27Z"
   },
   "display": {
     "title": "Palo and Paleros: An Interview with Oba Frank Martin",
@@ -31,10 +31,10 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "31",
-    "issue": "1",
-    "pages": "159-168",
-    "abstract": "Luis interviews Oba Frank Martin, a well-known musician and renowned spiritual leader of the Palo Mayombe religion, about the importance of the firmas. Among others, Martin tells how he become involved with Palo Mayombe.",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -44,17 +44,17 @@
   },
   "publicTags": {
     "recordType": "Journal Article",
-    "traditions": [
-      "Palo"
-    ],
+    "traditions": [],
     "themes": [],
     "domains": [],
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -77,14 +77,9 @@
       "value": "Afro - Hispanic Review, 2012."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "159-168 p."
-    },
-    {
       "field": "650",
       "label": "Subject",
-      "value": "Palo"
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -96,13 +91,7 @@
     "ttl": "/library/data/rdf/JN/JN4TQGI4.ttl",
     "aggregateTtl": "/library/data/library.ttl",
     "sameAs": [],
-    "about": [
-      {
-        "label": "Palo",
-        "type": "Tradition",
-        "uri": "https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-Palo"
-      }
-    ],
+    "about": [],
     "authorityMappings": []
   }
 }

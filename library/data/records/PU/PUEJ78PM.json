@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PUEJ78PM",
-    "version": 6722,
+    "version": 7273,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PUEJ78PM",
     "dateAdded": "2026-05-19T14:17:13Z",
-    "dateModified": "2026-12-28T15:54:04Z"
+    "dateModified": "2026-12-28T21:14:43Z"
   },
   "display": {
     "title": "Against the peace and dignity of the Commonwealth: physical confrontations between slaves and whites in antebellum Virginia, 1801-1860",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American History and Culture",
       "Colonialism, slavery, and trade",
       "Race, History, and American Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.58088/k1ap-f774"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "2LBKGAWM",
-    "version": 123,
+    "version": 7612,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/2LBKGAWM",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-05-14T15:45:28Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The pirates Laffite: the treacherous world of the corsairs of the Gulf",
@@ -55,6 +55,7 @@
     "subjects": [
       "-1826?",
       "1815",
+      "Access: Public",
       "America",
       "Battle of",
       "Gulf of",
@@ -105,6 +106,11 @@
       "field": "650",
       "label": "Subject",
       "value": "1815"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

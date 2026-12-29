@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "HKINW7WX",
-    "version": 6738,
+    "version": 7313,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/HKINW7WX",
     "dateAdded": "2026-05-19T14:17:20Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:14:50Z"
   },
   "display": {
     "title": "Capoeiras e valentões na história de São Paulo (1830-1930)",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Doping in Sports",
       "Martial Arts: Techniques, Psychology, and Education",
       "Physical Education and Sports Studies"
@@ -95,6 +96,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

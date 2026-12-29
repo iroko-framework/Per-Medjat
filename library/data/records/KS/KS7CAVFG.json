@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KS7CAVFG",
-    "version": 6811,
+    "version": 7285,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KS7CAVFG",
     "dateAdded": "2026-05-19T14:18:35Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:14:47Z"
   },
   "display": {
     "title": "Apocalypse South: Judgment, Cataclysm, and Resistance in the Regional Imaginary",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Ecocriticism and Environmental Literature",
       "Gothic Literature and Media Analysis",
       "Religious Studies and Spiritual Practices"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_dissertations.2071"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

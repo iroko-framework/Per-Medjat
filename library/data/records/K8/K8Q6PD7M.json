@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "K8Q6PD7M",
-    "version": 190,
+    "version": 7396,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/K8Q6PD7M",
     "dateAdded": "2026-05-05T00:47:30Z",
-    "dateModified": "2026-05-18T14:30:15Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "Havana and the Atlantic in the sixteenth century",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Havana (Cuba) -- Economic conditions -- 16th centu",
       "Havana (Cuba) -- History -- 16th century"
     ]
@@ -81,6 +82,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "978-0-8078-3192-2"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

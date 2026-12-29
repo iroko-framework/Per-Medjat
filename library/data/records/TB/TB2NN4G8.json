@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TB2NN4G8",
-    "version": 121,
+    "version": 7338,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TB2NN4G8",
     "dateAdded": "2026-05-14T15:45:27Z",
-    "dateModified": "2026-05-14T15:45:27Z"
+    "dateModified": "2026-12-28T21:14:56Z"
   },
   "display": {
     "title": "Critical archival studies: An introduction",
@@ -60,7 +60,9 @@
     "language": [],
     "access": "Public",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Public"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -91,6 +93,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.24242/jclis.v1i2.50"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "700",

@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "AF6J8NLW",
-    "version": 6912,
+    "version": 7645,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/AF6J8NLW",
     "dateAdded": "2026-05-19T14:19:58Z",
-    "dateModified": "2026-12-28T15:54:26Z"
+    "dateModified": "2026-12-28T21:15:39Z"
   },
   "display": {
     "title": "Victor Schoelcher, abolitionniste et républicain : approche juridique de l'oeuvre d'un fondateur de la République",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Historical Studies and Socio-cultural Analysis",
       "Migration, Identity, and Health",
       "Multiculturalism, Politics, Migration, Gender"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "1998."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

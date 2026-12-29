@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "JYZIQD7Y",
-    "version": 6931,
+    "version": 7419,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/JYZIQD7Y",
     "dateAdded": "2026-05-19T14:20:07Z",
-    "dateModified": "2026-12-28T15:54:28Z"
+    "dateModified": "2026-12-28T21:15:06Z"
   },
   "display": {
     "title": "Influência da OIT no direito do trabalho em Moçambique",
@@ -58,6 +58,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Brazilian Legal Issues",
       "History of Colonial Brazil",
       "Migration, Racism, and Human Rights"
@@ -90,6 +91,11 @@
       "field": "041",
       "label": "Language",
       "value": "Portuguese [pt]"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

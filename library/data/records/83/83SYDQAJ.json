@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "83SYDQAJ",
-    "version": 6831,
+    "version": 7624,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/83SYDQAJ",
     "dateAdded": "2026-05-19T14:18:52Z",
-    "dateModified": "2026-12-28T15:54:16Z"
+    "dateModified": "2026-12-28T21:15:34Z"
   },
   "display": {
     "title": "The Slave Trade and the Foundations of U.S. International Legal Thought, 1808–1870",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "International Labor and Employment Law"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "Digital Access to Scholarship at Harvard (DASH) (Harvard University), 2016."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

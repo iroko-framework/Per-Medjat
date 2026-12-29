@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "PKM7MRSC",
-    "version": 6526,
+    "version": 7148,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/PKM7MRSC",
     "dateAdded": "2026-05-19T13:27:17Z",
-    "dateModified": "2026-12-28T15:53:41Z"
+    "dateModified": "2026-12-28T21:14:26Z"
   },
   "display": {
     "title": "La sociedad secreta Abakuá : narrada por viejos adeptos",
@@ -50,10 +50,10 @@
     "connects": [],
     "region": [],
     "language": [],
-    "access": "Public",
+    "access": "Community",
     "custody": "metadata-only",
     "subjects": [
-      "Indigenous Cultures and History"
+      "Access: Community"
     ]
   },
   "ifwk": {
@@ -79,7 +79,7 @@
     {
       "field": "650",
       "label": "Subject",
-      "value": "Indigenous Cultures and History"
+      "value": "Access: Community"
     },
     {
       "field": "655",

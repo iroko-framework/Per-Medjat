@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "ZB9XIF7C",
-    "version": 6807,
+    "version": 7354,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/ZB9XIF7C",
     "dateAdded": "2026-05-19T14:18:31Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:14:57Z"
   },
   "display": {
     "title": "Differentiating Slaves from Wives in Ancient Athens by Social Death",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Classical Antiquity Studies"
     ]
   },
@@ -75,6 +76,11 @@
       "field": "264",
       "label": "Published",
       "value": "The Knowledge Bank (The Ohio State University), 2013."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

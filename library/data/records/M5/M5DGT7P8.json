@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "M5DGT7P8",
-    "version": 6744,
+    "version": 7404,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/M5DGT7P8",
     "dateAdded": "2026-05-19T14:17:27Z",
-    "dateModified": "2026-12-28T15:54:08Z"
+    "dateModified": "2026-12-28T21:15:05Z"
   },
   "display": {
     "title": "Human Right Violations in 12 Years a Slave",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African studies and sociopolitical issues",
       "Global Maritime and Colonial Histories"
     ]
@@ -76,6 +77,11 @@
       "field": "264",
       "label": "Published",
       "value": "2015."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

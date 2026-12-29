@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "XDXVDIEF",
-    "version": 6828,
+    "version": 7617,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/XDXVDIEF",
     "dateAdded": "2026-05-19T14:18:49Z",
-    "dateModified": "2026-12-28T15:54:15Z"
+    "dateModified": "2026-12-28T21:15:34Z"
   },
   "display": {
     "title": "The process of social formation on the island of Rodrigues (Indian Ocean).",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "African history and culture studies",
       "Caribbean history, culture, and politics",
       "Economic Zones and Regional Development"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science), 1998."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

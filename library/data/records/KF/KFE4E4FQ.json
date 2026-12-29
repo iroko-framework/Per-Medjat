@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "KFE4E4FQ",
-    "version": 6697,
+    "version": 7604,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/KFE4E4FQ",
     "dateAdded": "2026-05-19T14:17:01Z",
-    "dateModified": "2026-12-28T15:54:03Z"
+    "dateModified": "2026-12-28T21:15:33Z"
   },
   "display": {
     "title": "The Law as Influence on Slaves' Lives.",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "American Constitutional Law and Politics",
       "Colonialism, slavery, and trade",
       "Race, History, and American Society"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Utrecht University Repository (Utrecht University), 2013."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

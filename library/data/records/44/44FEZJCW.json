@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "44FEZJCW",
-    "version": 1481,
+    "version": 7395,
     "itemType": "book",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/44FEZJCW",
     "dateAdded": "2026-05-04T14:55:12Z",
-    "dateModified": "2026-05-04T19:12:03Z"
+    "dateModified": "2026-12-28T21:15:04Z"
   },
   "display": {
     "title": "Guinea's other suns : the African dynamic in Trinidad culture",
@@ -55,6 +55,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Trinidad and Tobago -- Civilization -- African influences"
     ]
   },
@@ -87,6 +88,11 @@
       "field": "020",
       "label": "ISBN",
       "value": "976-640-505-0"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

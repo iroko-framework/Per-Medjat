@@ -14,7 +14,4 @@
   dcterms:identifier "zotero:6479329:KJFP9ZFE" ;
   schema:creator "ortiz, renato", "saunders, john v.d." ;
   schema:datePublished "1979" ;
-  dcterms:language "French" ;
-  schema:inLanguage "fr" ;
-  schema:about <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-quimbanda>, <https://ontology.irokosociety.org/vocab/iroko-core.html#tradition-umbanda> ;
-  dcterms:subject "african influences", "african influences -- brazil", "brazil", "deities", "deities -- brazil", "folk religion", "folk religion -- brazil", "rites and ceremonies", "rites and ceremonies -- brazil", "umbanda -- brazil", "Quimbanda", "Umbanda" .
+  dcterms:subject "Access: Community" .

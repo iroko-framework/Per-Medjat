@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "59CA2AEZ",
-    "version": 6731,
+    "version": 7435,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/59CA2AEZ",
     "dateAdded": "2026-05-19T14:17:17Z",
-    "dateModified": "2026-12-28T15:54:05Z"
+    "dateModified": "2026-12-28T21:15:11Z"
   },
   "display": {
     "title": "La madame et la mademoiselle: Creole women in Louisiana, 1718-1865",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Colonialism, slavery, and trade",
       "Cuban History and Society",
       "Race, History, and American Society"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.31390/gradschool_theses.908"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

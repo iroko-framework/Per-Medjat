@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "FSQ46GV4",
-    "version": 6925,
+    "version": 7508,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/FSQ46GV4",
     "dateAdded": "2026-05-19T14:20:04Z",
-    "dateModified": "2026-12-28T15:54:27Z"
+    "dateModified": "2026-12-28T21:15:20Z"
   },
   "display": {
     "title": "Picturing voices, writing thickness : a multimodal approach to translating the Afro-Cuban tales of Lydia Cabrera",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society",
       "Media, Gender, and Advertising",
       "Translation Studies and Practices"
@@ -77,6 +78,11 @@
       "field": "264",
       "label": "Published",
       "value": "Middlesex University Research Repository (Middlesex University Of London), 2008."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

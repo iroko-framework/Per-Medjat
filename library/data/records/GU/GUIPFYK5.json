@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "GUIPFYK5",
-    "version": 6899,
+    "version": 7603,
     "itemType": "thesis",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/GUIPFYK5",
     "dateAdded": "2026-05-19T14:19:49Z",
-    "dateModified": "2026-12-28T15:54:25Z"
+    "dateModified": "2026-12-28T21:15:32Z"
   },
   "display": {
     "title": "The Lack of a Fully Intersectional Approach to Gender-Based Violence in South Africa",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Intimate Partner and Family Violence",
       "Legal Issues in South Africa",
       "Sexual Assault and Victimization Studies"
@@ -82,6 +83,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.15760/honors.531"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

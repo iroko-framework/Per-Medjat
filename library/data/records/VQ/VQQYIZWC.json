@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "VQQYIZWC",
-    "version": 6553,
+    "version": 7364,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/VQQYIZWC",
     "dateAdded": "2026-05-19T13:27:33Z",
-    "dateModified": "2026-12-28T15:53:45Z"
+    "dateModified": "2026-12-28T21:14:58Z"
   },
   "display": {
     "title": "El legado africano en Cuba",
@@ -53,6 +53,7 @@
     "access": "Public",
     "custody": "metadata-only",
     "subjects": [
+      "Access: Public",
       "Cuban History and Society"
     ]
   },
@@ -85,6 +86,11 @@
       "field": "024",
       "label": "DOI",
       "value": "10.5565/rev/papers.1886"
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Public"
     },
     {
       "field": "650",

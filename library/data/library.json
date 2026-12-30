@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:36:32Z",
+  "generatedAt": "2026-12-30T16:15:40Z",
   "count": 636,
   "listingCount": 631,
   "index": "/library/data/library.index.json",
@@ -2662,6 +2662,11 @@
       "ttl": "/library/data/rdf/RW/RWYLY97P.ttl"
     },
     {
+      "key": "FRDFX2CH",
+      "json": "/library/data/records/FR/FRDFX2CH.json",
+      "ttl": "/library/data/rdf/FR/FRDFX2CH.ttl"
+    },
+    {
       "key": "QB42B99I",
       "json": "/library/data/records/QB/QB42B99I.json",
       "ttl": "/library/data/rdf/QB/QB42B99I.ttl"
@@ -2672,19 +2677,14 @@
       "ttl": "/library/data/rdf/LW/LWC34KKB.ttl"
     },
     {
-      "key": "I5WIG4XD",
-      "json": "/library/data/records/I5/I5WIG4XD.json",
-      "ttl": "/library/data/rdf/I5/I5WIG4XD.ttl"
-    },
-    {
-      "key": "FRDFX2CH",
-      "json": "/library/data/records/FR/FRDFX2CH.json",
-      "ttl": "/library/data/rdf/FR/FRDFX2CH.ttl"
-    },
-    {
       "key": "78D7X7H8",
       "json": "/library/data/records/78/78D7X7H8.json",
       "ttl": "/library/data/rdf/78/78D7X7H8.ttl"
+    },
+    {
+      "key": "I5WIG4XD",
+      "json": "/library/data/records/I5/I5WIG4XD.json",
+      "ttl": "/library/data/rdf/I5/I5WIG4XD.ttl"
     },
     {
       "key": "RF7P7NUG",

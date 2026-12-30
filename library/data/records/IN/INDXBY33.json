@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "INDXBY33",
-    "version": 6505,
+    "version": 7839,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/INDXBY33",
     "dateAdded": "2026-05-18T18:57:36Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-30T03:48:29Z"
   },
   "display": {
     "title": "Clientelism and social structure: an analysis of patron- age in Yoruba social thought",
@@ -26,17 +26,17 @@
     "publisher": "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)",
     "publicationTitle": "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)",
     "bookTitle": "",
-    "journalAbbreviation": "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "43",
-    "issue": "2",
-    "pages": "203-224",
-    "abstract": "\"Soziale Beziehungen bei den Yoruba wurden von jeher durch Sprichwörter, Redewendungen und Lieder (re-)strukturiert. In ihnen spiegelt sich das Denken der Gruppe wider. Dies zeigt sich insbesondere beim Blick auf die Beziehungen zwischen Patron und Klient und den Erwartungen, wie diese Beziehungen aussehen sollten. Durch die Analyse von Sprichwörtern, Redewendungen und Liedern der Yoruba wird gezeigt, wie indigenes gesellschaftliches Denken Werte, Normen und Erwartungen in klientelistischen Beziehungen festlegt.\" (Autorenreferat)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
     "doi": "",
-    "url": "http://www.ssoar.info/ssoar/handle/document/35298",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -75,9 +77,9 @@
       "value": "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences), 2008."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "203-224 p."
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Community"
     },
     {
       "field": "655",

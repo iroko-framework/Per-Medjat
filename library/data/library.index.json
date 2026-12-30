@@ -485,8 +485,8 @@
     "language": [],
     "region": [],
     "doi": "",
-    "url": "https://digitalcommons.fiu.edu/cri_events/417",
-    "searchText": "don't mess with the saints: popular music and afro-cuban religion alan west-durán 2018 florida international university digital commons (florida international university) journalarticle journal article",
+    "url": "",
+    "searchText": "don't mess with the saints: popular music and afro-cuban religion alan west-durán 2018 florida international university digital commons (florida international university) journalarticle journal article access: community access: community",
     "recordPath": "/library/data/records/YF/YFVJVVNN.json"
   },
   {
@@ -1493,10 +1493,9 @@
     "language": [],
     "region": [],
     "doi": "",
-    "url": "http://www.ssoar.info/ssoar/handle/document/35298",
-    "searchText": "clientelism and social structure: an analysis of patron- age in yoruba social thought ayokunle olumuyiwa omobowale 2008 social science open access repository (gesis – leibniz institute for the social sciences) journalarticle journal article",
-    "recordPath": "/library/data/records/IN/INDXBY33.json",
-    "volume": "43"
+    "url": "",
+    "searchText": "clientelism and social structure: an analysis of patron- age in yoruba social thought ayokunle olumuyiwa omobowale 2008 social science open access repository (gesis – leibniz institute for the social sciences) journalarticle journal article access: community access: community",
+    "recordPath": "/library/data/records/IN/INDXBY33.json"
   },
   {
     "key": "PNWXGMZG",
@@ -3809,11 +3808,10 @@
     "custody": "metadata-only",
     "language": [],
     "region": [],
-    "doi": "10.4000/etnografica.292",
-    "url": "https://doi.org/10.4000/etnografica.292",
-    "searchText": "afro-brazilian religions in portugal: bruxos, priests and pais de santo clara saraiva 2010 etnografica journalarticle journal article",
-    "recordPath": "/library/data/records/L7/L77XUF83.json",
-    "volume": "vol. 14 (2)"
+    "doi": "",
+    "url": "",
+    "searchText": "afro-brazilian religions in portugal: bruxos, priests and pais de santo clara saraiva 2010 etnografica journalarticle journal article access: community access: community",
+    "recordPath": "/library/data/records/L7/L77XUF83.json"
   },
   {
     "key": "2Q7HYIWJ",
@@ -5508,7 +5506,7 @@
     "region": [],
     "doi": "",
     "url": "",
-    "searchText": "ekpu-oro: studies in oron cosmology and cultural history etim e. okon 2006 journalarticle journal article",
+    "searchText": "ekpu-oro: studies in oron cosmology and cultural history etim e. okon 2006 journalarticle journal article access: community access: community",
     "recordPath": "/library/data/records/I5/I5U4EDX6.json"
   },
   {
@@ -6294,13 +6292,13 @@
     "connects": [],
     "frameworkClasses": [],
     "frameworkModules": [],
-    "access": "Public",
-    "accessTier": "L0-public",
+    "access": "Community",
+    "accessTier": "L1-community",
     "custody": "metadata-only",
     "language": [],
     "region": [],
     "doi": "",
-    "url": "https://www.slaveryarchive.com/10-best-books-2025/",
+    "url": "",
     "searchText": "the yoruba are on a rock: recaptured africans and the orisas of grenada george, shantel a. 2025 cambridge university press book book access: community access: community",
     "recordPath": "/library/data/records/Q9/Q9A6BPK4.json"
   },
@@ -6324,13 +6322,13 @@
     "connects": [],
     "frameworkClasses": [],
     "frameworkModules": [],
-    "access": "Public",
-    "accessTier": "L0-public",
+    "access": "Community",
+    "accessTier": "L1-community",
     "custody": "metadata-only",
     "language": [],
     "region": [],
     "doi": "",
-    "url": "https://www.slaveryarchive.com/10-best-books-2025/",
+    "url": "",
     "searchText": "archival irruptions: constructing religion and criminalizing obeah in eighteenth-century jamaica gerbner, katharine 2025 duke university press book book access: community access: community",
     "recordPath": "/library/data/records/IV/IVJFW4B7.json"
   },
@@ -13283,7 +13281,7 @@
     "year": "2005",
     "date": "2005",
     "publisher": "Princeton University Press",
-    "publicationLine": "Princeton: Princeton University Press, 2005.",
+    "publicationLine": "Princeton University Press, 2005.",
     "itemType": "book",
     "recordTypeLabel": "Book",
     "traditions": [],
@@ -13300,7 +13298,7 @@
     "region": [],
     "doi": "",
     "url": "",
-    "searchText": "black atlantic religion: tradition, transnationalism, and matriarchy in the afro-brazilian candomblé matory, j. lorand 2005 princeton university press book book",
+    "searchText": "black atlantic religion: tradition, transnationalism, and matriarchy in the afro-brazilian candomblé matory, j. lorand 2005 princeton university press book book access: community access: community",
     "recordPath": "/library/data/records/6H/6HQ2MI7F.json"
   },
   {
@@ -15736,9 +15734,8 @@
     "region": [],
     "doi": "",
     "url": "",
-    "searchText": "a view from itia ororó kande palmié, stephan 2006 social anthropology journalarticle journal article",
-    "recordPath": "/library/data/records/TD/TD4GTWJE.json",
-    "volume": "14"
+    "searchText": "a view from itia ororó kande palmié, stephan 2006 social anthropology journalarticle journal article access: community access: community",
+    "recordPath": "/library/data/records/TD/TD4GTWJE.json"
   },
   {
     "key": "K8SXMRBB",
@@ -16450,6 +16447,36 @@
     "recordPath": "/library/data/records/RW/RWYLY97P.json"
   },
   {
+    "key": "FRDFX2CH",
+    "title": "Abakuá",
+    "subtitle": "",
+    "creators": [
+      "Rafael López Valdés"
+    ],
+    "year": "2004",
+    "date": "2004",
+    "publisher": "",
+    "publicationLine": "2004.",
+    "itemType": "bookSection",
+    "recordTypeLabel": "Book Chapter",
+    "traditions": [],
+    "traditionLinks": {},
+    "themes": [],
+    "domains": [],
+    "connects": [],
+    "frameworkClasses": [],
+    "frameworkModules": [],
+    "access": "Community",
+    "accessTier": "L1-community",
+    "custody": "metadata-only",
+    "language": [],
+    "region": [],
+    "doi": "",
+    "url": "",
+    "searchText": "abakuá rafael lópez valdés 2004 booksection book chapter access: community access: community",
+    "recordPath": "/library/data/records/FR/FRDFX2CH.json"
+  },
+  {
     "key": "QB42B99I",
     "title": "Abakuá",
     "subtitle": "",
@@ -16510,66 +16537,6 @@
     "recordPath": "/library/data/records/LW/LWC34KKB.json"
   },
   {
-    "key": "I5WIG4XD",
-    "title": "Abakuá",
-    "subtitle": "",
-    "creators": [
-      "Rafael López Valdés"
-    ],
-    "year": "2003",
-    "date": "2003",
-    "publisher": "",
-    "publicationLine": "2003.",
-    "itemType": "bookSection",
-    "recordTypeLabel": "Book Chapter",
-    "traditions": [],
-    "traditionLinks": {},
-    "themes": [],
-    "domains": [],
-    "connects": [],
-    "frameworkClasses": [],
-    "frameworkModules": [],
-    "access": "Community",
-    "accessTier": "L1-community",
-    "custody": "metadata-only",
-    "language": [],
-    "region": [],
-    "doi": "",
-    "url": "",
-    "searchText": "abakuá rafael lópez valdés 2003 booksection book chapter access: community access: community",
-    "recordPath": "/library/data/records/I5/I5WIG4XD.json"
-  },
-  {
-    "key": "FRDFX2CH",
-    "title": "Abakuá",
-    "subtitle": "",
-    "creators": [
-      "Rafael López Valdés"
-    ],
-    "year": "2004",
-    "date": "2004",
-    "publisher": "",
-    "publicationLine": "2004.",
-    "itemType": "bookSection",
-    "recordTypeLabel": "Book Chapter",
-    "traditions": [],
-    "traditionLinks": {},
-    "themes": [],
-    "domains": [],
-    "connects": [],
-    "frameworkClasses": [],
-    "frameworkModules": [],
-    "access": "Community",
-    "accessTier": "L1-community",
-    "custody": "metadata-only",
-    "language": [],
-    "region": [],
-    "doi": "",
-    "url": "",
-    "searchText": "abakuá rafael lópez valdés 2004 booksection book chapter access: community access: community",
-    "recordPath": "/library/data/records/FR/FRDFX2CH.json"
-  },
-  {
     "key": "78D7X7H8",
     "title": "Abakuá",
     "subtitle": "",
@@ -16598,6 +16565,36 @@
     "url": "",
     "searchText": "abakuá rafael lópez valdés 2020 booksection book chapter access: community access: community",
     "recordPath": "/library/data/records/78/78D7X7H8.json"
+  },
+  {
+    "key": "I5WIG4XD",
+    "title": "Abakuá",
+    "subtitle": "",
+    "creators": [
+      "Rafael López Valdés"
+    ],
+    "year": "2003",
+    "date": "2003",
+    "publisher": "",
+    "publicationLine": "2003.",
+    "itemType": "bookSection",
+    "recordTypeLabel": "Book Chapter",
+    "traditions": [],
+    "traditionLinks": {},
+    "themes": [],
+    "domains": [],
+    "connects": [],
+    "frameworkClasses": [],
+    "frameworkModules": [],
+    "access": "Community",
+    "accessTier": "L1-community",
+    "custody": "metadata-only",
+    "language": [],
+    "region": [],
+    "doi": "",
+    "url": "",
+    "searchText": "abakuá rafael lópez valdés 2003 booksection book chapter access: community access: community",
+    "recordPath": "/library/data/records/I5/I5WIG4XD.json"
   },
   {
     "key": "RF7P7NUG",

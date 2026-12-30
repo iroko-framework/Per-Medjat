@@ -12,7 +12,7 @@
   schema:url <https://medjat.irokosociety.org/library/?item=YFVJVVNN> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:YFVJVVNN" ;
-  schema:description "Dr. Alan West-Durán examined the influence of Ocha, Palo, and Abakuá in the island's music and their intimate relationship with Cuban daily life." ;
   schema:author "Alan West-Durán" ;
   schema:datePublished "2018" ;
-  schema:publisher "Florida International University Digital Commons (Florida International University)" .
+  schema:publisher "Florida International University Digital Commons (Florida International University)" ;
+  dcterms:subject "Access: Community" .

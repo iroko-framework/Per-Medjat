@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:36:32Z",
+  "generatedAt": "2026-12-30T16:15:40Z",
   "count": 636,
   "records": [
     {
@@ -701,6 +701,11 @@
           "field": "264",
           "label": "Published",
           "value": "Florida International University Digital Commons (Florida International University), 2018."
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
         },
         {
           "field": "655",
@@ -2223,9 +2228,9 @@
           "value": "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences), 2008."
         },
         {
-          "field": "300",
-          "label": "Extent",
-          "value": "203-224 p."
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
         },
         {
           "field": "655",
@@ -5615,14 +5620,9 @@
           "value": "Etnografica, 2010."
         },
         {
-          "field": "300",
-          "label": "Extent",
-          "value": "265-288 p."
-        },
-        {
-          "field": "024",
-          "label": "DOI",
-          "value": "10.4000/etnografica.292"
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
         },
         {
           "field": "655",
@@ -8058,6 +8058,11 @@
           "field": "264",
           "label": "Published",
           "value": "2006."
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
         },
         {
           "field": "655",
@@ -19134,12 +19139,12 @@
         {
           "field": "264",
           "label": "Published",
-          "value": "Princeton: Princeton University Press, 2005."
+          "value": "Princeton University Press, 2005."
         },
         {
-          "field": "020",
-          "label": "ISBN",
-          "value": "978-0-691-05927-3"
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
         },
         {
           "field": "655",
@@ -22821,9 +22826,9 @@
           "value": "Social Anthropology, 2006."
         },
         {
-          "field": "300",
-          "label": "Extent",
-          "value": "99–118 p."
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
         },
         {
           "field": "655",
@@ -23843,6 +23848,36 @@
       ]
     },
     {
+      "key": "FRDFX2CH",
+      "marc": [
+        {
+          "field": "100",
+          "label": "Author",
+          "value": "Rafael López Valdés"
+        },
+        {
+          "field": "245",
+          "label": "Title",
+          "value": "Abakuá"
+        },
+        {
+          "field": "264",
+          "label": "Published",
+          "value": "2004."
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
+        },
+        {
+          "field": "655",
+          "label": "Genre/Form",
+          "value": "Book Chapter"
+        }
+      ]
+    },
+    {
       "key": "QB42B99I",
       "marc": [
         {
@@ -23903,66 +23938,6 @@
       ]
     },
     {
-      "key": "I5WIG4XD",
-      "marc": [
-        {
-          "field": "100",
-          "label": "Author",
-          "value": "Rafael López Valdés"
-        },
-        {
-          "field": "245",
-          "label": "Title",
-          "value": "Abakuá"
-        },
-        {
-          "field": "264",
-          "label": "Published",
-          "value": "2003."
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Access: Community"
-        },
-        {
-          "field": "655",
-          "label": "Genre/Form",
-          "value": "Book Chapter"
-        }
-      ]
-    },
-    {
-      "key": "FRDFX2CH",
-      "marc": [
-        {
-          "field": "100",
-          "label": "Author",
-          "value": "Rafael López Valdés"
-        },
-        {
-          "field": "245",
-          "label": "Title",
-          "value": "Abakuá"
-        },
-        {
-          "field": "264",
-          "label": "Published",
-          "value": "2004."
-        },
-        {
-          "field": "650",
-          "label": "Subject",
-          "value": "Access: Community"
-        },
-        {
-          "field": "655",
-          "label": "Genre/Form",
-          "value": "Book Chapter"
-        }
-      ]
-    },
-    {
       "key": "78D7X7H8",
       "marc": [
         {
@@ -23979,6 +23954,36 @@
           "field": "264",
           "label": "Published",
           "value": "2020."
+        },
+        {
+          "field": "650",
+          "label": "Subject",
+          "value": "Access: Community"
+        },
+        {
+          "field": "655",
+          "label": "Genre/Form",
+          "value": "Book Chapter"
+        }
+      ]
+    },
+    {
+      "key": "I5WIG4XD",
+      "marc": [
+        {
+          "field": "100",
+          "label": "Author",
+          "value": "Rafael López Valdés"
+        },
+        {
+          "field": "245",
+          "label": "Title",
+          "value": "Abakuá"
+        },
+        {
+          "field": "264",
+          "label": "Published",
+          "value": "2003."
         },
         {
           "field": "650",

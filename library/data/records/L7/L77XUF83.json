@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "L77XUF83",
-    "version": 6511,
+    "version": 7836,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/L77XUF83",
     "dateAdded": "2026-05-18T23:51:39Z",
-    "dateModified": "2026-12-28T15:53:40Z"
+    "dateModified": "2026-12-30T03:48:16Z"
   },
   "display": {
     "title": "Afro-Brazilian religions in Portugal: bruxos, priests and pais de santo",
@@ -26,17 +26,17 @@
     "publisher": "Etnografica",
     "publicationTitle": "Etnografica",
     "bookTitle": "",
-    "journalAbbreviation": "Etnografica",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "vol. 14 (2)",
+    "volume": "",
     "issue": "",
-    "pages": "265-288",
-    "abstract": "The Afro-Brazilian religions that established themselves in Portugal during the last twenty years are becoming more and more popular. The temples are full with Portuguese followers that, after going through the initiation processes, become important in the organization of the religious community and, with time, may themselves become priests. Most of them previously believers in the Catholic church, their turning towards the Afro-Brazilian cults most of the times does not keep them from sustaining their regular church-going practices. As such, many prefer Umbanda, closer to the Catholic matrix, while others turn to Candomblé and to African performances, which are rather new to them. Drawing on field work conducted in Lisbon, in temples and with followers of these cults, and on the pioneer work of Ismael Pordeus Jr., this paper explores some of the aspects of this new “Portuguese” syncretism, the way these cults incorporating possession appeal to the ­Portuguese, and the hermeneutical process of Brazilian influences in Portugal and returning to their roots again, linking the three corners of the Portuguese Black Atlantic.",
-    "doi": "10.4000/etnografica.292",
-    "url": "https://doi.org/10.4000/etnografica.292",
+    "pages": "",
+    "abstract": "",
+    "doi": "",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -75,14 +77,9 @@
       "value": "Etnografica, 2010."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "265-288 p."
-    },
-    {
-      "field": "024",
-      "label": "DOI",
-      "value": "10.4000/etnografica.292"
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Community"
     },
     {
       "field": "655",
@@ -93,9 +90,7 @@
   "linkedData": {
     "ttl": "/library/data/rdf/L7/L77XUF83.ttl",
     "aggregateTtl": "/library/data/library.ttl",
-    "sameAs": [
-      "https://doi.org/10.4000/etnografica.292"
-    ],
+    "sameAs": [],
     "about": [],
     "authorityMappings": []
   }

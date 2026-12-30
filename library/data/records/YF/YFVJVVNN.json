@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "YFVJVVNN",
-    "version": 6633,
+    "version": 7843,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/YFVJVVNN",
     "dateAdded": "2026-05-19T13:28:44Z",
-    "dateModified": "2026-12-28T15:53:54Z"
+    "dateModified": "2026-12-30T03:48:30Z"
   },
   "display": {
     "title": "Don't Mess with the Saints: Popular Music and Afro-Cuban Religion",
@@ -26,7 +26,7 @@
     "publisher": "Florida International University Digital Commons (Florida International University)",
     "publicationTitle": "Florida International University Digital Commons (Florida International University)",
     "bookTitle": "",
-    "journalAbbreviation": "Florida International University Digital Commons (Florida International University)",
+    "journalAbbreviation": "",
     "place": "",
     "edition": "",
     "series": "",
@@ -34,9 +34,9 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "Dr. Alan West-Durán examined the influence of Ocha, Palo, and Abakuá in the island's music and their intimate relationship with Cuban daily life.",
+    "abstract": "",
     "doi": "",
-    "url": "https://digitalcommons.fiu.edu/cri_events/417",
+    "url": "",
     "isbn": "",
     "issn": "",
     "university": "",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -73,6 +75,11 @@
       "field": "264",
       "label": "Published",
       "value": "Florida International University Digital Commons (Florida International University), 2018."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Community"
     },
     {
       "field": "655",

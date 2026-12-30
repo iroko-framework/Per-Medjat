@@ -202,10 +202,10 @@
   schema:url <https://medjat.irokosociety.org/library/?item=YFVJVVNN> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:YFVJVVNN" ;
-  schema:description "Dr. Alan West-Durán examined the influence of Ocha, Palo, and Abakuá in the island's music and their intimate relationship with Cuban daily life." ;
   schema:author "Alan West-Durán" ;
   schema:datePublished "2018" ;
-  schema:publisher "Florida International University Digital Commons (Florida International University)" .
+  schema:publisher "Florida International University Digital Commons (Florida International University)" ;
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/R4PJDIL3>
   a schema:ScholarlyArticle ;
@@ -610,10 +610,10 @@
   schema:url <https://medjat.irokosociety.org/library/?item=INDXBY33> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:INDXBY33" ;
-  schema:description "\"Soziale Beziehungen bei den Yoruba wurden von jeher durch Sprichwörter, Redewendungen und Lieder (re-)strukturiert. In ihnen spiegelt sich das Denken der Gruppe wider. Dies zeigt sich insbesondere beim Blick auf die Beziehungen zwischen Patron und Klient und den Erwartungen, wie diese Beziehungen aussehen sollten. Durch die Analyse von Sprichwörtern, Redewendungen und Liedern der Yoruba wird gezeigt, wie indigenes gesellschaftliches Denken Werte, Normen und Erwartungen in klientelistischen Beziehungen festlegt.\" (Autorenreferat)" ;
   schema:author "Ayokunle Olumuyiwa Omobowale" ;
   schema:datePublished "2008" ;
-  schema:publisher "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)" .
+  schema:publisher "Social Science Open Access Repository (GESIS – Leibniz Institute for the Social Sciences)" ;
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/PNWXGMZG>
   a schema:ScholarlyArticle ;
@@ -1517,12 +1517,10 @@
   schema:url <https://medjat.irokosociety.org/library/?item=L77XUF83> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:L77XUF83" ;
-  schema:description "The Afro-Brazilian religions that established themselves in Portugal during the last twenty years are becoming more and more popular. The temples are full with Portuguese followers that, after going through the initiation processes, become important in the organization of the religious community and, with time, may themselves become priests. Most of them previously believers in the Catholic church, their turning towards the Afro-Brazilian cults most of the times does not keep them from sustaining their regular church-going practices. As such, many prefer Umbanda, closer to the Catholic matrix, while others turn to Candomblé and to African performances, which are rather new to them. Drawing on field work conducted in Lisbon, in temples and with followers of these cults, and on the pioneer work of Ismael Pordeus Jr., this paper explores some of the aspects of this new “Portuguese” syncretism, the way these cults incorporating possession appeal to the ­Portuguese, and the hermeneutical process of Brazilian influences in Portugal and returning to their roots again, linking the three corners of the Portuguese Black Atlantic." ;
   schema:author "Clara Saraiva" ;
   schema:datePublished "2010" ;
   schema:publisher "Etnografica" ;
-  schema:sameAs <https://doi.org/10.4000/etnografica.292> ;
-  dcterms:identifier "doi:10.4000/etnografica.292" .
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/2Q7HYIWJ>
   a schema:Book ;
@@ -2172,9 +2170,9 @@
   schema:url <https://medjat.irokosociety.org/library/?item=I5U4EDX6> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:I5U4EDX6" ;
-  schema:description "This paper seeks to study the religious background of Ekpu-Oro, the ancestral figurines of Oron people of Nigeria from the framework of the people's cosmology and cultural history. The greatest problem that confronted Oron people in prehistory was that of record keeping and preservation of cultural values for posterity. The transmission of the people's history, cosmology and social values to the new generation was of paramount importance to the ancients. In traditional Oron society, historical memories were preserved and transmitted through Ekpu wooden figurines. Art as a product of human impulse and a reflection of society in whose framework it is created was inspired and affected by religion. Art in Oron was applied to the service of religion. There was a symbiosis between art and religious beliefs." ;
   schema:author "Etim E. Okon" ;
-  schema:datePublished "2006" .
+  schema:datePublished "2006" ;
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/USKCYGM2>
   a schema:ScholarlyArticle ;
@@ -2487,7 +2485,6 @@
   schema:url <https://medjat.irokosociety.org/library/?item=Q9A6BPK4> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:Q9A6BPK4" ;
-  schema:description "Study of recaptured Africans and Orisa traditions in Grenada; described as an important \"infra-Atlantic\" case study of the wider Black Atlantic." ;
   schema:author "George, Shantel A." ;
   schema:datePublished "2025" ;
   schema:publisher "Cambridge University Press" ;
@@ -2499,7 +2496,6 @@
   schema:url <https://medjat.irokosociety.org/library/?item=IVJFW4B7> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:IVJFW4B7" ;
-  schema:description "Model for reading colonial archives to update and complicate historical narratives around religion and the criminalization of Obeah in 18th-century Jamaica." ;
   schema:author "Gerbner, Katharine" ;
   schema:datePublished "2025" ;
   schema:publisher "Duke University Press" ;
@@ -5273,7 +5269,7 @@
   schema:author "Matory, J. Lorand" ;
   schema:datePublished "2005" ;
   schema:publisher "Princeton University Press" ;
-  dcterms:identifier "isbn:978-0-691-05927-3" .
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/G7VEUEB2>
   a schema:Thesis ;
@@ -6197,10 +6193,10 @@
   schema:url <https://medjat.irokosociety.org/library/?item=TD4GTWJE> ;
   dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
   dcterms:identifier "zotero:6479329:TD4GTWJE" ;
-  schema:description "The Cuban male esoteric sodality abakuá has long been interpreted as a transatlantically displaced version of the type of secret society known as ekpe or ngbe in the Cross-River region of south-eastern Nigeria and south-western Cameroon. While not disputing such attributions of African origins, this essay seeks to trace the contours of an alternative history of abakuá. My aim is to confront \"objectivist\" accounts of the diffusionary history of ekpe and abakuá with the ways in which contemporary members of Cuban abakuá ritually produce relations to an African past which they create by performing it into being in the New World present. © 2006 European Association of Social Anthropologists." ;
   schema:author "Palmié, Stephan" ;
   schema:datePublished "2006" ;
-  schema:publisher "Social Anthropology" .
+  schema:publisher "Social Anthropology" ;
+  dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/K8SXMRBB>
   a schema:Book ;
@@ -6482,6 +6478,16 @@
   schema:datePublished "2019" ;
   dcterms:subject "Access: Community" .
 
+<https://medjat.irokosociety.org/id/library/FRDFX2CH>
+  a schema:Chapter ;
+  schema:name "Abakuá" ;
+  schema:url <https://medjat.irokosociety.org/library/?item=FRDFX2CH> ;
+  dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
+  dcterms:identifier "zotero:6479329:FRDFX2CH" ;
+  schema:author "Rafael López Valdés" ;
+  schema:datePublished "2004" ;
+  dcterms:subject "Access: Community" .
+
 <https://medjat.irokosociety.org/id/library/QB42B99I>
   a schema:Chapter ;
   schema:name "Abakuá" ;
@@ -6502,26 +6508,6 @@
   schema:datePublished "2019" ;
   dcterms:subject "Access: Community" .
 
-<https://medjat.irokosociety.org/id/library/I5WIG4XD>
-  a schema:Chapter ;
-  schema:name "Abakuá" ;
-  schema:url <https://medjat.irokosociety.org/library/?item=I5WIG4XD> ;
-  dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
-  dcterms:identifier "zotero:6479329:I5WIG4XD" ;
-  schema:author "Rafael López Valdés" ;
-  schema:datePublished "2003" ;
-  dcterms:subject "Access: Community" .
-
-<https://medjat.irokosociety.org/id/library/FRDFX2CH>
-  a schema:Chapter ;
-  schema:name "Abakuá" ;
-  schema:url <https://medjat.irokosociety.org/library/?item=FRDFX2CH> ;
-  dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
-  dcterms:identifier "zotero:6479329:FRDFX2CH" ;
-  schema:author "Rafael López Valdés" ;
-  schema:datePublished "2004" ;
-  dcterms:subject "Access: Community" .
-
 <https://medjat.irokosociety.org/id/library/78D7X7H8>
   a schema:Chapter ;
   schema:name "Abakuá" ;
@@ -6530,6 +6516,16 @@
   dcterms:identifier "zotero:6479329:78D7X7H8" ;
   schema:author "Rafael López Valdés" ;
   schema:datePublished "2020" ;
+  dcterms:subject "Access: Community" .
+
+<https://medjat.irokosociety.org/id/library/I5WIG4XD>
+  a schema:Chapter ;
+  schema:name "Abakuá" ;
+  schema:url <https://medjat.irokosociety.org/library/?item=I5WIG4XD> ;
+  dcterms:isPartOf <https://medjat.irokosociety.org/id/collection/medjat-library> ;
+  dcterms:identifier "zotero:6479329:I5WIG4XD" ;
+  schema:author "Rafael López Valdés" ;
+  schema:datePublished "2003" ;
   dcterms:subject "Access: Community" .
 
 <https://medjat.irokosociety.org/id/library/RF7P7NUG>

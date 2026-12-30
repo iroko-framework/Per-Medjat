@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "I5U4EDX6",
-    "version": 6480,
+    "version": 7838,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/I5U4EDX6",
     "dateAdded": "2026-05-18T18:57:31Z",
-    "dateModified": "2026-12-28T15:53:36Z"
+    "dateModified": "2026-12-30T03:48:29Z"
   },
   "display": {
     "title": "Ekpu-Oro: Studies in Oron Cosmology and Cultural History",
@@ -34,7 +34,7 @@
     "volume": "",
     "issue": "",
     "pages": "",
-    "abstract": "This paper seeks to study the religious background of Ekpu-Oro, the ancestral figurines of Oron people of Nigeria from the framework of the people's cosmology and cultural history. The greatest problem that confronted Oron people in prehistory was that of record keeping and preservation of cultural values for posterity. The transmission of the people's history, cosmology and social values to the new generation was of paramount importance to the ancients. In traditional Oron society, historical memories were preserved and transmitted through Ekpu wooden figurines. Art as a product of human impulse and a reflection of society in whose framework it is created was inspired and affected by religion. Art in Oron was applied to the service of religion. There was a symbiosis between art and religious beliefs.",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -73,6 +75,11 @@
       "field": "264",
       "label": "Published",
       "value": "2006."
+    },
+    {
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Community"
     },
     {
       "field": "655",

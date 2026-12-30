@@ -5,11 +5,11 @@
   "zotero": {
     "group": "6479329",
     "key": "TD4GTWJE",
-    "version": 6444,
+    "version": 7842,
     "itemType": "journalArticle",
     "alternate": "https://www.zotero.org/groups/ihs_medjat_library/items/TD4GTWJE",
     "dateAdded": "2026-05-14T15:45:28Z",
-    "dateModified": "2026-12-28T15:53:35Z"
+    "dateModified": "2026-12-30T03:48:30Z"
   },
   "display": {
     "title": "A view from itia ororó kande",
@@ -31,10 +31,10 @@
     "edition": "",
     "series": "",
     "seriesNumber": "",
-    "volume": "14",
-    "issue": "1",
-    "pages": "99–118",
-    "abstract": "The Cuban male esoteric sodality abakuá has long been interpreted as a transatlantically displaced version of the type of secret society known as ekpe or ngbe in the Cross-River region of south-eastern Nigeria and south-western Cameroon. While not disputing such attributions of African origins, this essay seeks to trace the contours of an alternative history of abakuá. My aim is to confront \"objectivist\" accounts of the diffusionary history of ekpe and abakuá with the ways in which contemporary members of Cuban abakuá ritually produce relations to an African past which they create by performing it into being in the New World present. © 2006 European Association of Social Anthropologists.",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "abstract": "",
     "doi": "",
     "url": "",
     "isbn": "",
@@ -52,7 +52,9 @@
     "language": [],
     "access": "Community",
     "custody": "metadata-only",
-    "subjects": []
+    "subjects": [
+      "Access: Community"
+    ]
   },
   "ifwk": {
     "classes": [],
@@ -75,9 +77,9 @@
       "value": "Social Anthropology, 2006."
     },
     {
-      "field": "300",
-      "label": "Extent",
-      "value": "99–118 p."
+      "field": "650",
+      "label": "Subject",
+      "value": "Access: Community"
     },
     {
       "field": "655",
